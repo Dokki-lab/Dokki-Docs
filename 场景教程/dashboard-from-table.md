@@ -2,7 +2,7 @@
 title: "用表格和 Artifact 做一张数据看板"
 canonical: "https://dokki.one/pub/docs/dashboard-from-table"
 source_url: "https://dokki.one/pub/docs/dashboard-from-table"
-updated_at: "2026-12-22T07:02:19.238406+00:00"
+updated_at: "2026-12-22T08:21:31.574949+00:00"
 generated_by: Dokki
 ---
 
@@ -137,6 +137,8 @@ _两张看板读同一张表格，数字一样，只有样子不同。_
 ```
 
 工作区里已经有设计系统时，AI 做新看板会先读它，再照着做。
+
+> **注意：** 工作区里有好几套设计系统时，看板默认用最早创建的那一套，也就是设计系统页顶部写着 **整个工作区都在用** 的那套。想用另一套，先把看板移到那套设计系统的文件夹里，再把上面那段话发给 AI。
 
 token 是设计系统里有名字的值。例如 `primary` 这个名字，对应按钮的颜色。
 
