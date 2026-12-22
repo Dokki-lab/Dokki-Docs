@@ -2,7 +2,7 @@
 title: "认识你的 AI 幕僚长"
 canonical: "https://dokki.one/pub/docs/%E8%AE%A4%E8%AF%86%E4%BD%A0%E7%9A%84-ai-%E5%B9%95%E5%83%9A%E9%95%BF"
 source_url: "https://dokki.one/pub/docs/%E8%AE%A4%E8%AF%86%E4%BD%A0%E7%9A%84-ai-%E5%B9%95%E5%83%9A%E9%95%BF"
-updated_at: "2026-12-08T07:25:51.011016+00:00"
+updated_at: "2026-12-22T06:06:44.996298+00:00"
 generated_by: Dokki
 ---
 
@@ -67,7 +67,7 @@ _在 __**组织图**__（英文界面为 __**Org chart**__）里，你的下面�
 | 了解各个 Agent 做了什么、哪些事在等你 | Dokki |
 | 让 Dokki 帮你新建、改设置或暂停某个 Agent | Dokki |
 | 一件固定的事，反复交给同一个 Agent，有自己的指令、定时任务、工具或邮箱 | 自己创建一个 Agent，例如周报助手 |
-| 让同事也能使用 | 自己创建的组织 Agent，再分享给同事。Dokki 不能分享 |
+| 让同事也能使用 | 在组织里自己创建一个 Agent，再分享给同事。Dokki 不能分享 |
 
 简单地说，Dokki 管“做什么、谁来做”，你自己创建的 Agent 管“某件事怎么做”。
 
@@ -79,7 +79,7 @@ _在 __**组织图**__（英文界面为 __**Org chart**__）里，你的下面�
 
 ### 为什么 Dokki 没有分享和卸载？
 
-Dokki 是你的默认 Agent，只为你工作，所以不能分享，也不能卸载。想让同事使用一个 Agent，请创建一个组织 Agent 再分享。
+Dokki 是你的默认 Agent，只为你工作，所以不能分享，也不能卸载。想让同事使用一个 Agent，请在组织里创建一个 Agent 再分享。
 
 ### 组织图里为什么没有我的目标？
 
