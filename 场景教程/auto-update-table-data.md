@@ -2,7 +2,7 @@
 title: "让表格里的数据自动更新"
 canonical: "https://dokki.one/pub/docs/auto-update-table-data"
 source_url: "https://dokki.one/pub/docs/auto-update-table-data"
-updated_at: "2026-12-22T07:01:52.510268+00:00"
+updated_at: "2026-12-22T08:21:34.477193+00:00"
 generated_by: Dokki
 ---
 
@@ -84,6 +84,8 @@ _「Sales orders」用 Order 这一列当编号。_
 _在新建定时任务（英文界面为 New schedule）窗口填写。Task 是任务内容，Cadence 是运行频率。图中贴的是英文版，意思一样。_
 
 > **注意：** 定时任务以你本人的身份运行，每次都会消耗 Credits。你失去工作区的编辑权限后，它就不能再更新表格。
+
+> **注意：** 每个 Agent 每天自动工作能花的 Credits 有上限，默认是 2,000，你平时请它做的事也算在内。用完以后，当天的定时任务会失败，执行记录里显示 `Autonomous budget exhausted`，到北京时间第二天早上 8 点重新计算。Agent 的所有者可以在 Agents 侧栏的 **预算** 里调整上限。
 
 ## 做法二：有 API 或命令行，让自己的电脑定时送进来
 
