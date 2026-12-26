@@ -37,7 +37,7 @@ Dokki 的内容从大到小分为这几层：
 
 一个组织可以有很多工作区，一个工作区里可以有很多文件夹和资源。
 
-![工作区切换器](/api/i/44229fad-08bd-4f45-bc21-7ba6351e1c8c/image/resource/44229fad-08bd-4f45-bc21-7ba6351e1c8c/0f240e05-e7e8-412a-a200-af4bb50ead56.png)
+![工作区切换器](https://dokki.one/api/i/44229fad-08bd-4f45-bc21-7ba6351e1c8c/image/resource/44229fad-08bd-4f45-bc21-7ba6351e1c8c/0f240e05-e7e8-412a-a200-af4bb50ead56.png)
 
 _工作区切换器顶部是搜索框（英文界面为 __**Search workspaces**__），下方列出 DEMO Dokki Corp. 的工作区，底部有 __**添加工作区**__（__**Add workspace**__）、__**查看所有工作区**__（__**View all workspaces**__）和 __**分享的文档**__（__**Shared docs**__）。_
 
@@ -53,7 +53,7 @@ _工作区切换器顶部是搜索框（英文界面为 __**Search workspaces**_
 
 当前所在的组织前面会显示勾选标记，切换前会让你确认。
 
-![账户菜单中的组织切换子菜单](/api/i/44229fad-08bd-4f45-bc21-7ba6351e1c8c/image/resource/44229fad-08bd-4f45-bc21-7ba6351e1c8c/fd842921-020d-4f66-905f-0ec65782e969.png)
+![账户菜单中的组织切换子菜单](https://dokki.one/api/i/44229fad-08bd-4f45-bc21-7ba6351e1c8c/image/resource/44229fad-08bd-4f45-bc21-7ba6351e1c8c/fd842921-020d-4f66-905f-0ec65782e969.png)
 
 _在账户菜单中把鼠标移到组织名称，可以在你所属的各个组织之间切换（其中 __**Lin Xiaowen's Space**__ 是注册时自动建立的、以账户名命名的组织），也可以 __**创建组织**__（__**Create organization**__）。_
 
@@ -81,7 +81,7 @@ _在账户菜单中把鼠标移到组织名称，可以在你所属的各个组�
 
 **创意** 下还有 **视频项目** 和 **空间设计**，**搭建** 下还有 **组件**、**设计系统** 和 **Skill**。拿不准类型在哪里时，点菜单最后的 **从模板…**，可以从模板开始新建。
 
-![创建菜单与创意子菜单](/api/i/44229fad-08bd-4f45-bc21-7ba6351e1c8c/image/resource/44229fad-08bd-4f45-bc21-7ba6351e1c8c/e35ecdc8-e77c-4f75-a59d-012798693b68.png)
+![创建菜单与创意子菜单](https://dokki.one/api/i/44229fad-08bd-4f45-bc21-7ba6351e1c8c/image/resource/44229fad-08bd-4f45-bc21-7ba6351e1c8c/e35ecdc8-e77c-4f75-a59d-012798693b68.png)
 
 _点击资源树上的 ＋ 打开创建菜单，__**新建**__（英文界面为 __**New**__）是分组标题，图中展开了 __**创意**__（__**Creative**__）子菜单（含 __**流程图**__ __**Diagram**__、__**思维导图**__ __**Mind map**__、__**视频项目**__ __**Video Project**__ 和 __**空间设计**__ __**Spatial design**__），底部为 __**从模板…**__（__**From template…**__）。_
 
