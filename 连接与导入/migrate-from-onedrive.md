@@ -24,7 +24,7 @@ Canonical source: [https://dokki.one/pub/docs/migrate-from-onedrive](https://dok
 
 1. 管理员打开 **更多应用** → **迁移**，在 **连接** 区点 **新增连接**，选择 **OneDrive**，点 **连接**，用 Microsoft 账号登录授权。
 
-![新增连接对话框：OneDrive](/api/i/34d6203d-110d-45fc-b987-ac434e75c046/image/resource/34d6203d-110d-45fc-b987-ac434e75c046/21b6629e-9014-46ff-8e95-f2467d8ddc36.png)
+![新增连接对话框：OneDrive](https://dokki.one/api/i/34d6203d-110d-45fc-b987-ac434e75c046/image/resource/34d6203d-110d-45fc-b987-ac434e75c046/21b6629e-9014-46ff-8e95-f2467d8ddc36.png)
 
 _在 __**新增连接**__（英文界面为 __**Add a connection**__）中选择 __**OneDrive**__，点 __**连接 OneDrive**__（__**Connect OneDrive**__）登录授权。_
 
@@ -38,7 +38,7 @@ _在 __**新增连接**__（英文界面为 __**Add a connection**__）中选择
 1. 在 **存放位置** 选文件夹。在 **导入之后** 选 **只复制一次**（迁移选这个）或 **保持同步**。点 **导入**。
 1. 窗口会显示 **正在导入** 和进度。关掉窗口也不会中断，点 **完成** 即可。
 
-![OneDrive 导入对话框](/api/i/34d6203d-110d-45fc-b987-ac434e75c046/image/resource/34d6203d-110d-45fc-b987-ac434e75c046/899ac41c-f431-4240-9d7f-64a54d868880.png)
+![OneDrive 导入对话框](https://dokki.one/api/i/34d6203d-110d-45fc-b987-ac434e75c046/image/resource/34d6203d-110d-45fc-b987-ac434e75c046/899ac41c-f431-4240-9d7f-64a54d868880.png)
 
 _在 __**来源**__（英文界面为 __**Source**__）选 __**OneDrive**__，在 __**导入什么**__（__**What to bring in**__）的 __**指定的file**__（__**Specific files**__）中每行粘贴一个共享链接，并在 __**导入之后**__（__**After importing**__）选 __**只复制一次**__（__**Copy once**__）。_
 
