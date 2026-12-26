@@ -38,7 +38,7 @@ Canonical source: [https://dokki.one/pub/docs/tables](https://dokki.one/pub/docs
 1. 在 **新建** 下选择 **表格**。
 1. 表格创建后会直接打开，名称为 **未命名表格**。点击顶部的名称，改成「客户名单」。
 
-![创建菜单中的表格选项](/api/i/94582e80-fe54-4ff5-a7ca-8ad18ef2a8ec/image/resource/94582e80-fe54-4ff5-a7ca-8ad18ef2a8ec/cfeda43f-bb0b-429c-a2be-dc74c31d3d99.png)
+![创建菜单中的表格选项](https://dokki.one/api/i/94582e80-fe54-4ff5-a7ca-8ad18ef2a8ec/image/resource/94582e80-fe54-4ff5-a7ca-8ad18ef2a8ec/cfeda43f-bb0b-429c-a2be-dc74c31d3d99.png)
 
 _点击左侧边栏的 ＋，在 __**新建**__（英文界面为 __**New**__）分组下选择 __**表格**__（__**Table**__）。_
 
@@ -51,7 +51,7 @@ _点击左侧边栏的 ＋，在 __**新建**__（英文界面为 __**New**__）
 
 想把列加在指定位置，打开某一列的列标题菜单，选择 **向左插入列** 或 **向右插入列**。在单元格上点击右键，也可以选择 **向上插入** 或 **向下插入** 来加行。
 
-![表格工具栏的插入下拉菜单](/api/i/94582e80-fe54-4ff5-a7ca-8ad18ef2a8ec/image/resource/94582e80-fe54-4ff5-a7ca-8ad18ef2a8ec/73828543-7ab9-4120-bf55-390f2dd0324a.png)
+![表格工具栏的插入下拉菜单](https://dokki.one/api/i/94582e80-fe54-4ff5-a7ca-8ad18ef2a8ec/image/resource/94582e80-fe54-4ff5-a7ca-8ad18ef2a8ec/73828543-7ab9-4120-bf55-390f2dd0324a.png)
 
 _点击工具栏的 __**插入**__（英文界面为 __**Insert**__），可选择 __**插入行**__（__**Insert Row**__）、__**插入列**__（__**Insert Column**__）、__**导入 CSV**__（__**Import CSV**__）或 __**新增数据表**__（__**Add data table**__）。_
 
@@ -114,7 +114,7 @@ _点击工具栏的 __**插入**__（英文界面为 __**Insert**__），可选�
 
 文件已经上传、仍以文件形式保留时，也可以在左侧边栏找到这个文件，点击右侧的 **⋯**（**更多操作**），选择 **转换为表格**。你也可以打开文件页，点击页面上的 **转换为表格**。
 
-![侧栏文件菜单中的转换为表格选项](/api/i/94582e80-fe54-4ff5-a7ca-8ad18ef2a8ec/image/resource/94582e80-fe54-4ff5-a7ca-8ad18ef2a8ec/e1bb8e5c-e150-4ad1-ad77-72849e2a28dd.png)
+![侧栏文件菜单中的转换为表格选项](https://dokki.one/api/i/94582e80-fe54-4ff5-a7ca-8ad18ef2a8ec/image/resource/94582e80-fe54-4ff5-a7ca-8ad18ef2a8ec/e1bb8e5c-e150-4ad1-ad77-72849e2a28dd.png)
 
 _把鼠标移到侧栏中的 _`.xlsx`_ 文件上，点击右侧的 __**⋯**__（英文界面悬停为 __**More actions**__），在菜单中选择 __**转换为表格**__（__**Convert to table**__）。_
 
