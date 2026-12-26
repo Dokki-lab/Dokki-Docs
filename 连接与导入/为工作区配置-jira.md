@@ -30,11 +30,11 @@ Canonical source: [https://dokki.one/pub/docs/%E4%B8%BA%E5%B7%A5%E4%BD%9C%E5%8C%
 1. 填写 **名称** 和 **这个凭证授权了什么？**（可选），例如「Jira · 产品团队」和「只读 OPS 和 ENG 项目的 issue」。
 1. 点击 **保存**。
 
-![在“集成”中找到 Jira，点击“配置”。](/api/i/dc8a02d8-c9e3-4e8f-86ad-390ef090fe5f/image/resource/dc8a02d8-c9e3-4e8f-86ad-390ef090fe5f/fefbc28e-382d-4d59-8f25-1fc1a3c2fb8d.png)
+![在“集成”中找到 Jira，点击“配置”。](https://dokki.one/api/i/dc8a02d8-c9e3-4e8f-86ad-390ef090fe5f/image/resource/dc8a02d8-c9e3-4e8f-86ad-390ef090fe5f/fefbc28e-382d-4d59-8f25-1fc1a3c2fb8d.png)
 
 _在“集成”中找到 Jira，点击“配置”（英文界面为 Set up）。_
 
-![还没有连接 Jira 账号时，点击“连接 Jira”。](/api/i/dc8a02d8-c9e3-4e8f-86ad-390ef090fe5f/image/resource/dc8a02d8-c9e3-4e8f-86ad-390ef090fe5f/8bbacb36-cbe8-43d2-903b-4e0533b50517.png)
+![还没有连接 Jira 账号时，点击“连接 Jira”。](https://dokki.one/api/i/dc8a02d8-c9e3-4e8f-86ad-390ef090fe5f/image/resource/dc8a02d8-c9e3-4e8f-86ad-390ef090fe5f/8bbacb36-cbe8-43d2-903b-4e0533b50517.png)
 
 _还没有连接 Jira 账号时，点击“连接 Jira”（英文界面为 Connect Jira）。_
 
@@ -60,7 +60,7 @@ _还没有连接 Jira 账号时，点击“连接 Jira”（英文界面为 Conn
 
 工作区还没有配置 Jira。请管理员按上面的步骤配置。管理员看到的卡片上有 **前往工作区集成设置**，点击可直接打开设置页。
 
-![工作区还没配置 Jira 时，管理员可以从卡片直接打开集成设置。](/api/i/dc8a02d8-c9e3-4e8f-86ad-390ef090fe5f/image/resource/dc8a02d8-c9e3-4e8f-86ad-390ef090fe5f/c189caf3-02c7-4f6f-b281-0ad35861f65c.png)
+![工作区还没配置 Jira 时，管理员可以从卡片直接打开集成设置。](https://dokki.one/api/i/dc8a02d8-c9e3-4e8f-86ad-390ef090fe5f/image/resource/dc8a02d8-c9e3-4e8f-86ad-390ef090fe5f/c189caf3-02c7-4f6f-b281-0ad35861f65c.png)
 
 _工作区还没配置 Jira 时，管理员可以从卡片直接打开集成设置（英文界面为 Open workspace integrations）。_
 
