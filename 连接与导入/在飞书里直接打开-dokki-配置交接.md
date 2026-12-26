@@ -41,15 +41,15 @@ Canonical source: [https://dokki.one/pub/docs/%E5%9C%A8%E9%A3%9E%E4%B9%A6%E9%87%
   - 显示图标：上传 Dokki 标志，PNG 或 JPG，大于 240×240 px，白底、无圆角。也可以从图标库选择（英文界面为 **Select from Icon Gallery**）。
 1. 点击 **新增**（**Add**）→ **确定**（**Confirm**）→ 页面右上角的 **保存**（**Save**），在确认框点击 **修改**。
 
-![用户端导航栏设置](/api/i/90f84ac6-12fe-4d67-b377-b0320ee15f00/image/resource/90f84ac6-12fe-4d67-b377-b0320ee15f00/ceec3866-4ce4-4fdc-842e-598becbb4b0b.png)
+![用户端导航栏设置](https://dokki.one/api/i/90f84ac6-12fe-4d67-b377-b0320ee15f00/image/resource/90f84ac6-12fe-4d67-b377-b0320ee15f00/ceec3866-4ce4-4fdc-842e-598becbb4b0b.png)
 
 _在 __**用户端导航栏设置**__ 中切到 __**桌面端**__ 页签，在 __**默认设置**__ 里点击 __**编辑导航**__；配置完成后，Dokki 出现在导航栏应用列表的最后（英文界面为 __**In-App Navigation Bar**__、__**Desktop**__、__**Default settings**__、__**Edit Navigation**__）。_
 
-![添加应用窗口](/api/i/90f84ac6-12fe-4d67-b377-b0320ee15f00/image/resource/90f84ac6-12fe-4d67-b377-b0320ee15f00/5f0ace9a-af62-4dea-91ae-e31740d4f613.png)
+![添加应用窗口](https://dokki.one/api/i/90f84ac6-12fe-4d67-b377-b0320ee15f00/image/resource/90f84ac6-12fe-4d67-b377-b0320ee15f00/5f0ace9a-af62-4dea-91ae-e31740d4f613.png)
 
 _在 __**Add apps**__ 窗口中点击 __**新增**__，选择 __**通过链接新增**__（英文界面为 __**Add**__ → __**Add via Link**__）；菜单里的另一项是 __**Select from Installed Apps**__。_
 
-![通过链接新增](/api/i/90f84ac6-12fe-4d67-b377-b0320ee15f00/image/resource/90f84ac6-12fe-4d67-b377-b0320ee15f00/6efb6231-1dee-40b3-9f89-8edcb062dfbc.png)
+![通过链接新增](https://dokki.one/api/i/90f84ac6-12fe-4d67-b377-b0320ee15f00/image/resource/90f84ac6-12fe-4d67-b377-b0320ee15f00/6efb6231-1dee-40b3-9f89-8edcb062dfbc.png)
 
 _在 __**Add via Link**__ 窗口中填写链接地址、显示名称和图标，再点击 __**新增**__（英文界面为 __**Link URL**__、__**Name**__、__**Icon**__、__**Add**__）。_
 
@@ -66,7 +66,7 @@ _在 __**Add via Link**__ 窗口中填写链接地址、显示名称和图标，
 1. 在 **网页应用配置** 的 **打开方式配置** 里选择 **在飞书内新标签页打开**（Lark 为 **在Lark内新标签页打开**，标有“推荐”）。Lark 英文界面中，这一项所在的区域叫 **How to launch page**，选项是 **New tab in Lark**（**Recommended**），另一项是 **New tab in browser**。
 1. 创建新版本，默认能力（桌面端、移动端）选择 **网页应用**，提交发布。
 
-![网页应用配置](/api/i/90f84ac6-12fe-4d67-b377-b0320ee15f00/image/resource/90f84ac6-12fe-4d67-b377-b0320ee15f00/eb428f4d-0247-4cd4-a125-489dc683925b.png)
+![网页应用配置](https://dokki.one/api/i/90f84ac6-12fe-4d67-b377-b0320ee15f00/image/resource/90f84ac6-12fe-4d67-b377-b0320ee15f00/eb428f4d-0247-4cd4-a125-489dc683925b.png)
 
 _在 __**网页应用配置**__（英文界面为 __**Web app configurations**__）中填写桌面端主页，在 __**How to launch page**__ 中选择 __**New tab in Lark**__。_
 
@@ -81,15 +81,15 @@ _在 __**网页应用配置**__（英文界面为 __**Web app configurations**__
 
 > **请求地址在哪里复制：** 用连接飞书应用的那个 Dokki 账号登录，打开 **连接** → **聊天软件**。飞书里每个“机器人 <应用名>”下面有两条灰色网址：第一条是机器人收消息用的，接入飞书时已填在“事件配置”；这里要用“待办通知里的回答按钮”下面那条（结尾是 `/card`），点一下即复制。飞书一个应用只有一个回调地址，链接预览和待办按钮都发到这里，这条地址两种都能处理。连了多个机器人时，用和飞书后台应用同名的那一行。连接 ID 由 Dokki 在第一次保存应用信息时生成，不需要自己拼。
 
-![连接页的聊天软件](/api/i/90f84ac6-12fe-4d67-b377-b0320ee15f00/image/resource/90f84ac6-12fe-4d67-b377-b0320ee15f00/60703e1f-978e-4c03-a80b-6cf2648da86a.png)
+![连接页的聊天软件](https://dokki.one/api/i/90f84ac6-12fe-4d67-b377-b0320ee15f00/image/resource/90f84ac6-12fe-4d67-b377-b0320ee15f00/60703e1f-978e-4c03-a80b-6cf2648da86a.png)
 
 _在 Dokki 的 __**连接**__ → __**聊天软件**__ 中，飞书一行的机器人名称下有请求地址，__**待办通知里的回答按钮**__（英文界面为 __**Answer buttons in to-do notices**__）下面是结尾为 _`/card`_ 的回调地址，点击旁边的复制图标即可复制。回调地址保存后，下面的状态会显示按钮已开启。_
 
-![链接预览能力](/api/i/90f84ac6-12fe-4d67-b377-b0320ee15f00/image/resource/90f84ac6-12fe-4d67-b377-b0320ee15f00/a59221a4-4194-4d04-bf27-08a6bade427f.png)
+![链接预览能力](https://dokki.one/api/i/90f84ac6-12fe-4d67-b377-b0320ee15f00/image/resource/90f84ac6-12fe-4d67-b377-b0320ee15f00/a59221a4-4194-4d04-bf27-08a6bade427f.png)
 
 _在 __**链接预览**__（英文界面为 __**Link preview**__）中添加 URL 规则 _`dokki.one`_，规则生效后状态显示“已生效”（英文界面为 __**Active**__）。页面下方还有订阅链接预览回调和自定义预览内容两步。_
 
-![回调配置](/api/i/90f84ac6-12fe-4d67-b377-b0320ee15f00/image/resource/90f84ac6-12fe-4d67-b377-b0320ee15f00/37bcd76e-8333-44a5-b1d9-b7ea9dbe79b7.png)
+![回调配置](https://dokki.one/api/i/90f84ac6-12fe-4d67-b377-b0320ee15f00/image/resource/90f84ac6-12fe-4d67-b377-b0320ee15f00/37bcd76e-8333-44a5-b1d9-b7ea9dbe79b7.png)
 
 _在 __**事件与回调**__ → __**回调配置**__（英文界面为 __**Events & Callbacks**__ → __**Callback Configuration**__）中，订阅方式选择请求地址，填入结尾是 _`/card`_ 的卡片回调地址，并添加 _`card.action.trigger`_ 和 _`url.preview.get`_ 两个回调。_
 
