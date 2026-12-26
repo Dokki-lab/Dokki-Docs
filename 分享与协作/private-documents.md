@@ -44,9 +44,9 @@ Canonical source: [https://dokki.one/pub/docs/private-documents](https://dokki.o
 
 这些内容没有时，确认框显示 **此处目前没有任何分享或发布内容。**
 
-![文档树中的更多操作菜单](/api/i/5f99b33c-00bb-48ac-9831-f7fff59a755c/image/resource/5f99b33c-00bb-48ac-9831-f7fff59a755c/f778b512-95c4-49cd-a5ff-04422f032dfc.jpg)
+![文档树中的更多操作菜单](https://dokki.one/api/i/5f99b33c-00bb-48ac-9831-f7fff59a755c/image/resource/5f99b33c-00bb-48ac-9831-f7fff59a755c/f778b512-95c4-49cd-a5ff-04422f032dfc.jpg)
 
-![设为私有确认框](/api/i/5f99b33c-00bb-48ac-9831-f7fff59a755c/image/resource/5f99b33c-00bb-48ac-9831-f7fff59a755c/e312dece-c2cb-47ca-b28d-6325cb746418.png)
+![设为私有确认框](https://dokki.one/api/i/5f99b33c-00bb-48ac-9831-f7fff59a755c/image/resource/5f99b33c-00bb-48ac-9831-f7fff59a755c/e312dece-c2cb-47ca-b28d-6325cb746418.png)
 
 _在文档的 __**更多操作**__（英文界面为 __**More actions**__）菜单中选择 __**设为私有**__（__**Make private**__，第一张图），在 __**设为私有？**__（__**Make private?**__）确认框中确认影响范围（第二张图，图中是对文件夹操作）。_
 
