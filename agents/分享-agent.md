@@ -29,7 +29,7 @@ Canonical source: [https://dokki.one/pub/docs/%E5%88%86%E4%BA%AB-agent](https://
 1. 在 **添加同事或群组** 输入框中，输入同事姓名或群组名称。
 1. 在 **同事** 或 **群组** 下点击要添加的对象。
 
-![Agent 的分享窗口](/api/i/9240b8be-0434-4738-9a82-6cf5b40106ed/image/resource/9240b8be-0434-4738-9a82-6cf5b40106ed/fa0c8eb8-b4d0-4cde-a166-e392d203d217.jpg)
+![Agent 的分享窗口](https://dokki.one/api/i/9240b8be-0434-4738-9a82-6cf5b40106ed/image/resource/9240b8be-0434-4738-9a82-6cf5b40106ed/fa0c8eb8-b4d0-4cde-a166-e392d203d217.jpg)
 
 _在 Agent 详情页点击 __**分享**__（英文界面为 __**Share**__），弹出的窗口以 Agent 的名称为标题；在 __**添加同事或群组**__（__**Add people or groups**__）中搜索，__**有权访问**__（__**People and groups with access**__）里你自己那一行标着 __**所有者**__（__**Owner**__）。_
 
@@ -56,7 +56,7 @@ _在 Agent 详情页点击 __**分享**__（英文界面为 __**Share**__），�
 1. 在 **添加工作区、文档或表格** 输入框中搜索，例如「服务流程」。
 1. 点击要添加的工作区、文档或表格。
 
-![Agent 的共享资料页面](/api/i/9240b8be-0434-4738-9a82-6cf5b40106ed/image/resource/9240b8be-0434-4738-9a82-6cf5b40106ed/8d3e41b1-a1c9-4c53-83d1-0889e36c968b.png)
+![Agent 的共享资料页面](https://dokki.one/api/i/9240b8be-0434-4738-9a82-6cf5b40106ed/image/resource/9240b8be-0434-4738-9a82-6cf5b40106ed/8d3e41b1-a1c9-4c53-83d1-0889e36c968b.png)
 
 _在 __**共享资料**__（英文界面为 __**Shared materials**__）的 __**添加工作区、文档或表格**__（__**Add a workspace, document or table**__）中搜索，结果分 __**工作区**__ 和 __**文档和表格**__ 两组。_
 
@@ -72,7 +72,7 @@ _在 __**共享资料**__（英文界面为 __**Shared materials**__）的 __**�
 1. 在顶部的筛选中选择 **分享给我的**，找到要用的 Agent。
 1. 点击这个 Agent，再点击 **开始对话**，在右侧面板中提问。
 
-![分享给我的 Agent](/api/i/9240b8be-0434-4738-9a82-6cf5b40106ed/image/resource/9240b8be-0434-4738-9a82-6cf5b40106ed/3cc47cc8-58e1-4801-b696-c8f196b584e8.png)
+![分享给我的 Agent](https://dokki.one/api/i/9240b8be-0434-4738-9a82-6cf5b40106ed/image/resource/9240b8be-0434-4738-9a82-6cf5b40106ed/3cc47cc8-58e1-4801-b696-c8f196b584e8.png)
 
 _在 __**Agents**__ 页选择 __**分享给我的**__（英文界面为 __**Shared with me**__），找到同事分享的 Agent。_
 
@@ -105,7 +105,7 @@ _在 __**Agents**__ 页选择 __**分享给我的**__（英文界面为 __**Shar
 1. 打开 **对所有人开放前需要批准**。
 1. 有新的申请时，在 **等待批准** 中点击 **批准** 或 **拒绝**。
 
-![管理后台的 Agent 分享卡片](/api/i/9240b8be-0434-4738-9a82-6cf5b40106ed/image/resource/9240b8be-0434-4738-9a82-6cf5b40106ed/41a95a31-27c9-47a5-9456-695d7e214afe.png)
+![管理后台的 Agent 分享卡片](https://dokki.one/api/i/9240b8be-0434-4738-9a82-6cf5b40106ed/image/resource/9240b8be-0434-4738-9a82-6cf5b40106ed/41a95a31-27c9-47a5-9456-695d7e214afe.png)
 
 _在 __**管理后台**__（英文界面为 __**Admin console**__）的 __**Agent 分享**__（__**Agent sharing**__）中审批申请。_
 
