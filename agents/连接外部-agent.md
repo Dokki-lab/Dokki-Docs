@@ -68,19 +68,19 @@ Canonical source: [https://dokki.one/pub/docs/%E8%BF%9E%E6%8E%A5%E5%A4%96%E9%83%
 1. 复制页面显示的 **Agent 密钥**，按页面上的步骤把它配置到对应的工具里，然后点击 **我已保存**。Hermes 或你自己的机器人的页面上，密钥默认隐藏，点击 **显示密钥** 才能复制；点击 **复制步骤（不含密钥）** 可以只复制说明。页面还会给出 `DOKKI_BASE_URL`、`DOKKI_AGENT_KEY`、`DOKKI_WEBHOOK_SECRET` 三项，需要保存到你的服务器上。
 1. 在 **检查是否可用** 中点击 **发送测试消息**，确认 Agent 能回复。
 
-![Agents 页的新建 Agent 按钮](/api/i/01927fae-7531-4b68-b0b5-88d3fce07652/image/resource/01927fae-7531-4b68-b0b5-88d3fce07652/a1af0104-4e30-4c52-9dd0-b8b8a3836311.png)
+![Agents 页的新建 Agent 按钮](https://dokki.one/api/i/01927fae-7531-4b68-b0b5-88d3fce07652/image/resource/01927fae-7531-4b68-b0b5-88d3fce07652/a1af0104-4e30-4c52-9dd0-b8b8a3836311.png)
 
 _在 __**Agents**__ 页点击 __**新建 Agent**__（英文界面为 __**New Agent**__）。_
 
-![添加外部 Agent 页](/api/i/01927fae-7531-4b68-b0b5-88d3fce07652/image/resource/01927fae-7531-4b68-b0b5-88d3fce07652/564c2ebc-fa2f-424e-ad94-de67b08fbd27.jpg)
+![添加外部 Agent 页](https://dokki.one/api/i/01927fae-7531-4b68-b0b5-88d3fce07652/image/resource/01927fae-7531-4b68-b0b5-88d3fce07652/564c2ebc-fa2f-424e-ad94-de67b08fbd27.jpg)
 
 _切换到 __**外部 Agent**__（英文界面为 __**Outside agent**__），在 __**你想接入哪个 Agent？**__（__**Which agent do you want to connect?**__）下选择接入方式，卡片按运行的地方分组。_
 
-![起名并填写网址一步](/api/i/01927fae-7531-4b68-b0b5-88d3fce07652/image/resource/01927fae-7531-4b68-b0b5-88d3fce07652/dec8a7a6-42ec-4cdd-bc7a-67263eb78866.png)
+![起名并填写网址一步](https://dokki.one/api/i/01927fae-7531-4b68-b0b5-88d3fce07652/image/resource/01927fae-7531-4b68-b0b5-88d3fce07652/dec8a7a6-42ec-4cdd-bc7a-67263eb78866.png)
 
 _在 __**起个名字**__（Hermes 或你自己的机器人是 __**起名并填写网址**__，英文界面为 __**Name it and give its URL**__）中填写 __**名称**__（__**Name**__）和 __**Webhook 地址**__（__**Webhook URL**__），下面的 __**加入到**__（__**Joins**__）写明加入的组织，再点击 __**添加**__（__**Add**__）。_
 
-![保存 Agent 密钥一步](/api/i/01927fae-7531-4b68-b0b5-88d3fce07652/image/resource/01927fae-7531-4b68-b0b5-88d3fce07652/45ccbd1d-5e32-42f7-8860-078c30d249b8.png)
+![保存 Agent 密钥一步](https://dokki.one/api/i/01927fae-7531-4b68-b0b5-88d3fce07652/image/resource/01927fae-7531-4b68-b0b5-88d3fce07652/45ccbd1d-5e32-42f7-8860-078c30d249b8.png)
 
 _添加后，第 2 步 __**把这些保存到你的服务器上**__（英文界面为 __**Save these on your server**__）显示 __**只显示这一次，请现在复制。**__（__**Shown once. Copy it now.**__）、__**显示密钥**__（__**Show key**__）和 __**我已保存**__（__**I've saved it**__）；右侧是这个 Agent 的卡片。_
 
@@ -105,7 +105,7 @@ _添加后，第 2 步 __**把这些保存到你的服务器上**__（英文界�
 
 在 **添加外部 Agent** 页的 **你的外部 Agent** 中查看状态。状态包括 **正在收听**、**处理中**、**未在收听**、**随时可用**、**被提醒时查看** 和 **已断开**。只有至少一个 Agent 需要处理时，列表上方才会出现 **全部** 和 **需要处理** 两个筛选，选择 **需要处理** 就只看需要你处理的 Agent；所有 Agent 都正常时不显示筛选。
 
-![你的外部 Agent 列表](/api/i/01927fae-7531-4b68-b0b5-88d3fce07652/image/resource/01927fae-7531-4b68-b0b5-88d3fce07652/c8e28a79-55b5-465e-a68e-5d0509381690.png)
+![你的外部 Agent 列表](https://dokki.one/api/i/01927fae-7531-4b68-b0b5-88d3fce07652/image/resource/01927fae-7531-4b68-b0b5-88d3fce07652/c8e28a79-55b5-465e-a68e-5d0509381690.png)
 
 _在 __**你的外部 Agent**__（英文界面为 __**Your outside agents**__）中，每个 Agent 一行，状态显示 __**被提醒时查看**__（__**Checks when asked**__）或 __**正在收听**__（__**Listening**__）。_
 
@@ -114,9 +114,9 @@ _在 __**你的外部 Agent**__（英文界面为 __**Your outside agents**__）
 1. 打开这个 Agent 的详情页，找到 **连接** 卡片。卡片较长，向下滚动到卡片底部。
 1. 点击红色的 **断开**，在确认框中再点击 **断开**。
 
-![连接卡片的上半部分](/api/i/01927fae-7531-4b68-b0b5-88d3fce07652/image/resource/01927fae-7531-4b68-b0b5-88d3fce07652/12a0931c-c6ee-4b6f-8dc6-3a9f597284d3.jpg)
+![连接卡片的上半部分](https://dokki.one/api/i/01927fae-7531-4b68-b0b5-88d3fce07652/image/resource/01927fae-7531-4b68-b0b5-88d3fce07652/12a0931c-c6ee-4b6f-8dc6-3a9f597284d3.jpg)
 
-![连接卡片的下半部分](/api/i/01927fae-7531-4b68-b0b5-88d3fce07652/image/resource/01927fae-7531-4b68-b0b5-88d3fce07652/db25dcbd-68d9-4b74-bd57-51ee56c30f78.jpg)
+![连接卡片的下半部分](https://dokki.one/api/i/01927fae-7531-4b68-b0b5-88d3fce07652/image/resource/01927fae-7531-4b68-b0b5-88d3fce07652/db25dcbd-68d9-4b74-bd57-51ee56c30f78.jpg)
 
 _在 Agent 详情页的 __**连接**__（英文界面为 __**Connection**__）卡片里，上半部分是状态、__**发送测试消息**__ 和 __**连接方式**__（第一张图）；向下滚动到卡片底部，是 __**它在哪里运行**__（__**Where it's running**__）和红色的 __**断开**__（__**Disconnect**__，第二张图）。_
 
@@ -138,7 +138,7 @@ _在 Agent 详情页的 __**连接**__（英文界面为 __**Connection**__）�
 1. 需要时，打开或关闭 **允许聊天把每条消息都分享给外部 Agent**。关闭后，外部 Agent 只能听到 @ 它的消息。
 1. 点击 **保存更改**。
 
-![管理后台的外部 Agent 卡片](/api/i/01927fae-7531-4b68-b0b5-88d3fce07652/image/resource/01927fae-7531-4b68-b0b5-88d3fce07652/85e9c229-e242-49af-9deb-44dcd6202b11.png)
+![管理后台的外部 Agent 卡片](https://dokki.one/api/i/01927fae-7531-4b68-b0b5-88d3fce07652/image/resource/01927fae-7531-4b68-b0b5-88d3fce07652/85e9c229-e242-49af-9deb-44dcd6202b11.png)
 
 _在 __**管理后台**__（英文界面为 __**Admin console**__）的 __**外部 Agent**__（__**Outside agents**__）卡片中设置策略。_
 
