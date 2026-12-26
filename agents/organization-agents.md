@@ -27,7 +27,7 @@ Canonical source: [https://dokki.one/pub/docs/organization-agents](https://dokki
 - **分享 Agent**：Agent 还是你的，你把它借给大家用。
 - **组织 Agent**：你把它发布到组织，从此归公司所有。
 
-![分享 Agent 和组织 Agent 的归属对照](/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/692aed24-d890-4010-90d0-5811572e4027.png)
+![分享 Agent 和组织 Agent 的归属对照](https://dokki.one/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/692aed24-d890-4010-90d0-5811572e4027.png)
 
 _同一个制度助手（图中为 HR Policy Assistant），差别在最上面那一格：左边归你（You），右边归公司（Company）。_
 
@@ -51,7 +51,7 @@ _同一个制度助手（图中为 HR Policy Assistant），差别在最上面�
 
 ## 怎么选：问自己三个问题
 
-![选择分享还是组织 Agent 的三个问题](/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/e803b4df-88c6-4b17-a9c8-e181baafcb5a.png)
+![选择分享还是组织 Agent 的三个问题](https://dokki.one/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/e803b4df-88c6-4b17-a9c8-e181baafcb5a.png)
 
 _从左到右回答三个问题：每天有很多人用吗？你离开后还要继续用吗？需要几个人一起维护吗？有一个“是”（Yes），就发布成组织 Agent；都是“否”（No），分享就好。_
 
@@ -61,7 +61,7 @@ _从左到右回答三个问题：每天有很多人用吗？你离开后还要�
 
 组织 Agent 能用的资料有两种来源。一种是公司给它的 **共享资料**，例如员工手册；另一种是你自己本来就能打开的内容。
 
-![私聊和群聊各用哪些资料](/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/360cd4b4-d6ae-446b-9af9-603f64914955.png)
+![私聊和群聊各用哪些资料](https://dokki.one/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/360cd4b4-d6ae-446b-9af9-603f64914955.png)
 
 _默认设置下，左边的私聊（Private chat）会用到公司给它的资料和你能看的内容；右边的群聊（Group chat）只用公司给它的资料。_
 
@@ -88,7 +88,7 @@ _默认设置下，左边的私聊（Private chat）会用到公司给它的资�
 1. 在顶部的筛选中选择 **组织 Agent**。
 1. 点击要用的 Agent，再点击 **开始对话**。
 
-![Agents 页中的组织 Agent 列表](/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/867688c2-65b6-478a-a4ee-b9943c1e7d5e.png)
+![Agents 页中的组织 Agent 列表](https://dokki.one/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/867688c2-65b6-478a-a4ee-b9943c1e7d5e.png)
 
 _在 __**Agents**__ 页选择 __**组织 Agent**__（英文界面为 __**Organization**__），查看你能使用的组织 Agent。标着 __**分组默认**__（__**Group default**__）的会排在前面。_
 
@@ -97,11 +97,11 @@ _在 __**Agents**__ 页选择 __**组织 Agent**__（英文界面为 __**Organiz
 - **组织 Agent · 成员账号**：你在私聊，它用你的权限，加上公司给它的资料。
 - **组织 Agent · 仅用组织资料**：你在群聊，它只用公司给它的资料。
 
-![私聊顶部的组织 Agent 标签](/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/db6704f8-46ce-4778-8462-1e82d6648972.png)
+![私聊顶部的组织 Agent 标签](https://dokki.one/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/db6704f8-46ce-4778-8462-1e82d6648972.png)
 
 _私聊顶部显示 __**组织 Agent · 成员账号**__（英文界面为 __**Org Agent · Member account**__），点击可以展开或收起说明。_
 
-![在群聊中向组织 Agent 提问](/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/eef92756-f9cc-4602-8cf6-7b946e27d996.png)
+![在群聊中向组织 Agent 提问](https://dokki.one/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/eef92756-f9cc-4602-8cf6-7b946e27d996.png)
 
 _在群聊中 @ 制度助手提问。顶部显示 __**组织 Agent · 仅用组织资料**__（英文界面为 __**Org Agent · Shared materials only**__），群里每个人都能看到回答。_
 
@@ -121,15 +121,15 @@ _在群聊中 @ 制度助手提问。顶部显示 __**组织 Agent · 仅用组�
 1. 和它私聊，问几个同事常问的问题。
 1. 点击 **可用范围**，改为 **指定成员与用户组** 或 **组织全员可用**，再点击 **保存**。
 
-![Agent 详情页的发布到组织按钮](/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/12bca82e-33d2-48d6-b60f-f09b22d534a9.png)
+![Agent 详情页的发布到组织按钮](https://dokki.one/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/12bca82e-33d2-48d6-b60f-f09b22d534a9.png)
 
 _在 Agent 详情页点击 __**发布到组织**__（英文界面为 __**Publish to Organization**__）。_
 
-![发布到组织的确认窗口](/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/8a5c7fa0-7493-4074-82c8-013354796d68.png)
+![发布到组织的确认窗口](https://dokki.one/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/8a5c7fa0-7493-4074-82c8-013354796d68.png)
 
 _先选 __**仅 Agent 管理员可用**__（英文界面为 __**Only Agent Admins**__），测试好了再开放。点击 __**确认发布**__（__**Publish now**__）后立即生效。_
 
-![组织 Agent 的共享资料](/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/f1c177e7-de81-467d-a1cb-4e1d5596bdc1.png)
+![组织 Agent 的共享资料](https://dokki.one/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/f1c177e7-de81-467d-a1cb-4e1d5596bdc1.png)
 
 _在 __**共享资料**__（英文界面为 __**Shared materials**__）中加入员工手册，修改会自动保存。_
 
@@ -141,7 +141,7 @@ _在 __**共享资料**__（英文界面为 __**Shared materials**__）中加入
 1. 选择一个部门。
 1. 打开这个 Agent 右侧的开关。
 
-![为部门设置分组默认](/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/5188f170-d518-4581-8da2-40b7d02d2ab9.png)
+![为部门设置分组默认](https://dokki.one/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/5188f170-d518-4581-8da2-40b7d02d2ab9.png)
 
 _在 __**分组默认**__（英文界面为 __**Group Defaults**__）中，为市场部打开制度助手。_
 
@@ -153,13 +153,13 @@ _在 __**分组默认**__（英文界面为 __**Group Defaults**__）中，为�
 1. 在 **给管理员的说明（选填）** 中，写下它能帮大家做什么。
 1. 点击 **提交发布申请**。
 
-![申请发布到组织的窗口](/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/9b133b6d-bb1a-4801-add6-d2f2f992219f.png)
+![申请发布到组织的窗口](https://dokki.one/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/9b133b6d-bb1a-4801-add6-d2f2f992219f.png)
 
 _写清楚谁会用、用来做什么，再点击 __**提交发布申请**__（英文界面为 __**Submit request**__）。_
 
 Agent 管理员会在 **发布审批** 中看到它的指令、可用范围和你的说明，然后点击 **批准** 或 **退回**。
 
-![发布审批中的申请](/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/37ee52bb-67a0-406b-839c-b45a83c94b4f.png)
+![发布审批中的申请](https://dokki.one/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/37ee52bb-67a0-406b-839c-b45a83c94b4f.png)
 
 _管理员在 __**发布审批**__（英文界面为 __**Publish Requests**__）中查看申请，可以先调整可用范围，再点击 __**批准**__（__**Approve**__）。_
 
@@ -191,7 +191,7 @@ _管理员在 __**发布审批**__（英文界面为 __**Publish Requests**__）
 
 在左侧的 **组织管理** 下点击 **组织 Agent**，再点击要管理的 Agent，就会打开它的详情。
 
-![组织 Agent 的管理详情](/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/38a204ed-ad5f-46a6-9fc8-8b9369b3e814.png)
+![组织 Agent 的管理详情](https://dokki.one/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/38a204ed-ad5f-46a6-9fc8-8b9369b3e814.png)
 
 _在详情中查看负责人、可用范围和最近 30 天使用人数，底部可以点击 __**暂停 Agent**__（英文界面为 __**Pause Agent**__）或 __**锁定**__（__**Lock**__）。_
 
@@ -204,7 +204,7 @@ _在详情中查看负责人、可用范围和最近 30 天使用人数，底部
 
 ## 四个可以照着做的场景
 
-![四个组织 Agent 使用场景](/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/1f7e7f62-279f-4593-adcc-83aaa333aa5d.png)
+![四个组织 Agent 使用场景](https://dokki.one/api/i/a4313aad-792b-4417-94db-c4fde8644a5e/files/b2db3add-2200-410f-bfba-6e82565ad81d/1f7e7f62-279f-4593-adcc-83aaa333aa5d.png)
 
 _每个场景都只要想清楚三件事：给谁用（Who）、放什么资料（Materials）、大家会怎么问（Ask）。_
 
