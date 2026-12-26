@@ -47,7 +47,7 @@ Dokki 可以新建表格、添加行、修改单元格，也可以读取表格�
 
 > 示范提问：@客户名单 里华东区的大客户有哪些？按累计合同额从高到低列出。
 
-![Dokki 把待办写入新建的表格](/api/i/64fec405-d665-4106-acbb-899d8530e3fa/image/resource/64fec405-d665-4106-acbb-899d8530e3fa/0a85390f-5930-4597-bc84-6e3a44aa5a1f.jpg)
+![Dokki 把待办写入新建的表格](https://dokki.one/api/i/64fec405-d665-4106-acbb-899d8530e3fa/image/resource/64fec405-d665-4106-acbb-899d8530e3fa/0a85390f-5930-4597-bc84-6e3a44aa5a1f.jpg)
 
 _Dokki 把纪要中的待办逐行写入新建的表格（左），填好负责人和截止日期，并在对话里回复（右）。_
 
@@ -59,17 +59,17 @@ Dokki 可能会自己加上 **状态**、**备注** 这类列，并标出负责�
 
 > 示范提问：根据《云帆协同 2.6 产品需求文档》，做一份 8 页左右的产品路线图演示文稿。
 
-![在输入框中写下要求](/api/i/64fec405-d665-4106-acbb-899d8530e3fa/image/resource/64fec405-d665-4106-acbb-899d8530e3fa/cbad39fe-2a3a-4fe7-80e4-2b933405649f.png)
+![在输入框中写下要求](https://dokki.one/api/i/64fec405-d665-4106-acbb-899d8530e3fa/image/resource/64fec405-d665-4106-acbb-899d8530e3fa/cbad39fe-2a3a-4fe7-80e4-2b933405649f.png)
 
 _在 AI 面板的输入框里写下要求，先不发送。_
 
-![Dokki 处理中显示的步骤](/api/i/64fec405-d665-4106-acbb-899d8530e3fa/image/resource/64fec405-d665-4106-acbb-899d8530e3fa/8ac951a5-ff34-4405-bb28-a07d008ed17a.png)
+![Dokki 处理中显示的步骤](https://dokki.one/api/i/64fec405-d665-4106-acbb-899d8530e3fa/image/resource/64fec405-d665-4106-acbb-899d8530e3fa/8ac951a5-ff34-4405-bb28-a07d008ed17a.png)
 
-![处理完成后折叠的处理过程](/api/i/64fec405-d665-4106-acbb-899d8530e3fa/image/resource/64fec405-d665-4106-acbb-899d8530e3fa/2f4e7ac1-f4e6-427c-a646-55584e69e6d8.png)
+![处理完成后折叠的处理过程](https://dokki.one/api/i/64fec405-d665-4106-acbb-899d8530e3fa/image/resource/64fec405-d665-4106-acbb-899d8530e3fa/2f4e7ac1-f4e6-427c-a646-55584e69e6d8.png)
 
 _Dokki 一边处理一边显示步骤，例如 __**读取了内容**__、__**运行了代码**__（第一张图）；处理完成后折叠成 __**处理过程 · N 步**__（英文界面为 __**Worked · N steps**__），点开可以查看（第二张图）。_
 
-![资源树中新生成的演示文稿](/api/i/64fec405-d665-4106-acbb-899d8530e3fa/image/resource/64fec405-d665-4106-acbb-899d8530e3fa/a9933713-68b1-4430-9d09-42b8f1b3ec81.jpg)
+![资源树中新生成的演示文稿](https://dokki.one/api/i/64fec405-d665-4106-acbb-899d8530e3fa/image/resource/64fec405-d665-4106-acbb-899d8530e3fa/a9933713-68b1-4430-9d09-42b8f1b3ec81.jpg)
 
 _生成好的演示文稿出现在资源树里：幻灯片图标的是可以继续编辑的幻灯片，文档样式图标的是 pptx 文件。标题由 Dokki 自己起。_
 
