@@ -29,7 +29,7 @@ Canonical source: [https://dokki.one/pub/docs/custom-domains](https://dokki.one/
 1. 点击 **添加域名**。
 1. 按下方的 **配置 DNS** 提示，到域名服务商后台添加记录（见下文「添加 DNS 记录」）。
 
-![站点设置里的自定义域名](/api/i/7515d9b1-e0ce-4f86-930e-a812a09e8d92/image/resource/7515d9b1-e0ce-4f86-930e-a812a09e8d92/debdfb4a-0278-4ba3-8b2c-ecff6bfe9b92.png)
+![站点设置里的自定义域名](https://dokki.one/api/i/7515d9b1-e0ce-4f86-930e-a812a09e8d92/image/resource/7515d9b1-e0ce-4f86-930e-a812a09e8d92/debdfb4a-0278-4ba3-8b2c-ecff6bfe9b92.png)
 
 _在 __**站点设置**__ 最下方的 __**自定义域名**__（英文界面为 __**Custom domain**__）中输入域名，点击 __**添加域名**__（__**Add domain**__）。区块里的说明是：将你的域名指向此站点。SSL 会自动配置。_
 
@@ -50,7 +50,7 @@ _在 __**站点设置**__ 最下方的 __**自定义域名**__（英文界面为
 1. 点击 **添加域名**。
 1. 按 **在你管理域名的地方添加这条记录。** 下方显示的记录，到域名服务商后台添加。
 
-![发布到网页里的自定义域名](/api/i/7515d9b1-e0ce-4f86-930e-a812a09e8d92/image/resource/7515d9b1-e0ce-4f86-930e-a812a09e8d92/a2324894-3de3-4918-9722-e8af62f6b088.png)
+![发布到网页里的自定义域名](https://dokki.one/api/i/7515d9b1-e0ce-4f86-930e-a812a09e8d92/image/resource/7515d9b1-e0ce-4f86-930e-a812a09e8d92/a2324894-3de3-4918-9722-e8af62f6b088.png)
 
 _在 __**发布到网页**__ 的 __**自定义域名**__（英文界面为 __**Custom domain**__）中输入域名，点击 __**添加域名**__（__**Add domain**__）。区块里的说明是：用你自己的网址展示这个页面，比如 event.example.com。_
 
