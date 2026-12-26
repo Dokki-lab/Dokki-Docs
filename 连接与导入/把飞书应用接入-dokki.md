@@ -46,15 +46,15 @@ Canonical source: [https://dokki.one/pub/docs/%E6%8A%8A%E9%A3%9E%E4%B9%A6%E5%BA%
 
 > **注意：** App Secret 只填入 Dokki 的连接表单。不要贴进文档、聊天或代码仓库。
 
-![创建企业自建应用](/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/af8a2e7f-e8c0-499c-9dd4-803b256dc803.png)
+![创建企业自建应用](https://dokki.one/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/af8a2e7f-e8c0-499c-9dd4-803b256dc803.png)
 
 _填写应用名称和描述，名称就是同事看到的机器人名称（英文界面为 __**Create custom app**__ 对话框）。_
 
-![添加应用能力](/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/0ff87923-a101-4a64-9a56-623ba0f78f34.png)
+![添加应用能力](https://dokki.one/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/0ff87923-a101-4a64-9a56-623ba0f78f34.png)
 
 _在 __**添加应用能力**__（英文界面为 __**Add Features**__）里找到 __**机器人**__（__**Bot**__），点击 __**添加**__（__**Add**__）。_
 
-![凭证与基础信息](/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/d5dc7dfc-6b54-4dc4-9919-de3cfc898a1d.png)
+![凭证与基础信息](https://dokki.one/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/d5dc7dfc-6b54-4dc4-9919-de3cfc898a1d.png)
 
 _App ID 和 App Secret 在 __**凭证与基础信息**__（英文界面为 __**Credentials & Basic Info**__）。点击旁边的复制图标复制；App Secret 默认以星号显示。_
 
@@ -89,11 +89,11 @@ _App ID 和 App Secret 在 __**凭证与基础信息**__（英文界面为 __**C
 }
 ```
 
-![批量导入权限](/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/0ae90ede-9aac-49c8-b4d4-4d90e8e9b99f.png)
+![批量导入权限](https://dokki.one/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/0ae90ede-9aac-49c8-b4d4-4d90e8e9b99f.png)
 
 _在 __**批量导入/导出权限**__ 对话框的 __**Import**__ 选项卡中粘贴权限列表，点击 __**下一步，确认新增权限**__（英文界面为 __**Next, Review New Scopes**__）。_
 
-![权限列表](/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/05b50d73-140b-435b-8755-f95f2c9758c9.png)
+![权限列表](https://dokki.one/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/05b50d73-140b-435b-8755-f95f2c9758c9.png)
 
 _导入后，五项权限都出现在 __**权限管理**__ 的列表里，状态显示 __**Added**__；应用发布版本之后，权限才会生效。_
 
@@ -109,7 +109,7 @@ _导入后，五项权限都出现在 __**权限管理**__ 的列表里，状态
 1. Encrypt Key 一开始显示“未开启”。点击它右侧的 **重置**，在确认框中再点击 **重置**，生成一个 Encrypt Key。
 1. 记下同一页的 Encrypt Key 和 Verification Token。
 
-![加密策略](/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/66707a40-5127-4d30-b87c-d165e9ee5138.png)
+![加密策略](https://dokki.one/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/66707a40-5127-4d30-b87c-d165e9ee5138.png)
 
 _Encrypt Key 和 Verification Token 都在 __**事件与回调**__ 的 __**加密策略**__ 页签（英文界面为 __**Events & Callbacks**__、__**Encryption Strategy**__）。_
 
@@ -123,11 +123,11 @@ Dokki 要求必须设置 Encrypt Key。没有它，飞书推送的消息不带�
 1. 选择 **平台**：**飞书（open.feishu.cn）** 或 **Lark（open.larksuite.com）**。
 1. 填写 **App ID**、**App Secret**、**Verification Token** 和 **Encrypt Key**，点击 **保存并获取请求地址**。四项都填好之前，这个按钮是灰色的。
 
-![聊天软件](/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/9fa91336-e1e4-41e7-ac64-25e48839cc06.png)
+![聊天软件](https://dokki.one/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/9fa91336-e1e4-41e7-ac64-25e48839cc06.png)
 
 _在 __**聊天软件**__ 中找到飞书一行（英文界面为 __**Feishu / Lark**__）。还没有连接时，右侧只有 __**连接**__ 按钮；已有连接时，按钮是 __**再连接一个**__。_
 
-![连接飞书应用](/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/444350c8-e40b-4e54-9484-0fe300c878e6.png)
+![连接飞书应用](https://dokki.one/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/444350c8-e40b-4e54-9484-0fe300c878e6.png)
 
 _在 __**连接飞书应用**__ 对话框中依次选择 __**由哪个 Agent 回复**__ 和 __**平台**__，再填写 App ID、App Secret、Verification Token 和 Encrypt Key（英文界面为 __**Connect a Feishu app**__）。平台要和创建应用的网站一致：在 open.larksuite.com 创建的应用选 Lark。_
 
@@ -135,7 +135,7 @@ _在 __**连接飞书应用**__ 对话框中依次选择 __**由哪个 Agent 回
 
 保存后，飞书一行会显示 **已连接**，右侧是 **再连接一个**、**由哪个 Agent 回复** 和 **断开连接**。下面是 **机器人 你的应用名** 和一行请求地址，例如 `https://dokki.one/api/external-im/feishu/…`，地址旁边有复制图标。再下面是 **待办通知里的回答按钮**，第 5 步的可选设置会用到；还没设置回调时，这里会提示 **尚未设置**。
 
-![保存成功后的飞书一行](/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/aaa773db-4b06-43a0-9f0f-979e55017941.png)
+![保存成功后的飞书一行](https://dokki.one/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/aaa773db-4b06-43a0-9f0f-979e55017941.png)
 
 _保存成功后，飞书一行显示 __**已连接**__，下面是机器人名称和请求地址，再下面是 __**待办通知里的回答按钮**__（英文界面为 __**Connected**__、__**Answer buttons in to-do notices**__）和它的卡片回调地址，两个地址旁边都有复制图标。_
 
@@ -148,11 +148,11 @@ _保存成功后，飞书一行显示 __**已连接**__，下面是机器人名�
 
 > **注意：** 飞书默认选中的是 **使用长连接接收事件（推荐）**。Dokki 不支持长连接，一定要改成 **将事件发送至开发者服务器**。Lark 英文界面里，默认选项是 **Receive events through persistent connection**（**Recommended**）。
 
-![事件配置的订阅方式](/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/94c9dd52-70d5-4beb-a2c5-67ee5474e9e6.png)
+![事件配置的订阅方式](https://dokki.one/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/94c9dd52-70d5-4beb-a2c5-67ee5474e9e6.png)
 
 _在 __**事件配置**__（英文界面为 __**Event Configuration**__）中，订阅方式选择发送至开发者服务器（__**Send notifications to developer's server**__），再粘贴 Dokki 给的请求地址，点击 __**保存**__。_
 
-![已添加的事件](/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/c98b24cb-8b14-4d8a-9a89-82b1744889fb.png)
+![已添加的事件](https://dokki.one/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/c98b24cb-8b14-4d8a-9a89-82b1744889fb.png)
 
 _添加后，已添加的事件里出现 接收消息 v2.0（英文界面为 Message received v2.0，事件标识 _`im.message.receive_v1`_）。_
 
@@ -174,7 +174,7 @@ _添加后，已添加的事件里出现 接收消息 v2.0（英文界面为 Mes
 
 > **注意：** 只有发布后，机器人能力、权限和事件订阅才会生效。之后再改权限、事件或回调，也要重新发布一个版本。不在可用范围里的同事私聊机器人，机器人收不到，也无法回复对方。
 
-![创建版本的可用范围](/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/6336a2df-efad-4078-ada2-9b10250b2da5.png)
+![创建版本的可用范围](https://dokki.one/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/6336a2df-efad-4078-ada2-9b10250b2da5.png)
 
 _创建版本时，__**可用范围**__ 决定谁能和机器人聊天（英文界面为 __**Availability**__，图中显示 __**Selected members**__）。_
 
