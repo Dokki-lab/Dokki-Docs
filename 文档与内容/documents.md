@@ -25,7 +25,7 @@ Canonical source: [https://dokki.one/pub/docs/documents](https://dokki.one/pub/d
 1. 文档打开后，光标已经在正文里，直接输入内容。
 1. 要给文档命名，点击正文上方的标题位置，输入名称后按 Enter，光标会回到正文。新文档默认叫 **未命名**。
 
-![资源树创建菜单中的文档选项](/api/i/d3f6b34e-9a71-416d-b7c6-97ee95af8720/image/resource/d3f6b34e-9a71-416d-b7c6-97ee95af8720/4b04c73e-af0e-4ee1-81b8-e715d1f2b0b4.png)
+![资源树创建菜单中的文档选项](https://dokki.one/api/i/d3f6b34e-9a71-416d-b7c6-97ee95af8720/image/resource/d3f6b34e-9a71-416d-b7c6-97ee95af8720/4b04c73e-af0e-4ee1-81b8-e715d1f2b0b4.png)
 
 _点击资源树标题行的 ＋，在 __**新建**__（英文界面为 __**New**__）分组下选择 __**文档**__（__**Document**__）。_
 
@@ -50,7 +50,7 @@ _点击资源树标题行的 ＋，在 __**新建**__（英文界面为 __**New*
 - **清理空行**：去掉所选范围内多余的空行。
 - **评论**：对选中的文字发表评论。
 
-![选中文字后的浮动格式工具栏](/api/i/d3f6b34e-9a71-416d-b7c6-97ee95af8720/image/resource/d3f6b34e-9a71-416d-b7c6-97ee95af8720/4196daa8-de82-4b29-8dc5-2a734c00e12d.png)
+![选中文字后的浮动格式工具栏](https://dokki.one/api/i/d3f6b34e-9a71-416d-b7c6-97ee95af8720/image/resource/d3f6b34e-9a71-416d-b7c6-97ee95af8720/4196daa8-de82-4b29-8dc5-2a734c00e12d.png)
 
 _选中文字后出现浮动工具栏，左侧显示 __**问 AI**__（英文界面为 __**Ask AI**__）和块类型菜单，右侧的格式、链接、清理空行和评论操作为图标按钮（悬停显示名称）。_
 
@@ -66,9 +66,9 @@ _选中文字后出现浮动工具栏，左侧显示 __**问 AI**__（英文界�
 
 还没输入关键字时，列表最上方是成员（英文界面为 **PEOPLE**），下面是当前工作区的资源树（**CURRENT WORKSPACE**，文件夹可以展开，项目多时会有 **Load more**），再往下是你能访问的其他工作区。输入关键字后，会按工作区分组列出所有可访问工作区里的搜索结果（例如 **GENERAL · SEARCH RESULTS**），每条右侧标出所属工作区。
 
-![输入 @ 后的初始提及列表](/api/i/d3f6b34e-9a71-416d-b7c6-97ee95af8720/image/resource/d3f6b34e-9a71-416d-b7c6-97ee95af8720/273da994-32b8-43af-9427-d63094c7efe9.png)
+![输入 @ 后的初始提及列表](https://dokki.one/api/i/d3f6b34e-9a71-416d-b7c6-97ee95af8720/image/resource/d3f6b34e-9a71-416d-b7c6-97ee95af8720/273da994-32b8-43af-9427-d63094c7efe9.png)
 
-![输入关键字后的 @ 提及搜索结果](/api/i/d3f6b34e-9a71-416d-b7c6-97ee95af8720/image/resource/d3f6b34e-9a71-416d-b7c6-97ee95af8720/acfad41b-b1b6-4b2f-bf56-9867516731ce.png)
+![输入关键字后的 @ 提及搜索结果](https://dokki.one/api/i/d3f6b34e-9a71-416d-b7c6-97ee95af8720/image/resource/d3f6b34e-9a71-416d-b7c6-97ee95af8720/acfad41b-b1b6-4b2f-bf56-9867516731ce.png)
 
 _输入 _`@`_ 后先显示 __**成员**__（英文界面为 __**PEOPLE**__）和 __**当前工作区**__（__**CURRENT WORKSPACE**__）资源树；继续输入关键字后按工作区分组列出搜索结果（如 __**GENERAL · SEARCH RESULTS**__），每条右侧标出所属工作区。_
 
@@ -84,7 +84,7 @@ _输入 _`@`_ 后先显示 __**成员**__（英文界面为 __**PEOPLE**__）和
 
 **被引用** 只列出你有权查看的内容，看不到的私有内容不会出现在这里。
 
-![文档底部的被引用区块](/api/i/d3f6b34e-9a71-416d-b7c6-97ee95af8720/image/resource/d3f6b34e-9a71-416d-b7c6-97ee95af8720/0ad940d8-fcd2-48db-b1c8-9ba7e7ad68d2.jpg)
+![文档底部的被引用区块](https://dokki.one/api/i/d3f6b34e-9a71-416d-b7c6-97ee95af8720/image/resource/d3f6b34e-9a71-416d-b7c6-97ee95af8720/0ad940d8-fcd2-48db-b1c8-9ba7e7ad68d2.jpg)
 
 _文档页面底部的 __**被引用**__（英文界面为 __**REFERENCED BY**__）区块以图标加标题的标签列出引用这份文档的内容。_
 
