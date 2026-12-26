@@ -100,7 +100,7 @@ Canonical source: [https://dokki.one/pub/docs/how-permissions-are-decided](https
 
 > **注意：** 通过群组获得工作区 **管理员** 角色的成员，也看不到私有文档。要让对方看到，请在 **有权访问** 里直接添加对方或群组。
 
-![链接访问中的仅受邀成员和群组](/api/i/dca614a3-f742-47e8-82d2-2166a6beb19e/image/resource/dca614a3-f742-47e8-82d2-2166a6beb19e/0f751245-5b00-4167-932b-387d33a3e89f.png)
+![链接访问中的仅受邀成员和群组](https://dokki.one/api/i/dca614a3-f742-47e8-82d2-2166a6beb19e/image/resource/dca614a3-f742-47e8-82d2-2166a6beb19e/0f751245-5b00-4167-932b-387d33a3e89f.png)
 
 _在 __**链接访问**__（英文界面为 __**Link access**__）中选择 __**仅受邀成员和群组**__，文档就变为私有。_
 
@@ -122,7 +122,7 @@ _在 __**链接访问**__（英文界面为 __**Link access**__）中选择 __**
 - 此资源已开启公开链接访问。
 - 你通过共享的上层文件夹或工作区链接获得此资源的访问权限。
 
-![分享对话框的三个部分](/api/i/dca614a3-f742-47e8-82d2-2166a6beb19e/image/resource/dca614a3-f742-47e8-82d2-2166a6beb19e/3541f75e-46c9-4b81-85fc-fe9eada7b105.jpg)
+![分享对话框的三个部分](https://dokki.one/api/i/dca614a3-f742-47e8-82d2-2166a6beb19e/image/resource/dca614a3-f742-47e8-82d2-2166a6beb19e/3541f75e-46c9-4b81-85fc-fe9eada7b105.jpg)
 
 _分享对话框分为 __**有权访问**__（英文界面为 __**People and groups with access**__）、__**链接访问**__（__**Link access**__）和 __**发布到网页**__（__**Publish to web**__）三部分。_
 
@@ -155,7 +155,7 @@ _分享对话框分为 __**有权访问**__（英文界面为 __**People and gro
 
 页面上显示的账号（**你当前登录的账号是 …**）不是对方授权的账号时，点击 **切换账号**。权限跟随账号，不跟随链接：同事把链接发给你，并不会把他的权限一起给你。
 
-![没有权限时的私有文档页面](/api/i/dca614a3-f742-47e8-82d2-2166a6beb19e/image/resource/dca614a3-f742-47e8-82d2-2166a6beb19e/3bd77b01-dfde-403d-a9c8-5c667c4b83e9.png)
+![没有权限时的私有文档页面](https://dokki.one/api/i/dca614a3-f742-47e8-82d2-2166a6beb19e/image/resource/dca614a3-f742-47e8-82d2-2166a6beb19e/3bd77b01-dfde-403d-a9c8-5c667c4b83e9.png)
 
 _没有权限时，页面会说明原因，并给出 __**申请访问**__（英文界面为 __**Request access**__）。_
 
