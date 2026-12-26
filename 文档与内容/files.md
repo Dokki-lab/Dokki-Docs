@@ -36,11 +36,11 @@ Canonical source: [https://dokki.one/pub/docs/files](https://dokki.one/pub/docs/
 1. 在菜单中点击 **上传…**，打开 **上传到「工作区根目录」** 对话框。从文件夹的 ＋ 图标打开时，显示的是该文件夹的名称。
 1. 点击 **选择文件**，在电脑上选择要上传的文件。也可以把文件直接拖进对话框。
 
-![资源树创建菜单中的上传选项](/api/i/2ad9c6c2-2038-4590-abb1-cc25be7184a4/image/resource/2ad9c6c2-2038-4590-abb1-cc25be7184a4/1ff56662-3e22-4f56-934e-5f31f46a0a81.png)
+![资源树创建菜单中的上传选项](https://dokki.one/api/i/2ad9c6c2-2038-4590-abb1-cc25be7184a4/image/resource/2ad9c6c2-2038-4590-abb1-cc25be7184a4/1ff56662-3e22-4f56-934e-5f31f46a0a81.png)
 
 _点击资源树标题行的 ＋，在菜单中选择 __**上传…**__（英文界面为 __**Upload…**__）。_
 
-![上传到工作区根目录对话框](/api/i/2ad9c6c2-2038-4590-abb1-cc25be7184a4/image/resource/2ad9c6c2-2038-4590-abb1-cc25be7184a4/437e7f15-3c40-4b09-ba63-f501f0d6e5fe.png)
+![上传到工作区根目录对话框](https://dokki.one/api/i/2ad9c6c2-2038-4590-abb1-cc25be7184a4/image/resource/2ad9c6c2-2038-4590-abb1-cc25be7184a4/437e7f15-3c40-4b09-ba63-f501f0d6e5fe.png)
 
 _在 __**上传到「工作区根目录」**__（英文界面为 __**Upload to Workspace root**__）对话框中拖放文件或文件夹，或点击 __**选择文件**__（__**Choose files**__）、__**选择文件夹**__（__**Choose a folder**__），下方附有可转换格式与思维导图文件的两行说明。_
 
@@ -58,7 +58,7 @@ _在 __**上传到「工作区根目录」**__（英文界面为 __**Upload to W
 1. 需要把文件转成 Dokki 的文档、表格或 Artifact 时，保持勾选对话框顶部的 **转换为可编辑的 Dokki 格式**（默认已勾选）。想保留成原样的文件，取消勾选。
 1. 点击 **开始上传**。
 
-![上传文件对话框](/api/i/2ad9c6c2-2038-4590-abb1-cc25be7184a4/image/resource/2ad9c6c2-2038-4590-abb1-cc25be7184a4/94bf557e-d53d-4d48-b6b7-e99dd620d798.png)
+![上传文件对话框](https://dokki.one/api/i/2ad9c6c2-2038-4590-abb1-cc25be7184a4/image/resource/2ad9c6c2-2038-4590-abb1-cc25be7184a4/94bf557e-d53d-4d48-b6b7-e99dd620d798.png)
 
 _在 __**上传文件**__（英文界面为 __**Upload files**__）对话框顶部确认 __**目标位置**__（__**Destination**__）与 __**转换为可编辑的 Dokki 格式**__（__**Convert to editable Dokki formats**__）复选框，核对文件列表后点击 __**开始上传**__（__**Start upload**__）。_
 
@@ -92,7 +92,7 @@ _在 __**上传文件**__（英文界面为 __**Upload files**__）对话框顶�
 - 上传多个文件或文件夹时：勾选 **转换为可编辑的 Dokki 格式**。
 - 已经上传的文件：在文件页面顶部，或文件页面的 **文件设置** 菜单里，选择转换。
 
-![上传单个 Word 文件时的转换确认对话框](/api/i/2ad9c6c2-2038-4590-abb1-cc25be7184a4/image/resource/2ad9c6c2-2038-4590-abb1-cc25be7184a4/08c5d5c8-9f30-455e-8edd-f5e2fe517c1f.png)
+![上传单个 Word 文件时的转换确认对话框](https://dokki.one/api/i/2ad9c6c2-2038-4590-abb1-cc25be7184a4/image/resource/2ad9c6c2-2038-4590-abb1-cc25be7184a4/08c5d5c8-9f30-455e-8edd-f5e2fe517c1f.png)
 
 _上传单个可转换文件时，选择 __**转换为文档**__（英文界面为 __**Convert to document**__）或 __**保留为文件**__（__**Keep as file**__）。_
 
@@ -117,7 +117,7 @@ Excel 里太大的工作表不会转换，转换完成后会提示另有几个�
 
 无法预览的文件会显示 **此文件类型无法预览。**，可以下载后在电脑上打开。
 
-![PDF 文件预览页面](/api/i/2ad9c6c2-2038-4590-abb1-cc25be7184a4/image/resource/2ad9c6c2-2038-4590-abb1-cc25be7184a4/6895e65e-d1a7-4f55-8ff4-d17a04467f33.jpg)
+![PDF 文件预览页面](https://dokki.one/api/i/2ad9c6c2-2038-4590-abb1-cc25be7184a4/image/resource/2ad9c6c2-2038-4590-abb1-cc25be7184a4/6895e65e-d1a7-4f55-8ff4-d17a04467f33.jpg)
 
 _打开 PDF 文件后的页面：顶部显示文件名、类型与大小，右侧为 __**打开**__（英文界面为 __**Open**__）和 __**下载**__（__**Download**__）按钮，顶栏右侧有共享与 __**文件设置**__（__**File settings**__）菜单（PDF 不可转换，因此不显示转换按钮）。_
 
