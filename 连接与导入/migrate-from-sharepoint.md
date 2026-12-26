@@ -24,7 +24,7 @@ Canonical source: [https://dokki.one/pub/docs/migrate-from-sharepoint](https://d
 
 1. 管理员打开 **更多应用** → **迁移**，在 **连接** 区点 **新增连接**，选择 **SharePoint**，点 **连接**，用 Microsoft 账号登录授权。
 
-![新增连接对话框：SharePoint](/api/i/a28cc07d-c3ba-444a-b4cb-401bc5c1d96e/image/resource/a28cc07d-c3ba-444a-b4cb-401bc5c1d96e/26afd984-06af-493b-8acf-347a2c3d1c6b.png)
+![新增连接对话框：SharePoint](https://dokki.one/api/i/a28cc07d-c3ba-444a-b4cb-401bc5c1d96e/image/resource/a28cc07d-c3ba-444a-b4cb-401bc5c1d96e/26afd984-06af-493b-8acf-347a2c3d1c6b.png)
 
 _在 __**新增连接**__（英文界面为 __**Add a connection**__）中选择 __**SharePoint**__，点 __**连接 SharePoint**__（__**Connect SharePoint**__）登录授权。_
 
@@ -37,7 +37,7 @@ _在 __**新增连接**__（英文界面为 __**Add a connection**__）中选择
 1. 在 **存放位置** 选文件夹。在 **导入之后** 选 **只复制一次**（迁移选这个）或 **保持同步**。
 1. 点 **导入**。窗口会显示 **正在导入** 和进度。关掉窗口也不会中断，点 **完成** 即可。
 
-![SharePoint 导入对话框](/api/i/a28cc07d-c3ba-444a-b4cb-401bc5c1d96e/image/resource/a28cc07d-c3ba-444a-b4cb-401bc5c1d96e/898e1cbf-5267-4e93-99d2-24ddd24780d2.png)
+![SharePoint 导入对话框](https://dokki.one/api/i/a28cc07d-c3ba-444a-b4cb-401bc5c1d96e/image/resource/a28cc07d-c3ba-444a-b4cb-401bc5c1d96e/898e1cbf-5267-4e93-99d2-24ddd24780d2.png)
 
 _在 __**来源**__（英文界面为 __**Source**__）选 __**SharePoint**__，在 __**导入什么**__（__**What to bring in**__）的 __**指定的item**__（__**Specific items**__）中每行粘贴一个文件或文件夹链接，并在 __**导入之后**__（__**After importing**__）选 __**只复制一次**__（__**Copy once**__）。_
 
