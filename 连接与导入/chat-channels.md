@@ -35,7 +35,7 @@ Canonical source: [https://dokki.one/pub/docs/chat-channels](https://dokki.one/p
 - 适合在聊天里问问题、要摘要、跟进事项。复杂的编辑和权限管理，请回到 Dokki 里做。
 - 私有化部署的服务器暂不支持钉钉、飞书和 Teams，页面上会写明「私有化服务器上暂不可用」。
 
-![聊天软件页](/api/i/ff29b347-26ef-4b7f-a96e-7f7b2bd75cc3/image/resource/ff29b347-26ef-4b7f-a96e-7f7b2bd75cc3/d7c2a3e2-e506-4058-b1ba-b4f21b212498.png)
+![聊天软件页](https://dokki.one/api/i/ff29b347-26ef-4b7f-a96e-7f7b2bd75cc3/image/resource/ff29b347-26ef-4b7f-a96e-7f7b2bd75cc3/d7c2a3e2-e506-4058-b1ba-b4f21b212498.png)
 
 _在 __**连接**__ 的 __**聊天软件**__（英文界面为 __**Chat apps**__）中，各个聊天软件各占一行，依次是微信、Slack、钉钉、飞书、Microsoft Teams 和邮件。Slack 在这个部署上没有配置，按钮是灰色的；邮件一行的按钮是 __**打开 Agent**__（__**Open agents**__）；最下面是折叠的 __**更多渠道**__，其中有 2 个计划中。_
 
@@ -50,7 +50,7 @@ _在 __**连接**__ 的 __**聊天软件**__（英文界面为 __**Chat apps**__
 
 > **注意：** AppSecret、客户端密钥和 token 等凭据，请只填入连接表单。不要贴进文档、聊天或代码仓库。
 
-![连接钉钉机器人](/api/i/ff29b347-26ef-4b7f-a96e-7f7b2bd75cc3/image/resource/ff29b347-26ef-4b7f-a96e-7f7b2bd75cc3/624c7356-0923-4c21-a9b2-302a4ead6110.png)
+![连接钉钉机器人](https://dokki.one/api/i/ff29b347-26ef-4b7f-a96e-7f7b2bd75cc3/image/resource/ff29b347-26ef-4b7f-a96e-7f7b2bd75cc3/624c7356-0923-4c21-a9b2-302a4ead6110.png)
 
 _在 __**连接钉钉机器人**__（英文界面为 __**Connect a DingTalk robot**__）中选择 __**由哪个 Agent 回复**__，__**消息接收模式**__ 选 __**Stream（推荐）**__，填写 __**组织 ID（CorpId）**__、__**AppKey（ClientId）**__ 和 __**AppSecret（ClientSecret）**__；__**机器人编码**__ 可以留空，最后点击 __**保存连接**__。_
 
