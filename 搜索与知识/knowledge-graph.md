@@ -38,7 +38,7 @@ Canonical source: [https://dokki.one/pub/docs/knowledge-graph](https://dokki.one
 
 也可以在工作区首页的 **关系星图** 小组件中点击 **打开关系星图**。
 
-![从更多应用打开关系星图](/api/i/d5596fd3-c660-424f-b699-5517f5fe822f/image/resource/d5596fd3-c660-424f-b699-5517f5fe822f/dc74c195-293e-4a98-bdaf-e72dc2545045.jpg)
+![从更多应用打开关系星图](https://dokki.one/api/i/d5596fd3-c660-424f-b699-5517f5fe822f/image/resource/d5596fd3-c660-424f-b699-5517f5fe822f/dc74c195-293e-4a98-bdaf-e72dc2545045.jpg)
 
 _在左侧主导航的 __**更多应用**__（英文界面为 __**More apps**__）中选择 __**关系图谱**__（__**Relationship Atlas**__），打开 __**关系星图**__ 页面。_
 
@@ -62,7 +62,7 @@ _在左侧主导航的 __**更多应用**__（英文界面为 __**More apps**__�
 - **实体提及**
 - **知识关系**
 
-![关系星图的视角按钮与关系图层下拉菜单](/api/i/d5596fd3-c660-424f-b699-5517f5fe822f/image/resource/d5596fd3-c660-424f-b699-5517f5fe822f/682d5b66-db57-4b73-bdda-a483bc5eb84b.png)
+![关系星图的视角按钮与关系图层下拉菜单](https://dokki.one/api/i/d5596fd3-c660-424f-b699-5517f5fe822f/image/resource/d5596fd3-c660-424f-b699-5517f5fe822f/682d5b66-db57-4b73-bdda-a483bc5eb84b.png)
 
 _在星图上方切换 __**综合关系**__（英文界面为 __**All relations**__）、__**资源结构**__（__**Resource structure**__）和 __**知识关系**__（__**Knowledge relations**__），点击 __**关系图层**__（__**Relationship layers**__）按钮可在下拉菜单中开关 __**工作区**__、__**目录结构**__、__**资源引用**__、__**实体提及**__（__**Mentions**__）和 __**知识关系**__ 五个图层。_
 
@@ -77,7 +77,7 @@ _在星图上方切换 __**综合关系**__（英文界面为 __**All relations*
 1. 单击一条连线，可以查看这条关系的 **关系路径** 和证据数量，例如 **3 条可见证据**。
 1. 要打开资源本身，双击资源节点，或在详情中点击 **打开资源**。
 
-![关系星图右侧节点详情面板](/api/i/d5596fd3-c660-424f-b699-5517f5fe822f/image/resource/d5596fd3-c660-424f-b699-5517f5fe822f/f07891f4-26c5-4da8-9d14-85201ffaec53.jpg)
+![关系星图右侧节点详情面板](https://dokki.one/api/i/d5596fd3-c660-424f-b699-5517f5fe822f/image/resource/d5596fd3-c660-424f-b699-5517f5fe822f/f07891f4-26c5-4da8-9d14-85201ffaec53.jpg)
 
 _单击资源节点后，右侧详情面板显示节点名称与具体资源类型副标题，以及 __**类型**__（英文界面为 __**Type**__，显示如 resource）、__**连接数**__（__**Connected**__）、相连关系和底部的 __**打开资源**__（__**Open resource**__）按钮。_
 
