@@ -30,11 +30,11 @@ Canonical source: [https://dokki.one/pub/docs/agent-%E9%82%AE%E7%AE%B1](https://
 1. 在 **Agent 专属邮箱** 的输入框中，输入地址的前半部分，例如 `weekly`，地址就是 `weekly@agent.dokki.one`。也可以留空，系统会根据 Agent 名称自动生成。
 1. 点击 **创建地址**。
 
-![分享与权限选项卡中的邮箱一行](/api/i/e74500c2-0e2b-4200-affd-46369cf764e0/image/resource/e74500c2-0e2b-4200-affd-46369cf764e0/e2620d5c-b7ff-4ea1-aaaf-e6b240d34224.png)
+![分享与权限选项卡中的邮箱一行](https://dokki.one/api/i/e74500c2-0e2b-4200-affd-46369cf764e0/image/resource/e74500c2-0e2b-4200-affd-46369cf764e0/e2620d5c-b7ff-4ea1-aaaf-e6b240d34224.png)
 
 _在 __**分享与权限**__（英文界面为 __**Sharing & permissions**__）的 __**分享**__ 分组中点击 __**邮箱**__（__**Email**__）。_
 
-![创建 Agent 邮箱地址](/api/i/e74500c2-0e2b-4200-affd-46369cf764e0/image/resource/e74500c2-0e2b-4200-affd-46369cf764e0/d276a25c-03d3-4c19-bda1-1efec65c1c84.png)
+![创建 Agent 邮箱地址](https://dokki.one/api/i/e74500c2-0e2b-4200-affd-46369cf764e0/image/resource/e74500c2-0e2b-4200-affd-46369cf764e0/d276a25c-03d3-4c19-bda1-1efec65c1c84.png)
 
 _输入地址前缀（后面固定是 _`@agent.dokki.one`_），点击 __**创建地址**__（英文界面为 __**Create address**__）。_
 
