@@ -35,9 +35,9 @@ Canonical source: [https://dokki.one/pub/docs/public-sites](https://dokki.one/pu
 | **外观** | 选择站点类型、主题、首页和导航 |
 | **站点设置** | 管理公开地址、收录、语言、GitHub 同步和自定义域名 |
 
-![更多应用菜单](/api/i/cc7b281a-1c00-4d44-b0d0-da980297d9d8/image/resource/cc7b281a-1c00-4d44-b0d0-da980297d9d8/f22acb9b-f5d7-4a05-b5b0-0ffabf41c29d.png)
+![更多应用菜单](https://dokki.one/api/i/cc7b281a-1c00-4d44-b0d0-da980297d9d8/image/resource/cc7b281a-1c00-4d44-b0d0-da980297d9d8/f22acb9b-f5d7-4a05-b5b0-0ffabf41c29d.png)
 
-![站点概览](/api/i/cc7b281a-1c00-4d44-b0d0-da980297d9d8/image/resource/cc7b281a-1c00-4d44-b0d0-da980297d9d8/16dc6790-ff6c-46bc-b81f-7be04e67bbcc.png)
+![站点概览](https://dokki.one/api/i/cc7b281a-1c00-4d44-b0d0-da980297d9d8/image/resource/cc7b281a-1c00-4d44-b0d0-da980297d9d8/16dc6790-ff6c-46bc-b81f-7be04e67bbcc.png)
 
 _在 __**更多应用**__ 菜单中选择 __**站点**__。还没有站点时，__**概览**__（英文界面为 __**Overview**__）的 __**站点状态**__ 卡片显示 __**未配置**__，点击 __**配置站点**__（__**Configure site**__）开始创建。_
 
@@ -47,7 +47,7 @@ _在 __**更多应用**__ 菜单中选择 __**站点**__。还没有站点时，
 1. 在 **站点路径** 中输入站点的地址，例如 `demo-docs`。只能用小写字母、数字和连字符，连字符只能放在单词之间。
 1. 点击 **创建**。
 
-![站点路径](/api/i/cc7b281a-1c00-4d44-b0d0-da980297d9d8/image/resource/cc7b281a-1c00-4d44-b0d0-da980297d9d8/b4155011-b760-4e24-b397-05e2af78e9c8.png)
+![站点路径](https://dokki.one/api/i/cc7b281a-1c00-4d44-b0d0-da980297d9d8/image/resource/cc7b281a-1c00-4d44-b0d0-da980297d9d8/b4155011-b760-4e24-b397-05e2af78e9c8.png)
 
 _在 __**站点设置**__（英文界面为 __**Site settings**__）中输入 __**站点路径**__（__**Site path**__），点击 __**创建**__（__**Create**__）。_
 
@@ -63,7 +63,7 @@ _在 __**站点设置**__（英文界面为 __**Site settings**__）中输入 __
 
 列表上方可以按状态筛选：**全部**、**有更新**、**未发布**、**已发布**。
 
-![内容列表](/api/i/cc7b281a-1c00-4d44-b0d0-da980297d9d8/image/resource/cc7b281a-1c00-4d44-b0d0-da980297d9d8/440fe298-6458-45d4-907f-aea61d945525.png)
+![内容列表](https://dokki.one/api/i/cc7b281a-1c00-4d44-b0d0-da980297d9d8/image/resource/cc7b281a-1c00-4d44-b0d0-da980297d9d8/440fe298-6458-45d4-907f-aea61d945525.png)
 
 _在 __**内容**__（英文界面为 __**Content**__）中搜索、按状态筛选，并查看每项内容的状态和 __**最后发布**__ 时间；未发布的行有 __**发布**__（__**Publish**__），已发布的行有 __**头图与 SEO**__（__**Cover & SEO**__），有更新的行还有 __**提交**__（__**Commit**__）。_
 
@@ -93,11 +93,11 @@ _在 __**内容**__（英文界面为 __**Content**__）中搜索、按状态筛
 
 选择 **网站** 后，地址变为 `https://dokki.one/site/demo-docs`，原来的 `/pub/` 地址会自动跳转。在 **首页** 中选择一个已发布的 Artifact 作为首页，点击 **保存**。想做博客这样的板块，可以点击 **新增集合**，填写 **路径**、**文件夹** 和 **文章模板**，把一个文件夹里的文档用同一个模板展示出来。之后换了模板，点击 **更新发布** 让已发布的页面用上新模板。
 
-![外观：站点类型和主题](/api/i/cc7b281a-1c00-4d44-b0d0-da980297d9d8/image/resource/cc7b281a-1c00-4d44-b0d0-da980297d9d8/3ae9ce7e-9dc7-4e03-9ae6-dbc126798f76.png)
+![外观：站点类型和主题](https://dokki.one/api/i/cc7b281a-1c00-4d44-b0d0-da980297d9d8/image/resource/cc7b281a-1c00-4d44-b0d0-da980297d9d8/3ae9ce7e-9dc7-4e03-9ae6-dbc126798f76.png)
 
-![外观：强调色和实时预览](/api/i/cc7b281a-1c00-4d44-b0d0-da980297d9d8/image/resource/cc7b281a-1c00-4d44-b0d0-da980297d9d8/51e2cf08-f414-4650-b2b2-efad8ad90f37.png)
+![外观：强调色和实时预览](https://dokki.one/api/i/cc7b281a-1c00-4d44-b0d0-da980297d9d8/image/resource/cc7b281a-1c00-4d44-b0d0-da980297d9d8/51e2cf08-f414-4650-b2b2-efad8ad90f37.png)
 
-![外观：首页体验](/api/i/cc7b281a-1c00-4d44-b0d0-da980297d9d8/image/resource/cc7b281a-1c00-4d44-b0d0-da980297d9d8/c0b3f18d-ed2b-4859-8dd3-84da1ecaa039.png)
+![外观：首页体验](https://dokki.one/api/i/cc7b281a-1c00-4d44-b0d0-da980297d9d8/image/resource/cc7b281a-1c00-4d44-b0d0-da980297d9d8/c0b3f18d-ed2b-4859-8dd3-84da1ecaa039.png)
 
 _在 __**外观**__（英文界面为 __**Appearance**__）中，页面较长，从上到下依次是 __**站点类型**__ 和 __**主题**__，__**强调色**__ 和 __**实时预览**__，以及 __**首页体验**__ 和 __**导航标签**__（__**Site type**__、__**Theme**__、__**Accent color**__、__**Live preview**__、__**Homepage experience**__）。_
 
@@ -114,7 +114,7 @@ _在 __**外观**__（英文界面为 __**Appearance**__）中，页面较长，
 - 在 **GitHub Markdown 同步** 中，把已发布的页面以 Markdown 形式同步到 GitHub 仓库。
 - 绑定 **自定义域名**。
 
-![站点设置](/api/i/cc7b281a-1c00-4d44-b0d0-da980297d9d8/image/resource/cc7b281a-1c00-4d44-b0d0-da980297d9d8/f003c7a4-d25a-4d4a-94a2-b9232003ba56.png)
+![站点设置](https://dokki.one/api/i/cc7b281a-1c00-4d44-b0d0-da980297d9d8/image/resource/cc7b281a-1c00-4d44-b0d0-da980297d9d8/f003c7a4-d25a-4d4a-94a2-b9232003ba56.png)
 
 _在 __**站点设置**__（英文界面为 __**Site settings**__）中查看站点是否 __**在线**__（__**Live**__），并管理收录和站点路径。_
 
