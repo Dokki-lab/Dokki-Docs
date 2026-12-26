@@ -48,7 +48,7 @@ Canonical source: [https://dokki.one/pub/docs/workspace-templates](https://dokki
 | **社区** | 别人公开发布的模板 |
 | **我的模板** | 你自己存下的模板 |
 
-![选择模板界面](/api/i/26a6ddac-8048-4b68-a942-4ac0201daa5f/image/resource/26a6ddac-8048-4b68-a942-4ac0201daa5f/63343468-ff29-4384-bfb6-0aef8de89b18.png)
+![选择模板界面](https://dokki.one/api/i/26a6ddac-8048-4b68-a942-4ac0201daa5f/image/resource/26a6ddac-8048-4b68-a942-4ac0201daa5f/63343468-ff29-4384-bfb6-0aef8de89b18.png)
 
 _在 __**选择模板**__（英文界面为 __**Choose a template**__）中可搜索或按标签筛选模板，默认选中 __**从空白开始**__（__**Start blank**__），右侧显示 __**预览**__（__**PREVIEW**__），选定后点击卡片上的 __**使用模板**__（__**Use template**__）。_
 
@@ -77,7 +77,7 @@ _在 __**选择模板**__（英文界面为 __**Choose a template**__）中可�
 
 安装失败时选 **再试一次**。
 
-![模板安装完成窗口](/api/i/26a6ddac-8048-4b68-a942-4ac0201daa5f/image/resource/26a6ddac-8048-4b68-a942-4ac0201daa5f/7a2be22c-b3fe-4d5e-a4af-acd7ce24c604.png)
+![模板安装完成窗口](https://dokki.one/api/i/26a6ddac-8048-4b68-a942-4ac0201daa5f/image/resource/26a6ddac-8048-4b68-a942-4ac0201daa5f/7a2be22c-b3fe-4d5e-a4af-acd7ce24c604.png)
 
 _模板安装完成后，窗口显示模板名称、__**可以用了**__（英文界面为 __**Ready**__）、__**装了这些**__（__**What was installed**__）和 __**先试这件事**__（__**First thing to try**__），底部有 __**打开工作区**__（__**Open workspace**__）和 __**完成**__（__**Done**__）。_
 
