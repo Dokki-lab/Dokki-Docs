@@ -42,9 +42,9 @@ Canonical source: [https://dokki.one/pub/docs/forms](https://dokki.one/pub/docs/
 1. 表单编辑页打开后，在 **表单标题** 中输入「云帆协同 试用申请」。
 1. 在 **告诉填写者这个表单的用途（可选）** 中输入说明，例如「填写以下信息，我们的销售顾问将在 1 个工作日内与您联系。」
 
-![效率工具子菜单中的表单选项](/api/i/17fe8c57-c9e8-4997-83e5-55e8fbf90f74/image/resource/17fe8c57-c9e8-4997-83e5-55e8fbf90f74/687f22f3-f616-4be4-86bf-cfe02e20a2a9.png)
+![效率工具子菜单中的表单选项](https://dokki.one/api/i/17fe8c57-c9e8-4997-83e5-55e8fbf90f74/image/resource/17fe8c57-c9e8-4997-83e5-55e8fbf90f74/687f22f3-f616-4be4-86bf-cfe02e20a2a9.png)
 
-![新建表单对话框](/api/i/17fe8c57-c9e8-4997-83e5-55e8fbf90f74/image/resource/17fe8c57-c9e8-4997-83e5-55e8fbf90f74/c17c1a93-a93c-458c-9389-69b6f8c86f78.png)
+![新建表单对话框](https://dokki.one/api/i/17fe8c57-c9e8-4997-83e5-55e8fbf90f74/image/resource/17fe8c57-c9e8-4997-83e5-55e8fbf90f74/c17c1a93-a93c-458c-9389-69b6f8c86f78.png)
 
 _先在 __**效率工具**__（英文界面为 __**Productivity**__）子菜单中选择 __**表单**__（__**Form**__），再在打开的 __**新建**__（__**New**__）对话框中选择 __**空白表单**__（__**Blank form**__）、__**从现有表格创建**__（__**From a table you have**__）或下方表单模板。_
 
@@ -62,7 +62,7 @@ _先在 __**效率工具**__（英文界面为 __**Productivity**__）子菜单�
 1. 在 **选择问题类型** 中选择题型。
 1. 输入问题标题，例如「公司名称」。
 
-![表单添加问题与选择问题类型菜单](/api/i/17fe8c57-c9e8-4997-83e5-55e8fbf90f74/image/resource/17fe8c57-c9e8-4997-83e5-55e8fbf90f74/71837f1f-7006-4531-902c-63b365154806.png)
+![表单添加问题与选择问题类型菜单](https://dokki.one/api/i/17fe8c57-c9e8-4997-83e5-55e8fbf90f74/image/resource/17fe8c57-c9e8-4997-83e5-55e8fbf90f74/71837f1f-7006-4531-902c-63b365154806.png)
 
 _点击 __**添加问题**__（英文界面为 __**Add question**__）或区块间的 ＋ 后，先选择 __**问题**__（__**Question**__），再在 __**选择问题类型**__（__**Choose a question type**__）中挑选 10 种题型之一。_
 
@@ -128,7 +128,7 @@ _点击 __**添加问题**__（英文界面为 __**Add question**__）或区块�
 1. 打开顶部的 **开始收集** 开关，开关会显示 **收集中**。
 1. 点击 **复制链接**，把链接发给客户或贴到官网上。
 
-![表单顶部开始收集开关与复制链接按钮](/api/i/17fe8c57-c9e8-4997-83e5-55e8fbf90f74/image/resource/17fe8c57-c9e8-4997-83e5-55e8fbf90f74/013ec6b4-aa6a-49cd-ac83-af7ef9bff2fb.png)
+![表单顶部开始收集开关与复制链接按钮](https://dokki.one/api/i/17fe8c57-c9e8-4997-83e5-55e8fbf90f74/image/resource/17fe8c57-c9e8-4997-83e5-55e8fbf90f74/013ec6b4-aa6a-49cd-ac83-af7ef9bff2fb.png)
 
 _打开顶部 __**开始收集**__（关闭时为 __**Start collecting**__，开启后显示 __**收集中**__ / __**Collecting**__）开关后，旁边出现 __**复制链接**__（__**Copy link**__）按钮，左侧为 __**预览**__（__**Preview**__）。_
 
@@ -144,9 +144,9 @@ _打开顶部 __**开始收集**__（关闭时为 __**Start collecting**__，开
 
 在表单编辑页切换到 **回复** 选项卡，可以看到汇总。例如「云帆协同 试用申请」已收到 8 份回复时，页面顶部显示 **共 8 条回复**。
 
-![表单回复选项卡的统计汇总](/api/i/17fe8c57-c9e8-4997-83e5-55e8fbf90f74/image/resource/17fe8c57-c9e8-4997-83e5-55e8fbf90f74/165a03f3-6d33-47c2-854b-a47ab34dc7c6.jpg)
+![表单回复选项卡的统计汇总](https://dokki.one/api/i/17fe8c57-c9e8-4997-83e5-55e8fbf90f74/image/resource/17fe8c57-c9e8-4997-83e5-55e8fbf90f74/165a03f3-6d33-47c2-854b-a47ab34dc7c6.jpg)
 
-![表单回复选项卡的单条回复明细](/api/i/17fe8c57-c9e8-4997-83e5-55e8fbf90f74/image/resource/17fe8c57-c9e8-4997-83e5-55e8fbf90f74/6809476d-5109-4487-b7b4-fa7803e9b671.jpg)
+![表单回复选项卡的单条回复明细](https://dokki.one/api/i/17fe8c57-c9e8-4997-83e5-55e8fbf90f74/image/resource/17fe8c57-c9e8-4997-83e5-55e8fbf90f74/6809476d-5109-4487-b7b4-fa7803e9b671.jpg)
 
 _在 __**回复**__（英文界面为 __**Responses**__）选项卡顶部查看 __**共 8 条回复**__（__**Total responses**__）、__**刷新**__（__**Refresh**__）图标和 __**用 Agent 总结**__（__**Summarize with Agent**__），下方依次为各题统计与单条回复明细（直接点击某条回复即可在表格中打开对应行）。_
 
