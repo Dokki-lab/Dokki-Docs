@@ -41,7 +41,7 @@ Canonical source: [https://dokki.one/pub/docs/connectors](https://dokki.one/pub/
 1. 在弹出的窗口中登录该应用，并完成授权。确认选中的是你想用的账号。
 1. 回到 Dokki，看到 **应用已连接。** 的提示即可。
 
-![连接应用页](/api/i/c9231887-2dcf-4b79-a850-24a449ea9d70/image/resource/c9231887-2dcf-4b79-a850-24a449ea9d70/90bd41e3-0f8d-49e6-a644-0fd35b04a1c1.png)
+![连接应用页](https://dokki.one/api/i/c9231887-2dcf-4b79-a850-24a449ea9d70/image/resource/c9231887-2dcf-4b79-a850-24a449ea9d70/90bd41e3-0f8d-49e6-a644-0fd35b04a1c1.png)
 
 _在 __**连接**__ 的 __**MCP 应用**__ 标签中，搜索应用、浏览分类；右上角显示已连接的数量，旁边是 __**添加自定义**__，下面先列出 __**为你推荐**__ 的应用（英文界面为 __**Connect apps**__、__**Add custom**__）。_
 
@@ -62,7 +62,7 @@ _在 __**连接**__ 的 __**MCP 应用**__ 标签中，搜索应用、浏览分�
 
 X 单独处理：点击 **连接**，使用你的 X 账号登录。发帖和私信会先等你确认。
 
-![小红书的连接窗口](/api/i/c9231887-2dcf-4b79-a850-24a449ea9d70/image/resource/c9231887-2dcf-4b79-a850-24a449ea9d70/33fdab36-728d-426d-9697-827ea7f7e0e5.png)
+![小红书的连接窗口](https://dokki.one/api/i/c9231887-2dcf-4b79-a850-24a449ea9d70/image/resource/c9231887-2dcf-4b79-a850-24a449ea9d70/33fdab36-728d-426d-9697-827ea7f7e0e5.png)
 
 _点击小红书一行的 __**连接**__，窗口里只有 __**Dokki 浏览器**__，按钮是 __**在新会话中打开**__（英文界面为 __**Dokki Browser**__、__**Open in a new conversation**__）。_
 
@@ -102,7 +102,7 @@ _点击小红书一行的 __**连接**__，窗口里只有 __**Dokki 浏览器**
 1. 点击 **保存连接**。选择 OAuth 登录时，按钮是 **登录并保存**，完成授权即可。
 1. 点击 **完成**。
 
-![添加自定义 MCP](/api/i/c9231887-2dcf-4b79-a850-24a449ea9d70/image/resource/c9231887-2dcf-4b79-a850-24a449ea9d70/4d2e9c10-3562-457b-906a-5d9134febf41.png)
+![添加自定义 MCP](https://dokki.one/api/i/c9231887-2dcf-4b79-a850-24a449ea9d70/image/resource/c9231887-2dcf-4b79-a850-24a449ea9d70/4d2e9c10-3562-457b-906a-5d9134febf41.png)
 
 _在 __**添加自定义 MCP**__ 对话框中填写名称和 MCP 地址，选择验证方式；__**测试连接**__、__**取消**__ 和 __**保存连接**__ 都在对话框底部（英文界面为 __**Add custom MCP**__、__**Test connection**__、__**Save connection**__）。_
 
