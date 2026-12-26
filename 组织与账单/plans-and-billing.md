@@ -26,7 +26,7 @@ Canonical source: [https://dokki.one/pub/docs/plans-and-billing](https://dokki.o
 
 页面最上方显示 **当前方案**、**成员**、**计费席位** 和 **每席位 / 月**。自助订阅方案显示 **账单概览**、续订日期以及 **比较方案**、**管理账单** 按钮；Enterprise 合约组织则显示合约标记与 **管理许可证** 按钮。下方依次是 **AI 额外用量**、**成员加购** 和 **AI 点数预算**。
 
-![方案与账单页顶部方案卡片](/api/i/2d258045-d31c-4e55-b91e-0b186ad4f7cf/image/resource/2d258045-d31c-4e55-b91e-0b186ad4f7cf/f4a17ad7-a08c-405b-aa71-ae520f785c1e.jpg)
+![方案与账单页顶部方案卡片](https://dokki.one/api/i/2d258045-d31c-4e55-b91e-0b186ad4f7cf/image/resource/2d258045-d31c-4e55-b91e-0b186ad4f7cf/f4a17ad7-a08c-405b-aa71-ae520f785c1e.jpg)
 
 _**方案与账单**__（英文界面为 __**Plan & billing**__）页顶部显示 __**当前方案**__（__**CURRENT PLAN**__）、__**成员**__（__**Members**__）、__**计费席位**__（__**Billed seats**__）和 __**管理许可证**__（__**Manage licenses**__）；合约组织不显示续订日期、__**比较方案**__ 和 __**管理账单**__。_
 
@@ -72,7 +72,7 @@ Credits 是 Dokki 计算 AI 用量的单位，部分界面也称为积分。对�
 1. 在 **AI 额外用量** 中，从 **为共享额外用量充值** 下选择一档充值数量（10,000、50,000 或 200,000 积分）。
 1. 按页面提示完成付款。
 
-![AI 额外用量充值卡片](/api/i/2d258045-d31c-4e55-b91e-0b186ad4f7cf/image/resource/2d258045-d31c-4e55-b91e-0b186ad4f7cf/7be1c4ec-c4a4-45fc-b98c-e29acfed9f4f.png)
+![AI 额外用量充值卡片](https://dokki.one/api/i/2d258045-d31c-4e55-b91e-0b186ad4f7cf/image/resource/2d258045-d31c-4e55-b91e-0b186ad4f7cf/7be1c4ec-c4a4-45fc-b98c-e29acfed9f4f.png)
 
 _在 __**AI 额外用量**__（英文界面为 __**AI extra usage**__）卡片中查看 __**共享充值池**__（__**Shared recharge pool**__）、__**可用共享余额**__（__**Available shared balance**__）与 __**累计充值**__（__**Total recharged**__），并从 __**为共享额外用量充值**__（__**Recharge shared Extra Usage**__）中选择充值档位。_
 
@@ -113,9 +113,9 @@ _在 __**AI 额外用量**__（英文界面为 __**AI extra usage**__）卡片�
 
 每位成员可以同时有一个 AI 加购和一个 Creator 加购。授权全部分配后，要先增加授权，或从某位成员那里收回。
 
-![成员加购卡片（AI 分组）](/api/i/2d258045-d31c-4e55-b91e-0b186ad4f7cf/image/resource/2d258045-d31c-4e55-b91e-0b186ad4f7cf/c5ae7311-8af1-48c5-be8c-f63ed67f987c.jpg)
+![成员加购卡片（AI 分组）](https://dokki.one/api/i/2d258045-d31c-4e55-b91e-0b186ad4f7cf/image/resource/2d258045-d31c-4e55-b91e-0b186ad4f7cf/c5ae7311-8af1-48c5-be8c-f63ed67f987c.jpg)
 
-![成员加购卡片（Creator 与 MCP 分组）](/api/i/2d258045-d31c-4e55-b91e-0b186ad4f7cf/image/resource/2d258045-d31c-4e55-b91e-0b186ad4f7cf/c6c62ee2-f692-4087-af59-5fa65b5d0227.jpg)
+![成员加购卡片（Creator 与 MCP 分组）](https://dokki.one/api/i/2d258045-d31c-4e55-b91e-0b186ad4f7cf/image/resource/2d258045-d31c-4e55-b91e-0b186ad4f7cf/c6c62ee2-f692-4087-af59-5fa65b5d0227.jpg)
 
 _在 __**成员加购**__（英文界面为 __**Member add-ons**__）中列出 __**AI**__、__**Creator · 音视频**__（__**Creator · audio and video**__）和 __**MCP**__ 三组加购项；尚未购买授权时显示 __**未购买**__（__**No licenses**__），合约组织的 __**分配成员**__（__**Assign members**__）按钮不可点击。_
 
@@ -138,9 +138,9 @@ _在 __**成员加购**__（英文界面为 __**Member add-ons**__）中列出 _
 1. 在这位成员的 **许可证** 列中选择新的许可证。
 1. 在确认框中点击 **确认变更**。
 
-![许可证卡片与申请区](/api/i/2d258045-d31c-4e55-b91e-0b186ad4f7cf/image/resource/2d258045-d31c-4e55-b91e-0b186ad4f7cf/0c0acc1f-c2bd-4808-8650-0b6aa5212a02.jpg)
+![许可证卡片与申请区](https://dokki.one/api/i/2d258045-d31c-4e55-b91e-0b186ad4f7cf/image/resource/2d258045-d31c-4e55-b91e-0b186ad4f7cf/0c0acc1f-c2bd-4808-8650-0b6aa5212a02.jpg)
 
-![成员许可证表格](/api/i/2d258045-d31c-4e55-b91e-0b186ad4f7cf/image/resource/2d258045-d31c-4e55-b91e-0b186ad4f7cf/ca3b6bb8-b0e9-4c4b-a326-2f7db61fa6a7.jpg)
+![成员许可证表格](https://dokki.one/api/i/2d258045-d31c-4e55-b91e-0b186ad4f7cf/image/resource/2d258045-d31c-4e55-b91e-0b186ad4f7cf/ca3b6bb8-b0e9-4c4b-a326-2f7db61fa6a7.jpg)
 
 _点击侧栏 __**席位**__（英文界面为 __**Seats**__）打开 __**许可证**__（__**Licenses**__）页：上方按许可证类型显示已分配数量（__**N / M assigned**__）与 __**许可证申请**__（__**License requests**__），下方在 __**成员许可证**__（__**Member licenses**__）表格的 __**许可证**__（__**License**__）列中为成员切换许可证。_
 
