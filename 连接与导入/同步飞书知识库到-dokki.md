@@ -40,13 +40,13 @@ Canonical source: [https://dokki.one/pub/docs/%E5%90%8C%E6%AD%A5%E9%A3%9E%E4%B9%
 1. 打开开发者后台：国内飞书为 open.feishu.cn，Lark 为 open.larksuite.com。如果你加入了多个组织，点击右上角头像，在 **切换账号** 中切到知识库所属的组织。
 1. 在 **企业自建应用** 中点击 **创建企业自建应用**。
 
-![开发者后台首页](/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/491e1ae6-fb17-4338-b955-3dd22b2e317e.png)
+![开发者后台首页](https://dokki.one/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/491e1ae6-fb17-4338-b955-3dd22b2e317e.png)
 
 _在开发者后台的 __**企业自建应用**__ 中点击 __**创建企业自建应用**__（英文界面为 __**Custom Apps**__、__**Create Custom App**__）。_
 
 1. 填写 **应用名称** 和 **应用描述**，选择图标，点击 **创建**。
 
-![创建企业自建应用对话框](/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/70759044-04bc-4323-878a-7fafe9425c63.png)
+![创建企业自建应用对话框](https://dokki.one/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/70759044-04bc-4323-878a-7fafe9425c63.png)
 
 _在对话框中填写应用名称和应用描述，选择图标，点击 __**创建**__（英文界面为 __**Create**__）。应用名称会显示在知识库的成员列表里，建议取一个看得出用途的名称，例如“Dokki 同步”。_
 
@@ -54,7 +54,7 @@ _在对话框中填写应用名称和应用描述，选择图标，点击 __**�
 
 1. 进入应用后，在 **凭证与基础信息** 中找到 App ID 和 App Secret，第 5 步会用到。
 
-![凭证与基础信息](/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/f267e6fb-fd95-445c-b542-e18176b33e4f.png)
+![凭证与基础信息](https://dokki.one/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/f267e6fb-fd95-445c-b542-e18176b33e4f.png)
 
 _在 __**凭证与基础信息**__（英文界面为 __**Credentials & Basic Info**__）中，App ID 和 App Secret 旁边都有复制图标；App Secret 默认以星号显示。_
 
@@ -65,7 +65,7 @@ _在 __**凭证与基础信息**__（英文界面为 __**Credentials & Basic Inf
 1. 在左侧点击 **权限管理**。
 1. 点击 **批量导入/导出权限**（英文界面为 **Batch import/export scopes**）。应用已经有权限时，这个按钮收在 **批量处理**（**Batch Actions**）菜单里。
 
-![权限管理页](/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/c1e29468-aaa0-432c-867e-a042bb1a5b67.png)
+![权限管理页](https://dokki.one/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/c1e29468-aaa0-432c-867e-a042bb1a5b67.png)
 
 _在 __**权限管理**__（英文界面为 __**Permissions & Scopes**__）中点击 __**批量导入/导出权限**__。_
 
@@ -91,7 +91,7 @@ _在 __**权限管理**__（英文界面为 __**Permissions & Scopes**__）中�
 }
 ```
 
-![批量导入/导出权限对话框](/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/d0efa1d7-12e1-4e51-8160-280d29ff7d80.png)
+![批量导入/导出权限对话框](https://dokki.one/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/d0efa1d7-12e1-4e51-8160-280d29ff7d80.png)
 
 _在 __**批量导入/导出权限**__ 对话框的 __**Import**__ 选项卡中，编辑框里是上面的权限列表，粘贴后点击 __**下一步，确认新增权限**__（英文界面为 __**Next, Review New Scopes**__）。_
 
@@ -109,13 +109,13 @@ _在 __**批量导入/导出权限**__ 对话框的 __**Import**__ 选项卡中�
 
 1. 在左侧点击 **添加应用能力**，在 **机器人** 卡片上点击 **添加**。
 
-![添加应用能力](/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/340afddd-d8d5-46a7-be6a-3f55dfd7441f.png)
+![添加应用能力](https://dokki.one/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/340afddd-d8d5-46a7-be6a-3f55dfd7441f.png)
 
 _在 __**添加应用能力**__（英文界面为 __**Add Features**__）中，点击 __**机器人**__（__**Bot**__）卡片上的 __**添加**__（__**Add**__）。已经添加过的应用，卡片上显示“配置”。_
 
 1. 在左侧点击 **版本管理与发布**，点击 **创建版本**（英文界面为 **Create Version**），填写版本号和更新说明后保存。随后会弹出确认提交发布申请的对话框（英文界面为 **Submit the release request?**），点击其中的提交按钮（**Submit for release**）。
 
-![版本管理与发布](/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/37f9c331-bd44-421c-a999-109a006b40b0.png)
+![版本管理与发布](https://dokki.one/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/37f9c331-bd44-421c-a999-109a006b40b0.png)
 
 _在 __**版本管理与发布**__（英文界面为 __**Version Management & Release**__）中创建版本。发布后，版本状态显示“已发布”（英文界面为 __**Released**__），应用名称旁的标记变为 __**Enabled**__。_
 
@@ -125,31 +125,31 @@ _在 __**版本管理与发布**__（英文界面为 __**Version Management & Re
 
 1. 打开要同步的知识库，点击左下角的齿轮图标（**设置**）。
 
-![知识库设置入口](/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/2124f1ef-8ae0-49ef-8ecf-8e4c4bb9c5ca.png)
+![知识库设置入口](https://dokki.one/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/2124f1ef-8ae0-49ef-8ecf-8e4c4bb9c5ca.png)
 
 _知识库侧边栏左下角的齿轮图标是 __**设置**__（英文界面为 __**Settings**__）。_
 
 1. 打开 **成员设置**（英文界面为 **Members** 选项卡），在 **角色与权限**（**Roles and permissions**）中选择 **可阅读的成员**（英文界面中是 **Viewer** 选项卡），点击 **添加成员**（**+ Add Member**）。
 
-![知识库成员设置](/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/dc854578-4497-4b23-83a1-9e1a46c32389.png)
+![知识库成员设置](https://dokki.one/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/dc854578-4497-4b23-83a1-9e1a46c32389.png)
 
 _在 __**成员设置**__ 的 __**角色与权限**__ 中选中 __**可阅读的成员**__，点击 __**添加成员**__；英文界面的角色选项卡依次是 __**Admin**__、__**Editor**__、__**Viewer**__。_
 
 1. 搜索第 1 步填写的应用名称，勾选这个应用，点击 **下一步**。
 
-![添加成员对话框](/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/60aab6de-ec18-4d0b-af75-d98df8c86000.png)
+![添加成员对话框](https://dokki.one/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/60aab6de-ec18-4d0b-af75-d98df8c86000.png)
 
 _在添加成员对话框中搜索应用名称，勾选结果里带应用图标的那一项，点击 __**下一步**__（英文界面为 __**Next**__）。_
 
 1. 不需要通知时，取消勾选 **发送通知**，点击 **确认**。勾选时按钮显示为 **发送**。
 
-![确认添加对话框](/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/27dd5966-443e-467f-8d1b-c336fe1cd547.png)
+![确认添加对话框](https://dokki.one/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/27dd5966-443e-467f-8d1b-c336fe1cd547.png)
 
 _不需要通知时，取消勾选 __**发送通知**__，点击 __**确认**__（英文界面为 __**Send a notification**__、__**Confirm**__）。_
 
 1. 应用出现在 **可阅读的成员** 列表中，并标为 App，这一步就完成了。
 
-![可阅读的成员列表](/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/013a4aba-a637-4df9-80cd-885c407e69eb.png)
+![可阅读的成员列表](https://dokki.one/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/013a4aba-a637-4df9-80cd-885c407e69eb.png)
 
 _应用出现在 __**可阅读的成员**__ 中，名称下方标为 App。_
 
@@ -162,20 +162,20 @@ _应用出现在 __**可阅读的成员**__ 中，名称下方标为 App。_
 1. 在左侧导航点击 **更多应用**，选择 **迁移**。如果你已把 **迁移** 拖到导航栏上，直接点它。
 1. 在 **连接** 中点击 **新增连接**。
 
-![迁移页的连接](/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/2b42f8e0-7487-439a-ac7f-03125c1d9faf.png)
+![迁移页的连接](https://dokki.one/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/2b42f8e0-7487-439a-ac7f-03125c1d9faf.png)
 
 _在 __**迁移**__（英文界面为 __**Migration**__）页的 __**连接**__（__**Connections**__）中点击 __**新增连接**__（__**Add connection**__）。还没有任何连接时，按钮显示在 __**还没有连接**__ 的提示下面。_
 
 1. 选择 **Feishu / Lark**。这个来源的表单会在同一个对话框里展开，不会另开一步。
 
-![新增连接对话框](/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/4223b66a-a1c8-464f-b0c9-74bbd3741483.png)
+![新增连接对话框](https://dokki.one/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/4223b66a-a1c8-464f-b0c9-74bbd3741483.png)
 
 _在 __**新增连接**__（英文界面为 __**Add a connection**__）中选择 __**Feishu / Lark**__，表单在下方展开。_
 
 1. 填写 App ID 和 App Secret。国内飞书在 **区域** 中填写 `feishu`；Lark 留空即可。**区域** 是可选的文本框，不是下拉选择。**Feishu / Lark API 令牌** 不用填写。
 1. 可以在 **该连接的名称** 中填一个好认的名称，然后往下滚动对话框，点击 **保存连接**。
 
-![Feishu / Lark 连接表单](/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/5eb06cc5-b526-4bd6-a6cc-b98967812348.png)
+![Feishu / Lark 连接表单](https://dokki.one/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/5eb06cc5-b526-4bd6-a6cc-b98967812348.png)
 
 _连接表单依次是 __**Feishu / Lark API 令牌**__、App ID、App Secret、__**区域**__、__**要开通的权限**__ 和 __**该连接的名称**__，最下面是 __**保存连接**__（英文界面为 __**Region**__、__**Permissions to enable**__、__**Name for this connection**__、__**Save connection**__）。对话框内容较长，需要往下滚动才能看到 __**保存连接**__。_
 
@@ -186,7 +186,7 @@ _连接表单依次是 __**Feishu / Lark API 令牌**__、App ID、App Secret、
 
 保存后，对话框不会关闭，**要开通的权限** 的每一项右边会出现勾（已开通）或问号（没有开通），下方显示 **检查时间** 和 **重新检查**。这里只检查权限有没有开通，不检查内容有没有分享给应用。
 
-![保存后的权限检查](/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/29d92b60-2b98-461d-83a7-bea531c194a0.png)
+![保存后的权限检查](https://dokki.one/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/29d92b60-2b98-461d-83a7-bea531c194a0.png)
 
 _保存连接后，__**要开通的权限**__ 旁边显示检查结果（英文界面为 __**Checked at**__、__**Check again**__）。必需的权限打勾；没有开通的可选权限显示问号。_
 
@@ -199,7 +199,7 @@ _保存连接后，__**要开通的权限**__ 旁边显示检查结果（英文�
 1. 在 **存放位置** 中选择要放入的文件夹，默认是 **工作区最上层**。
 1. 在 **导入之后** 中选择 **保持同步**，点击 **导入**。
 
-![导入对话框](/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/4b1821ad-00e9-47e2-aeaa-bdbfaf95ea0b.png)
+![导入对话框](https://dokki.one/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/4b1821ad-00e9-47e2-aeaa-bdbfaf95ea0b.png)
 
 _对话框标题是 __**导入到 …**__（图中为 __**导入到**__ 加工作区名称）。依次选择 __**来源**__、__**导入什么**__（__**指定的…**__，英文界面为 __**Specific items**__）、__**存放位置**__ 和 __**导入之后**__（__**保持同步**__，英文界面为 __**Keep in sync**__），再点击 __**导入**__（__**Import**__）。这个对话框较长，图中已缩小。_
 
@@ -216,7 +216,7 @@ _对话框标题是 __**导入到 …**__（图中为 __**导入到**__ 加工�
 
 **迁移** 页面的 **同步中** 列出所有保持同步的导入，显示已同步的项目数，以及上次和下次同步的时间。默认约每 15 分钟检查一次。
 
-![同步中](/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/1e9778e0-ff62-4686-b57e-4d66b0a9ebf0.png)
+![同步中](https://dokki.one/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/1e9778e0-ff62-4686-b57e-4d66b0a9ebf0.png)
 
 _在 __**同步中**__（英文界面为 __**Syncing**__）里，每条保持同步的导入会显示已同步的项目数、上次和下次同步的时间，行末是 ⋯ 按钮。_
 
@@ -226,13 +226,13 @@ _在 __**同步中**__（英文界面为 __**Syncing**__）里，每条保持同
 - **在 Feishu / Lark 打开**、**打开 Dokki 文件夹**。
 - **停止同步**：这条导入移到 **一次性导入**，已导入的文档保留，之后不再更新。随时可以点击 **改为保持同步** 恢复。
 
-![更多操作菜单](/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/8bc96811-24db-4d4e-9351-27d78b4d605e.png)
+![更多操作菜单](https://dokki.one/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/8bc96811-24db-4d4e-9351-27d78b4d605e.png)
 
 _点击 ⋯ 展开的菜单有 __**立即同步**__、__**在 Feishu / Lark 打开**__、__**打开 Dokki 文件夹**__，分隔线下面是 __**停止同步**__（英文界面为 __**Sync now**__、__**Stop syncing**__）。_
 
 点击导入的名称进入详情页，可以按 **全部**、**需要处理**、**暂不支持**、**已停止** 查看每一项的状态和原因。
 
-![导入详情页](/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/d70439c4-8d01-41df-b36f-10341d90657d.png)
+![导入详情页](https://dokki.one/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/d70439c4-8d01-41df-b36f-10341d90657d.png)
 
 _导入详情页的右上角有 __**立即同步**__ 和 ⋯ 按钮，下面按 __**全部**__、__**需要处理**__、__**暂不支持**__、__**已停止**__ 分组列出每一项（英文界面为 __**Sync now**__、__**All**__、__**Needs attention**__、__**Not supported yet**__、__**Stopped**__）。_
 
@@ -269,7 +269,7 @@ App Secret 可能被重置过。工作区管理员在 **迁移** → **连接** 
 
 Dokki 暂时不能导入思维笔记。知识库里的其他内容不受影响，会照常同步。
 
-![暂不支持的原因](/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/696b30b8-e3c2-4f82-aff6-2a1cc2077e2c.png)
+![暂不支持的原因](https://dokki.one/api/i/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/image/resource/dd1e1ff8-b6f2-41f0-b712-96743e6cc4d9/696b30b8-e3c2-4f82-aff6-2a1cc2077e2c.png)
 
 _在 __**暂不支持**__ 选项卡中，每一项会用橙色文字写明原因。图中是一篇思维笔记，英文界面里原因为 “Dokki cannot import mindnote items from Feishu / Lark.”，点击 __**查看服务商原始信息**__（英文界面为 __**Show provider message**__）可以看到飞书返回的原始错误。_
 
