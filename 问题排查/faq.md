@@ -146,11 +146,11 @@ AI 助手是右侧的对话面板，适合边工作边提问。Agent 是可以�
 1. 需要时在 **附件（选填）** 下点击 **添加文件**，附上截图或文件。最多 4 个文件，总大小不超过 4 MB，可以是图片、PDF、文本或 Office 文件。
 1. 点击 **提交工单**。
 
-![左侧主导航底部的帮助中心图标](/api/i/ec2aecab-60d6-4ee3-816e-8972e4cf6be2/image/resource/ec2aecab-60d6-4ee3-816e-8972e4cf6be2/039e8524-92ee-46c9-8dbe-b28ced00bc6e.png)
+![左侧主导航底部的帮助中心图标](https://dokki.one/api/i/ec2aecab-60d6-4ee3-816e-8972e4cf6be2/image/resource/ec2aecab-60d6-4ee3-816e-8972e4cf6be2/039e8524-92ee-46c9-8dbe-b28ced00bc6e.png)
 
 _点击主导航底部头像上方的 __**?**__ 图标打开帮助中心（鼠标悬停时浏览器会显示原生提示 __**打开帮助中心**__，英文界面为 __**Open Help Center**__）。_
 
-![帮助中心提交工单对话框](/api/i/ec2aecab-60d6-4ee3-816e-8972e4cf6be2/image/resource/ec2aecab-60d6-4ee3-816e-8972e4cf6be2/46b158bb-bd60-454e-9fc5-43e9d368c913.png)
+![帮助中心提交工单对话框](https://dokki.one/api/i/ec2aecab-60d6-4ee3-816e-8972e4cf6be2/image/resource/ec2aecab-60d6-4ee3-816e-8972e4cf6be2/46b158bb-bd60-454e-9fc5-43e9d368c913.png)
 
 _在 __**帮助中心**__ 对话框中，于 __**你需要哪类帮助？**__（英文界面为 __**What can we help with?**__）选择类型（如 __**问题反馈**__ __**Problem**__），填写标题和详细描述，按需在 __**附件（选填）**__（__**Attachments (optional)**__）下点击 __**添加文件**__（__**Add files**__），再点击 __**提交工单**__（__**Submit ticket**__）。_
 
