@@ -36,7 +36,7 @@ Canonical source: [https://dokki.one/pub/docs/a-tour-of-the-dokki-interface](htt
 | 主区域 | 打开的首页、文档、表格等内容 |
 | AI 面板 | 和 Dokki 对话，可以随时打开或关闭 |
 
-![Dokki 工作区界面总览](/api/i/774f52b7-8aec-4697-836f-faca486824b6/image/resource/774f52b7-8aec-4697-836f-faca486824b6/e2540e1b-31a9-4419-968b-fba3ab7079e8.jpg)
+![Dokki 工作区界面总览](https://dokki.one/api/i/774f52b7-8aec-4697-836f-faca486824b6/image/resource/774f52b7-8aec-4697-836f-faca486824b6/e2540e1b-31a9-4419-968b-fba3ab7079e8.jpg)
 
 _Dokki 界面：左侧主导航、工作区侧栏、主区域和已打开的右侧 AI 面板。_
 
@@ -64,7 +64,7 @@ _Dokki 界面：左侧主导航、工作区侧栏、主区域和已打开的右�
 
 > **提示：** 看到的项目比上表少，通常是因为组织管理员在管理后台的功能开关里关闭了某项功能，或你在当前工作区是访客。访客只能看到 **工作区**。
 
-![左侧主导航栏](/api/i/774f52b7-8aec-4697-836f-faca486824b6/image/resource/774f52b7-8aec-4697-836f-faca486824b6/710b9ee1-5edc-47c5-be71-e1b9456df59b.png)
+![左侧主导航栏](https://dokki.one/api/i/774f52b7-8aec-4697-836f-faca486824b6/image/resource/774f52b7-8aec-4697-836f-faca486824b6/710b9ee1-5edc-47c5-be71-e1b9456df59b.png)
 
 _左侧主导航为纯图标列，鼠标悬停查看名称，从上到下依次为 __**工作区**__（英文界面为 __**Workspace**__）、__**聊天**__（__**Chats**__）、__**待办**__（__**Tasks**__）、__**Agents**__、__**工作流**__（__**Workflow**__）、__**日历**__（__**Calendar**__）、__**会议录音**__（__**Meetings**__）、__**连接**__（__**Connect**__）和 __**更多应用**__（__**More apps**__），底部是通知铃铛、帮助中心问号和头像。_
 
@@ -86,7 +86,7 @@ _左侧主导航为纯图标列，鼠标悬停查看名称，从上到下依次�
 
 工作区还没有内容时，资源树会显示 **从一个资源开始** 和 **创建资源** 按钮。
 
-![工作区侧栏](/api/i/774f52b7-8aec-4697-836f-faca486824b6/image/resource/774f52b7-8aec-4697-836f-faca486824b6/0d151b1f-c5cd-41dc-8f1e-fa0f879a1da4.png)
+![工作区侧栏](https://dokki.one/api/i/774f52b7-8aec-4697-836f-faca486824b6/image/resource/774f52b7-8aec-4697-836f-faca486824b6/0d151b1f-c5cd-41dc-8f1e-fa0f879a1da4.png)
 
 _工作区侧栏：顶部是工作区切换器（带角色标签）及 __**管理成员**__（英文界面为 __**Manage members**__）、__**设置**__（__**Settings**__）两个图标按钮，下方是 __**搜索**__（__**Search**__）框和以 __**工作区**__（__**Workspace**__）开头的资源树，顶行右侧为 __**更多操作**__（__**More actions**__）和 ＋（__**Create resource**__）。_
 
@@ -111,7 +111,7 @@ _工作区侧栏：顶部是工作区切换器（带角色标签）及 __**管�
 
 > **注意：** 只有工作区的 **管理员** 和 **可编辑** 成员才能看到 ＋。如果你是 **可查看** 成员，请联系工作区管理员。
 
-![资源树创建菜单](/api/i/774f52b7-8aec-4697-836f-faca486824b6/image/resource/774f52b7-8aec-4697-836f-faca486824b6/0b14379b-5eb7-4d02-85fe-d4dfe054955e.png)
+![资源树创建菜单](https://dokki.one/api/i/774f52b7-8aec-4697-836f-faca486824b6/image/resource/774f52b7-8aec-4697-836f-faca486824b6/0b14379b-5eb7-4d02-85fe-d4dfe054955e.png)
 
 _点击资源树上的 ＋ 打开创建菜单，__**新建**__（英文界面为 __**New**__）分组标题下方是常用类型，接着是 __**上传…**__（__**Upload…**__）、__**导入…**__（__**Import…**__）、三个子菜单（图中展开了 __**创意**__ __**Creative**__）以及底部的 __**从模板…**__（__**From template…**__）。_
 
@@ -123,7 +123,7 @@ AI 面板默认是关闭的。打开后，在输入框中输入问题即可开�
 
 除了 **聊天**，其他功能页都可以打开 AI 面板，一边看内容一边和 Dokki 对话。
 
-![主区域右上角的 Dokki 头像按钮](/api/i/774f52b7-8aec-4697-836f-faca486824b6/image/resource/774f52b7-8aec-4697-836f-faca486824b6/1ded834e-2eb2-469a-ac3d-a8c1150ed7ed.png)
+![主区域右上角的 Dokki 头像按钮](https://dokki.one/api/i/774f52b7-8aec-4697-836f-faca486824b6/image/resource/774f52b7-8aec-4697-836f-faca486824b6/1ded834e-2eb2-469a-ac3d-a8c1150ed7ed.png)
 
 _把鼠标停在主区域右上角的 Dokki 头像按钮上，会显示将要打开的 Agent 提示（英文界面如 __**Agent: Lin Xiaowen's Dokki**__）。_
 
@@ -146,7 +146,7 @@ _把鼠标停在主区域右上角的 Dokki 头像按钮上，会显示将要打
 
 > **提示：** 头像菜单里的 **帮助中心** 打开的是同一个对话框。
 
-![帮助中心对话框](/api/i/774f52b7-8aec-4697-836f-faca486824b6/image/resource/774f52b7-8aec-4697-836f-faca486824b6/ba727ced-4397-4932-96af-59c9ca7d5060.png)
+![帮助中心对话框](https://dokki.one/api/i/774f52b7-8aec-4697-836f-faca486824b6/image/resource/774f52b7-8aec-4697-836f-faca486824b6/ba727ced-4397-4932-96af-59c9ca7d5060.png)
 
 _在 __**帮助中心**__（英文界面为 __**Help center**__）对话框中选择 __**你需要哪类帮助？**__（__**What can we help with?**__），填写 __**标题**__（__**Title (optional)**__）和 __**详细描述**__（__**Details (optional)**__），或点击 __**添加文件**__（__**Add files**__），再点击 __**提交工单**__（__**Submit ticket**__）。_
 
