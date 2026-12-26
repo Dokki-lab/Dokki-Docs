@@ -35,7 +35,7 @@ Canonical source: [https://dokki.one/pub/docs/search](https://dokki.one/pub/docs
 1. 用 ↑、↓ 键选中一条结果，按 Enter 打开；也可以直接点击。
 1. 按 Esc 或点击搜索框右侧的 **×**（**清除搜索**），资源树会回到原来的位置。
 
-![侧栏搜索结果列表](/api/i/125d4f8c-3fcd-4cc9-96e0-ad00e0d71754/image/resource/125d4f8c-3fcd-4cc9-96e0-ad00e0d71754/41a9afe6-4600-49d2-832e-c569f8fc41e9.png)
+![侧栏搜索结果列表](https://dokki.one/api/i/125d4f8c-3fcd-4cc9-96e0-ad00e0d71754/image/resource/125d4f8c-3fcd-4cc9-96e0-ad00e0d71754/41a9afe6-4600-49d2-832e-c569f8fc41e9.png)
 
 _在侧栏 __**搜索**__（英文界面为 __**Search**__）框中输入关键词后，结果替代资源树并按 __**工作区**__（__**WORKSPACES**__）、__**资源**__（__**RESOURCES**__）、__**Agent**__（__**AGENTS**__）、__**AI 会话**__（__**AI CHATS**__）等分组显示，上方可切换 __**当前工作区**__（__**This workspace**__）与 __**全部工作区**__（__**All workspaces**__），框内右侧 × 用于清除搜索。_
 
@@ -54,7 +54,7 @@ _在侧栏 __**搜索**__（英文界面为 __**Search**__）框中输入关键�
 
 **全部工作区** 只包括你当前所在组织的工作区，不包括你加入的其他组织。在个人空间里，只包括你的个人工作区。
 
-![切换为全部工作区的侧栏搜索结果](/api/i/125d4f8c-3fcd-4cc9-96e0-ad00e0d71754/image/resource/125d4f8c-3fcd-4cc9-96e0-ad00e0d71754/dd7d7bea-8a21-4003-ac0a-465fc7d9ddc2.png)
+![切换为全部工作区的侧栏搜索结果](https://dokki.one/api/i/125d4f8c-3fcd-4cc9-96e0-ad00e0d71754/image/resource/125d4f8c-3fcd-4cc9-96e0-ad00e0d71754/dd7d7bea-8a21-4003-ac0a-465fc7d9ddc2.png)
 
 _点击结果上方的 __**全部工作区**__（英文界面为 __**All workspaces**__），同时搜索当前组织的所有工作区，来自其他工作区的结果会在副标题中标出工作区名称。_
 
@@ -67,7 +67,7 @@ _点击结果上方的 __**全部工作区**__（英文界面为 __**All workspa
 1. 执行搜索后，输入框下方会出现类型筛选：**全部**、**文档**、**表格**、**应用**、**文件**、**表单**，点击即可按类型筛选。
 1. 往下滚动，点击 **更多结果** 继续加载。
 
-![搜索页与类型筛选按钮](/api/i/125d4f8c-3fcd-4cc9-96e0-ad00e0d71754/image/resource/125d4f8c-3fcd-4cc9-96e0-ad00e0d71754/ef098b61-84af-44f9-8cee-1cf3192fb85f.jpg)
+![搜索页与类型筛选按钮](https://dokki.one/api/i/125d4f8c-3fcd-4cc9-96e0-ad00e0d71754/image/resource/125d4f8c-3fcd-4cc9-96e0-ad00e0d71754/ef098b61-84af-44f9-8cee-1cf3192fb85f.jpg)
 
 _在搜索页顶部的 __**搜索你的工作区**__（英文界面为 __**Search your workspaces**__）执行搜索后，下方出现 __**全部**__（__**All**__）、__**文档**__（__**Documents**__）、__**表格**__（__**Tables**__）、__**应用**__（__**Apps**__）、__**文件**__（__**Files**__）和 __**表单**__（__**Forms**__）筛选按钮，图中已选中 __**表格**__。_
 
@@ -91,7 +91,7 @@ _在搜索页顶部的 __**搜索你的工作区**__（英文界面为 __**Searc
 
 想让搜索忘掉它学到的快捷方式，在同一处点击 **清除搜索记录**，再在确认框中点击 **清除搜索记录**。页面本身和它们的阅读统计不受影响。
 
-![安全与隐私页面底部的隐私设置](/api/i/125d4f8c-3fcd-4cc9-96e0-ad00e0d71754/image/resource/125d4f8c-3fcd-4cc9-96e0-ad00e0d71754/76b131d8-adf9-4160-99d1-992fe3bdb727.png)
+![安全与隐私页面底部的隐私设置](https://dokki.one/api/i/125d4f8c-3fcd-4cc9-96e0-ad00e0d71754/image/resource/125d4f8c-3fcd-4cc9-96e0-ad00e0d71754/76b131d8-adf9-4160-99d1-992fe3bdb727.png)
 
 _在 __**安全与隐私**__（英文界面为 __**Security & privacy**__）页面底部的 __**隐私**__（__**Privacy**__）部分，可关闭 __**个性化搜索结果**__（__**Personalized results**__）开关，或在 __**搜索记录**__（__**Search history**__）中点击 __**清除搜索记录**__（__**Clear search history**__）。_
 
