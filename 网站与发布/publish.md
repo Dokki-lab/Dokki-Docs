@@ -29,13 +29,13 @@ Canonical source: [https://dokki.one/pub/docs/publish](https://dokki.one/pub/doc
 1. 确认提示 **任何人都可以打开此只读网页，无需 Dokki 账号。**，再点击 **发布**。
 1. 发布后会显示网页链接，例如 `https://dokki.one/p/Ab3dEf7hJk2m`。点击链接右侧的复制图标（**复制链接**）把它发给对方，或点击箭头图标（**打开页面**）查看效果。
 
-![发布到网页](/api/i/843b3e5a-969e-4c75-8a9d-ed98c8ec94b6/image/resource/843b3e5a-969e-4c75-8a9d-ed98c8ec94b6/b0821c52-612a-493e-83da-ec6d58615942.png)
+![发布到网页](https://dokki.one/api/i/843b3e5a-969e-4c75-8a9d-ed98c8ec94b6/image/resource/843b3e5a-969e-4c75-8a9d-ed98c8ec94b6/b0821c52-612a-493e-83da-ec6d58615942.png)
 
 _在对话框底部的 __**发布到网页**__（英文界面为 __**Publish to web**__）中点击 __**发布**__（__**Publish**__）。_
 
 发布后，对话框会说明：**拿到链接的人可以阅读这个页面，不能编辑、不能评论，也看不到你工作区里的其他内容。** 发布不会改变内容在 Dokki 里的分享权限。
 
-![已发布状态](/api/i/843b3e5a-969e-4c75-8a9d-ed98c8ec94b6/image/resource/843b3e5a-969e-4c75-8a9d-ed98c8ec94b6/d1079bb1-1011-497d-9fec-1b45199bfc1e.png)
+![已发布状态](https://dokki.one/api/i/843b3e5a-969e-4c75-8a9d-ed98c8ec94b6/image/resource/843b3e5a-969e-4c75-8a9d-ed98c8ec94b6/d1079bb1-1011-497d-9fec-1b45199bfc1e.png)
 
 _发布后，__**发布到网页**__ 里会出现网页链接（带 __**复制链接**__、__**打开页面**__ 图标）、__**自定义域名**__、__**允许搜索引擎收录**__、__**显示 Dokki 角标**__ 和 __**取消发布**__（英文界面为 __**Copy link**__、__**Open page**__、__**Custom domain**__、__**Let search engines find it**__、__**Show the Dokki badge**__、__**Unpublish**__）。_
 
