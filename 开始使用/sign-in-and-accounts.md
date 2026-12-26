@@ -44,7 +44,7 @@ Canonical source: [https://dokki.one/pub/docs/sign-in-and-accounts](https://dokk
 
 > **提示：** 也可以在第一步直接点击 **继续使用 Google**，用 Google 账号注册，不需要另设密码。
 
-![Dokki 登录页](/api/i/4199a918-a359-450a-9eb1-a227807f48c6/image/resource/4199a918-a359-450a-9eb1-a227807f48c6/c8ba61ee-0d8b-4c44-839c-3da3ceec2e73.png)
+![Dokki 登录页](https://dokki.one/api/i/4199a918-a359-450a-9eb1-a227807f48c6/image/resource/4199a918-a359-450a-9eb1-a227807f48c6/c8ba61ee-0d8b-4c44-839c-3da3ceec2e73.png)
 
 _登录页提供 __**继续使用 Google**__（英文界面为 __**Continue with Google**__）、__**继续使用 Apple**__（__**Continue with Apple**__）、__**使用企业 SSO 继续**__（__**Continue with Enterprise SSO**__）和 __**邮箱**__（__**Email**__）登录。_
 
@@ -126,7 +126,7 @@ _登录页提供 __**继续使用 Google**__（英文界面为 __**Continue with
 
 在组织中打开账号页面时，**用量** 和 **记忆** 按组织分开计算；个人资料和安全设置对整个账号生效。
 
-![账户菜单与设置子菜单](/api/i/4199a918-a359-450a-9eb1-a227807f48c6/image/resource/4199a918-a359-450a-9eb1-a227807f48c6/80e54b2e-c7ab-43f0-8a6c-baa7382673f0.png)
+![账户菜单与设置子菜单](https://dokki.one/api/i/4199a918-a359-450a-9eb1-a227807f48c6/image/resource/4199a918-a359-450a-9eb1-a227807f48c6/80e54b2e-c7ab-43f0-8a6c-baa7382673f0.png)
 
 _在账户菜单中把鼠标移到 __**设置**__（英文界面为 __**Settings**__），可打开 __**个人资料**__（__**Profile**__）、__**数字名片**__（__**Digital card**__）、__**安全与隐私**__（__**Security & privacy**__）、__**通知**__（__**Notifications**__）、__**外部协作**__（__**Guest workspaces**__）、__**记忆**__（__**Memory**__）以及 __**语言**__（__**Language**__）和 __**外观**__（__**Appearance**__）；__**用量**__（__**Usage**__）直接位于账户菜单一级列表中。_
 
@@ -158,7 +158,7 @@ _在账户菜单中把鼠标移到 __**设置**__（英文界面为 __**Settings
 
 所有设备都需要重新登录，所有已连接的 Dokki MCP 客户端也需要重新连接。
 
-![安全与隐私页面](/api/i/4199a918-a359-450a-9eb1-a227807f48c6/image/resource/4199a918-a359-450a-9eb1-a227807f48c6/ea2c8966-3633-48c1-bcd8-5b6f59fdd0ce.jpg)
+![安全与隐私页面](https://dokki.one/api/i/4199a918-a359-450a-9eb1-a227807f48c6/image/resource/4199a918-a359-450a-9eb1-a227807f48c6/ea2c8966-3633-48c1-bcd8-5b6f59fdd0ce.jpg)
 
 _在 __**安全与隐私**__（英文界面为 __**Security & privacy**__）页面依次查看 __**密码**__（__**Password**__）、__**两步验证**__（__**Two-step verification**__）和 __**退出所有设备**__（__**Sign out everywhere**__）。_
 
