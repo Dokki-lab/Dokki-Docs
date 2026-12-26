@@ -42,7 +42,7 @@ Canonical source: [https://dokki.one/pub/docs/import-your-content](https://dokki
 
 右上角的 **导入** 用来发起新的导入。页面只列出你发起的导入，以及存放位置你有权查看的导入。
 
-![迁移页面](/api/i/dba2490a-35f2-40a0-9109-fa950f88bfb0/image/resource/dba2490a-35f2-40a0-9109-fa950f88bfb0/c9f075d4-d5f8-49e2-8e32-f1dc93dab395.png)
+![迁移页面](https://dokki.one/api/i/dba2490a-35f2-40a0-9109-fa950f88bfb0/image/resource/dba2490a-35f2-40a0-9109-fa950f88bfb0/c9f075d4-d5f8-49e2-8e32-f1dc93dab395.png)
 
 _在 __**迁移**__（英文界面为 __**Migration**__）页面查看 __**同步中**__、__**连接**__ 和 __**一次性导入**__，右上角是 __**导入**__（英文界面为 __**Syncing**__、__**Connections**__、__**One-time imports**__、__**Import**__）。图中已连接的来源是 Feishu / Lark。_
 
@@ -65,7 +65,7 @@ DingTalk、Feishu / Lark、WeCom 的表单里还有 **API 令牌**，选填；�
 
 用令牌连接 Confluence 时，填写 **站点地址**、**账号邮箱** 和 API 令牌。站点地址例如 `https://example.atlassian.net`。地址或令牌不对时，Dokki 会直接提示原因。
 
-![新增连接对话框](/api/i/dba2490a-35f2-40a0-9109-fa950f88bfb0/image/resource/dba2490a-35f2-40a0-9109-fa950f88bfb0/e20e4199-47c7-4336-a575-60b3897961f7.png)
+![新增连接对话框](https://dokki.one/api/i/dba2490a-35f2-40a0-9109-fa950f88bfb0/image/resource/dba2490a-35f2-40a0-9109-fa950f88bfb0/e20e4199-47c7-4336-a575-60b3897961f7.png)
 
 _先选来源，再填写该来源需要的字段（英文界面为 __**Add a connection**__、__**Search sources**__）。图中选的是 Feishu / Lark，表单里有 __**Feishu / Lark API 令牌**__、App ID、App Secret、__**区域**__、__**该连接的名称**__ 和 __**保存连接**__（__**Region**__、__**Save connection**__）。对话框较长，图中已缩小。_
 
@@ -95,7 +95,7 @@ _先选来源，再填写该来源需要的字段（英文界面为 __**Add a co
 1. 在 **导入之后** 中选择 **只复制一次** 或 **保持同步**。
 1. 确认底部显示的导入位置，例如“将导入到 产品研发”，点击 **导入**。
 
-![导入对话框](/api/i/dba2490a-35f2-40a0-9109-fa950f88bfb0/image/resource/dba2490a-35f2-40a0-9109-fa950f88bfb0/b95d6803-dacd-4ece-8bc8-858b09d63864.png)
+![导入对话框](https://dokki.one/api/i/dba2490a-35f2-40a0-9109-fa950f88bfb0/image/resource/dba2490a-35f2-40a0-9109-fa950f88bfb0/b95d6803-dacd-4ece-8bc8-858b09d63864.png)
 
 _从迁移页面导入：对话框标题是 __**导入到 …**__，图中为 __**导入到**__ 加工作区名称。依次选来源、填链接（每行一个）、选 __**保持同步**__（英文界面为 __**Keep in sync**__），底部显示 __**将导入到 …**__，再点击 __**导入**__（__**Import**__）。这个对话框较长，图中已缩小。_
 
@@ -130,7 +130,7 @@ Dokki 连不上你们的 Confluence 时，工作区管理员可以改为上传�
 
 如果之前上传过同一个空间，上传按钮旁会出现 **导入模式** 下拉框。选 **补充标签与评论：<名称> · <日期>**，只给那次导入的页面补上标签与评论，不改正文。你在 Dokki 删掉的评论，再次补充同一批次时会恢复。
 
-![Confluence 导出文件](/api/i/dba2490a-35f2-40a0-9109-fa950f88bfb0/image/resource/dba2490a-35f2-40a0-9109-fa950f88bfb0/f3b23d26-1051-474d-a7c2-0ca7dbbb5cce.png)
+![Confluence 导出文件](https://dokki.one/api/i/dba2490a-35f2-40a0-9109-fa950f88bfb0/image/resource/dba2490a-35f2-40a0-9109-fa950f88bfb0/f3b23d26-1051-474d-a7c2-0ca7dbbb5cce.png)
 
 _在 __**连接**__ 区域最下方的 __**Confluence 导出文件**__（英文界面为 __**Confluence export**__）一行点击 __**上传导出文件**__（__**Upload export**__）。没有上传过这个空间时，没有 __**导入模式**__ 下拉框，图中就是这种情况。_
 
@@ -145,7 +145,7 @@ _在 __**连接**__ 区域最下方的 __**Confluence 导出文件**__（英文�
 
 Confluence 导出文件的导入不支持保持同步，菜单里没有 **停止同步**。
 
-![更多操作菜单](/api/i/dba2490a-35f2-40a0-9109-fa950f88bfb0/image/resource/dba2490a-35f2-40a0-9109-fa950f88bfb0/5d7d88f4-5409-4f3e-a9e4-f8300b916636.png)
+![更多操作菜单](https://dokki.one/api/i/dba2490a-35f2-40a0-9109-fa950f88bfb0/image/resource/dba2490a-35f2-40a0-9109-fa950f88bfb0/5d7d88f4-5409-4f3e-a9e4-f8300b916636.png)
 
 _点击 ⋯ 打开更多操作：__**立即同步**__、__**在 <来源> 打开**__、__**打开 Dokki 文件夹**__，分隔线下面是 __**停止同步**__（英文界面为 __**Sync now**__、__**Open Dokki folder**__、__**Stop syncing**__）。图中来源是 Feishu / Lark，所以菜单项是 __**在 Feishu / Lark 打开**__。_
 
@@ -153,7 +153,7 @@ _点击 ⋯ 打开更多操作：__**立即同步**__、__**在 <来源> 打开*
 
 点击导入的名称进入详情页。详情页显示同步方式、存放位置、使用的连接，以及上次和下次同步的时间。可以按 **全部**、**需要处理**、**暂不支持**、**已停止** 查看每一项的状态（没有对应项目的标签不显示）；需要处理的项目会写明原因和处理办法。
 
-![导入详情页](/api/i/dba2490a-35f2-40a0-9109-fa950f88bfb0/image/resource/dba2490a-35f2-40a0-9109-fa950f88bfb0/7076688e-2c8c-459b-94f2-a6612411f569.png)
+![导入详情页](https://dokki.one/api/i/dba2490a-35f2-40a0-9109-fa950f88bfb0/image/resource/dba2490a-35f2-40a0-9109-fa950f88bfb0/7076688e-2c8c-459b-94f2-a6612411f569.png)
 
 _详情页顶部是面包屑、同步方式、存放位置和连接，下面可按 __**全部**__、__**需要处理**__、__**暂不支持**__、__**已停止**__ 查看每一项（英文界面为 __**All**__、__**Needs attention**__、__**Not supported yet**__、__**Stopped**__）。_
 
