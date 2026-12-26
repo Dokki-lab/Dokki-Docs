@@ -28,9 +28,9 @@ Canonical source: [https://dokki.one/pub/docs/trash-and-restore](https://dokki.o
 1. 在侧栏底部出现的卡片中，点击 **移到回收站…**。卡片上还有 **移动到…** 和 **复制到…**。
 1. 在确认框中点击 **移到回收站**。
 
-![工作区一行的更多操作菜单](/api/i/2cbb9afd-769d-4f85-b604-14f3da759bb1/image/resource/2cbb9afd-769d-4f85-b604-14f3da759bb1/b4a16a5f-9f10-4765-9a01-f164ca14946c.png)
+![工作区一行的更多操作菜单](https://dokki.one/api/i/2cbb9afd-769d-4f85-b604-14f3da759bb1/image/resource/2cbb9afd-769d-4f85-b604-14f3da759bb1/b4a16a5f-9f10-4765-9a01-f164ca14946c.png)
 
-![选中两项后侧栏底部的操作卡片](/api/i/2cbb9afd-769d-4f85-b604-14f3da759bb1/image/resource/2cbb9afd-769d-4f85-b604-14f3da759bb1/b7644f41-9369-4557-87d2-437d65be39d6.png)
+![选中两项后侧栏底部的操作卡片](https://dokki.one/api/i/2cbb9afd-769d-4f85-b604-14f3da759bb1/image/resource/2cbb9afd-769d-4f85-b604-14f3da759bb1/b7644f41-9369-4557-87d2-437d65be39d6.png)
 
 _点击 __**工作区**__（英文界面为 __**Workspace**__）一行的 ⋯，选择 __**选择**__（__**Select**__，第一张图）；勾选项目后，侧栏底部的卡片上点击 __**移到回收站…**__（__**Move to trash…**__，第二张图）。_
 
@@ -57,7 +57,7 @@ _点击 __**工作区**__（英文界面为 __**Workspace**__）一行的 ⋯，
 
 设为 **仅受邀成员和群组** 的内容，只有能打开它的人才会在回收站中看到。
 
-![回收站页面](/api/i/2cbb9afd-769d-4f85-b604-14f3da759bb1/image/resource/2cbb9afd-769d-4f85-b604-14f3da759bb1/f261c7b1-caec-4747-8b5e-a972833afb34.jpg)
+![回收站页面](https://dokki.one/api/i/2cbb9afd-769d-4f85-b604-14f3da759bb1/image/resource/2cbb9afd-769d-4f85-b604-14f3da759bb1/f261c7b1-caec-4747-8b5e-a972833afb34.jpg)
 
 _回收站（英文界面为 __**Trash**__）列出被删除的内容、原本位置和剩余天数；右上角是 __**清空回收站**__（__**Empty trash**__），__**已归档**__（__**Archived**__）选项卡中是 Agent 删除的内容。_
 
