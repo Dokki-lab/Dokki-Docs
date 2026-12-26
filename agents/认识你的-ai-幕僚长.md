@@ -31,7 +31,7 @@ Dokki 是你的默认 Agent，在 Agent 详情页的顶部标着 **默认 Agent*
 
 需要你做决定时，Dokki 会在对话里放一张决策卡片：以问题作标题，第一行是它的推荐，推荐理由收在 **展开** 之后；下面是可选项，其中推荐的选项会标出来，另有 **或者直接回复…** 输入框和 **跳过**。同一个决定也会出现在 **待办** 里。
 
-![AI 面板里 Dokki 的决策卡片](/api/i/d06841fc-c04f-42d0-a059-1564acfc25d6/image/resource/d06841fc-c04f-42d0-a059-1564acfc25d6/dc84eeeb-8bfd-4186-8091-d2b6d1574b3d.png)
+![AI 面板里 Dokki 的决策卡片](https://dokki.one/api/i/d06841fc-c04f-42d0-a059-1564acfc25d6/image/resource/d06841fc-c04f-42d0-a059-1564acfc25d6/dc84eeeb-8bfd-4186-8091-d2b6d1574b3d.png)
 
 _Dokki 在对话里用决策卡片请你拍板：以问题作标题，第一行是它的推荐，下面是可选项、__**或者直接回复…**__ 输入框和 __**跳过**__。_
 
@@ -55,7 +55,7 @@ _Dokki 在对话里用决策卡片请你拍板：以问题作标题，第一行�
 
 点击一位 Agent，可以 **发消息**，也可以用 **汇报给** 改它的汇报对象。
 
-![团队页的组织图](/api/i/d06841fc-c04f-42d0-a059-1564acfc25d6/image/resource/d06841fc-c04f-42d0-a059-1564acfc25d6/eae725cf-1044-4b90-9c39-54d59c12b5c6.jpg)
+![团队页的组织图](https://dokki.one/api/i/d06841fc-c04f-42d0-a059-1564acfc25d6/image/resource/d06841fc-c04f-42d0-a059-1564acfc25d6/eae725cf-1044-4b90-9c39-54d59c12b5c6.jpg)
 
 _在 __**组织图**__（英文界面为 __**Org chart**__）里，你的下面是标着 __**你的 AI 幕僚长**__（__**Your AI chief of staff**__）的 Dokki，其他 Agent 排在 Dokki 下面；图上的 __**缩小**__、__**放大**__、__**适应画布**__、__**定位 Dokki**__ 是只有图标的按钮。_
 
