@@ -26,7 +26,7 @@ Canonical source: [https://dokki.one/pub/docs/slash-commands-blocks](https://dok
 1. 用方向键选择，按 Enter 插入。
 1. 不想插入时，按 Esc 关闭菜单。
 
-![文档斜杠命令菜单](/api/i/ff26a82a-bc0a-4183-b50f-055e5e4d72a1/image/resource/ff26a82a-bc0a-4183-b50f-055e5e4d72a1/148731ff-b0b0-453d-b933-d7e847b84200.png)
+![文档斜杠命令菜单](https://dokki.one/api/i/ff26a82a-bc0a-4183-b50f-055e5e4d72a1/image/resource/ff26a82a-bc0a-4183-b50f-055e5e4d72a1/148731ff-b0b0-453d-b933-d7e847b84200.png)
 
 _输入 _`/`_ 后弹出命令菜单，依次显示 __**Send Feedback**__、__**Text**__、__**To-do List**__、__**Table**__、__**Heading 1**__ 等选项，继续输入英文关键词即可筛选。_
 
