@@ -44,7 +44,7 @@ Canonical source: [https://dokki.one/pub/docs/getting-started](https://dokki.one
 
 > **提示：** **上级工作区** 只会出现在你担任管理员的工作区里，而且只能选组织里的工作区。它用来在切换器里按层级排列，成员仍要在每个工作区分别添加。
 
-![添加工作区对话框](/api/i/c8b6db8e-b03c-44b7-8d29-8a0a125a0f3b/image/resource/c8b6db8e-b03c-44b7-8d29-8a0a125a0f3b/e9db9e15-1f31-4337-ba10-76374090ebac.png)
+![添加工作区对话框](https://dokki.one/api/i/c8b6db8e-b03c-44b7-8d29-8a0a125a0f3b/image/resource/c8b6db8e-b03c-44b7-8d29-8a0a125a0f3b/e9db9e15-1f31-4337-ba10-76374090ebac.png)
 
 _在 __**添加工作区**__（英文界面为 __**Add workspace**__）对话框中填写 __**名称**__（__**Name**__）、__**描述**__（__**Description**__）并按需选择 __**上级工作区**__（__**Parent workspace**__），右上角可点击 __**模板**__（__**Templates**__）。_
 
@@ -88,7 +88,7 @@ _在 __**添加工作区**__（英文界面为 __**Add workspace**__）对话框
 
 只有编辑和管理员角色能看到 ＋；可查看的成员看不到。
 
-![资源树创建菜单](/api/i/c8b6db8e-b03c-44b7-8d29-8a0a125a0f3b/image/resource/c8b6db8e-b03c-44b7-8d29-8a0a125a0f3b/3ffe4d2b-e127-40c6-8ac0-c64e0605d921.png)
+![资源树创建菜单](https://dokki.one/api/i/c8b6db8e-b03c-44b7-8d29-8a0a125a0f3b/image/resource/c8b6db8e-b03c-44b7-8d29-8a0a125a0f3b/3ffe4d2b-e127-40c6-8ac0-c64e0605d921.png)
 
 _点击资源树顶行右侧的 ＋，在 __**新建**__（英文界面为 __**New**__）下选择 __**文档**__（__**Document**__）。_
 
