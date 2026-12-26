@@ -41,9 +41,9 @@ Canonical source: [https://dokki.one/pub/docs/import-and-export](https://dokki.o
 
 菜单里 **导出文档** 变成灰色的 **下载已被禁止**，说明这篇文档被禁止下载。组织关闭了内容导出时，这一项不会出现。
 
-![文档设置菜单](/api/i/f47823a1-55c5-4169-a66f-1c0924ec4438/image/resource/f47823a1-55c5-4169-a66f-1c0924ec4438/3ff4df3c-f312-4333-a3ff-42a419e2aec4.png)
+![文档设置菜单](https://dokki.one/api/i/f47823a1-55c5-4169-a66f-1c0924ec4438/image/resource/f47823a1-55c5-4169-a66f-1c0924ec4438/3ff4df3c-f312-4333-a3ff-42a419e2aec4.png)
 
-![导出文档对话框](/api/i/f47823a1-55c5-4169-a66f-1c0924ec4438/image/resource/f47823a1-55c5-4169-a66f-1c0924ec4438/09b74cc9-64f4-4ce6-b21a-17cb36d3d11b.png)
+![导出文档对话框](https://dokki.one/api/i/f47823a1-55c5-4169-a66f-1c0924ec4438/image/resource/f47823a1-55c5-4169-a66f-1c0924ec4438/09b74cc9-64f4-4ce6-b21a-17cb36d3d11b.png)
 
 _在 __**文档设置**__（英文界面为 __**Document Settings**__）菜单中选择 __**导出文档**__（__**Export Document**__），再在对话框里选 __**PDF**__、__**Markdown**__、__**文本**__、__**Word 文档**__ 或 __**图片**__（英文界面为 __**PDF**__、__**Markdown**__、__**Text**__、__**Word Document**__、__**Image**__）。_
 
@@ -68,9 +68,9 @@ _在 __**文档设置**__（英文界面为 __**Document Settings**__）菜单�
 
 > **注意：** 工作区导出会带走所有成员的私有内容。如果工作区属于某个组织，这次导出会记入组织的审计日志；日志写不进去时，这次导出不会交付，请稍后重试或联系管理员。
 
-![工作区设置的通用页](/api/i/f47823a1-55c5-4169-a66f-1c0924ec4438/image/resource/f47823a1-55c5-4169-a66f-1c0924ec4438/8c562391-f17c-4621-a3a4-18963908a8f8.png)
+![工作区设置的通用页](https://dokki.one/api/i/f47823a1-55c5-4169-a66f-1c0924ec4438/image/resource/f47823a1-55c5-4169-a66f-1c0924ec4438/8c562391-f17c-4621-a3a4-18963908a8f8.png)
 
-![导出工作区确认框](/api/i/f47823a1-55c5-4169-a66f-1c0924ec4438/image/resource/f47823a1-55c5-4169-a66f-1c0924ec4438/c26db3f2-8938-4346-ac14-3e20f002eb87.png)
+![导出工作区确认框](https://dokki.one/api/i/f47823a1-55c5-4169-a66f-1c0924ec4438/image/resource/f47823a1-55c5-4169-a66f-1c0924ec4438/c26db3f2-8938-4346-ac14-3e20f002eb87.png)
 
 _在 __**通用**__ 页的 __**内容**__（英文界面为 __**Content**__）下点击 __**导出工作区**__（__**Export workspace**__），确认框提醒包含所有成员的私有内容，点击 __**导出**__ 才会开始（英文界面为 __**Includes every member's private content.**__、__**Export**__）。_
 
