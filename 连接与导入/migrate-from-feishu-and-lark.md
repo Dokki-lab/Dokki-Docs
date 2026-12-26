@@ -24,7 +24,7 @@ Canonical source: [https://dokki.one/pub/docs/migrate-from-feishu-and-lark](http
 
 1. 管理员打开 **更多应用** → **迁移**，在 **连接** 区点 **新增连接**，选择 **Feishu / Lark**。填写 **App ID** 和 **App Secret**。国内飞书在 **区域** 填 `feishu`，国际版 Lark 留空。点 **保存连接**。
 
-![新增连接对话框：Feishu / Lark](/api/i/13944dbe-7cec-45ab-8445-bb2ab07d98da/image/resource/13944dbe-7cec-45ab-8445-bb2ab07d98da/545eb608-3f05-46e8-b923-96d2bf066fc7.png)
+![新增连接对话框：Feishu / Lark](https://dokki.one/api/i/13944dbe-7cec-45ab-8445-bb2ab07d98da/image/resource/13944dbe-7cec-45ab-8445-bb2ab07d98da/545eb608-3f05-46e8-b923-96d2bf066fc7.png)
 
 _选择 __**Feishu / Lark**__ 后的表单：填写 __**App ID**__、__**App Secret**__，按需填写 __**Region**__，下方 __**要开通的权限**__ 列出需要在飞书开通的权限，最后点 __**保存连接**__（__**Save connection**__）。_
 
@@ -35,7 +35,7 @@ _选择 __**Feishu / Lark**__ 后的表单：填写 __**App ID**__、__**App Sec
 1. 点 **导入**。窗口会显示 **正在导入** 和进度。关掉窗口也不会中断，点 **完成** 即可。
 1. 导入完成后，在 **迁移** 页的 **一次性导入** 里查看每一项的结果。
 
-![飞书导入对话框](/api/i/13944dbe-7cec-45ab-8445-bb2ab07d98da/image/resource/13944dbe-7cec-45ab-8445-bb2ab07d98da/638b9466-4ad6-4d07-9448-8048b6fb5ba3.png)
+![飞书导入对话框](https://dokki.one/api/i/13944dbe-7cec-45ab-8445-bb2ab07d98da/image/resource/13944dbe-7cec-45ab-8445-bb2ab07d98da/638b9466-4ad6-4d07-9448-8048b6fb5ba3.png)
 
 _在 __**来源**__（英文界面为 __**Source**__）选 __**Feishu / Lark**__，在 __**导入什么**__（__**What to bring in**__）粘贴链接，并在 __**导入之后**__（__**After importing**__）选 __**只复制一次**__（__**Copy once**__）得到一份快照。_
 
