@@ -14,7 +14,7 @@ Canonical source: [https://dokki.one/pub/docs/auto-update-table-data](https://do
 
 让别的系统里的数据定时进到 Dokki 表格。看板读的是表格，表格更新了，重新加载看板就是新数字。看板本身不用改。
 
-![数据进到看板的三种做法](/api/i/ae83494f-243c-4a0b-aca7-79cbf8aafc3d/image/resource/ae83494f-243c-4a0b-aca7-79cbf8aafc3d/383b7dc5-359f-4293-97de-fef170696ae3.png)
+![数据进到看板的三种做法](https://dokki.one/api/i/ae83494f-243c-4a0b-aca7-79cbf8aafc3d/image/resource/ae83494f-243c-4a0b-aca7-79cbf8aafc3d/383b7dc5-359f-4293-97de-fef170696ae3.png)
 
 _数据先进表格，看板再从表格读。只看当下的数时，看板也可以直接读 API。_
 
@@ -47,7 +47,7 @@ _数据先进表格，看板再从表格读。只看当下的数时，看板也�
 
 表格里要有一列编号，例如订单号，每一行都不一样。
 
-![用 Order 列当编号](/api/i/ae83494f-243c-4a0b-aca7-79cbf8aafc3d/image/resource/ae83494f-243c-4a0b-aca7-79cbf8aafc3d/79f92e7f-b591-44d2-b01d-027312ebdaf2.png)
+![用 Order 列当编号](https://dokki.one/api/i/ae83494f-243c-4a0b-aca7-79cbf8aafc3d/image/resource/ae83494f-243c-4a0b-aca7-79cbf8aafc3d/79f92e7f-b591-44d2-b01d-027312ebdaf2.png)
 
 _「Sales orders」用 Order 这一列当编号。_
 
@@ -79,7 +79,7 @@ _「Sales orders」用 Order 这一列当编号。_
 1. 选择 **运行频率**，例如 **每小时** 或 **每天 9:00**。
 1. 点击 **创建定时任务**。
 
-![新建定时任务窗口](/api/i/ae83494f-243c-4a0b-aca7-79cbf8aafc3d/image/resource/ae83494f-243c-4a0b-aca7-79cbf8aafc3d/3069134a-bc07-4b24-9a6f-f809f0eaab12.png)
+![新建定时任务窗口](https://dokki.one/api/i/ae83494f-243c-4a0b-aca7-79cbf8aafc3d/image/resource/ae83494f-243c-4a0b-aca7-79cbf8aafc3d/3069134a-bc07-4b24-9a6f-f809f0eaab12.png)
 
 _在新建定时任务（英文界面为 New schedule）窗口填写。Task 是任务内容，Cadence 是运行频率。图中贴的是英文版，意思一样。_
 
@@ -136,7 +136,7 @@ npx -y @dokki-lab/cli edit table.rows.upsert --resource-id <表格 id> --args @o
 1. 把 **谁可以触发** 改成 **查看者及以上**，只能查看的同事才看得到数字。
 1. 保存后告诉 AI：「看板打开时，调用「machines」这个端点，显示在线的数量。」
 
-![添加端点窗口](/api/i/ae83494f-243c-4a0b-aca7-79cbf8aafc3d/image/resource/ae83494f-243c-4a0b-aca7-79cbf8aafc3d/27a6684f-6310-4c80-af17-0830a13c397c.png)
+![添加端点窗口](https://dokki.one/api/i/ae83494f-243c-4a0b-aca7-79cbf8aafc3d/image/resource/ae83494f-243c-4a0b-aca7-79cbf8aafc3d/27a6684f-6310-4c80-af17-0830a13c397c.png)
 
 _在添加端点（英文界面为 Add endpoint）窗口填写。Headers 是请求头，Who can trigger it 是谁可以触发。_
 
