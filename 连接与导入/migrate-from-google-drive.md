@@ -24,7 +24,7 @@ Canonical source: [https://dokki.one/pub/docs/migrate-from-google-drive](https:/
 
 1. 管理员打开 **更多应用** → **迁移**，在 **连接** 区点 **新增连接**，选择 **Google Drive**，点 **连接**，用 Google 账号登录授权。
 
-![新增连接对话框：Google Drive](/api/i/7c4326c2-083f-42ce-bc38-46c8af19c144/image/resource/7c4326c2-083f-42ce-bc38-46c8af19c144/f71933d2-44dd-4489-b39f-7345bb18fb32.png)
+![新增连接对话框：Google Drive](https://dokki.one/api/i/7c4326c2-083f-42ce-bc38-46c8af19c144/image/resource/7c4326c2-083f-42ce-bc38-46c8af19c144/f71933d2-44dd-4489-b39f-7345bb18fb32.png)
 
 _在 __**新增连接**__（英文界面为 __**Add a connection**__）中选择 __**Google Drive**__，点 __**连接 Google Drive**__（__**Connect Google Drive**__）登录授权。_
 
