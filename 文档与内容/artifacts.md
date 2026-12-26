@@ -26,11 +26,11 @@ Canonical source: [https://dokki.one/pub/docs/artifacts](https://dokki.one/pub/d
 1. 在打开的 **新建** 对话框里选择起点：点击 **Artifact** 卡片从空白页面开始；如果已有可用的 Artifact 模板，也可以直接选用模板。
 1. 选了模板时，在模板详情里确认 **名称**（默认是模板的名称），点击 **创建**。
 
-![创建菜单中的 Build 子菜单与 Artifact](/api/i/4f2b93fc-90a9-44a4-9644-5b8a3cfe210a/image/resource/4f2b93fc-90a9-44a4-9644-5b8a3cfe210a/685b182a-87c1-4341-965e-7a388278660d.png)
+![创建菜单中的 Build 子菜单与 Artifact](https://dokki.one/api/i/4f2b93fc-90a9-44a4-9644-5b8a3cfe210a/image/resource/4f2b93fc-90a9-44a4-9644-5b8a3cfe210a/685b182a-87c1-4341-965e-7a388278660d.png)
 
 _在 ＋ 菜单的 __**搭建**__（英文界面为 __**Build**__）子菜单中选择 __**Artifact**__。_
 
-![新建对话框中筛选 Artifact](/api/i/4f2b93fc-90a9-44a4-9644-5b8a3cfe210a/image/resource/4f2b93fc-90a9-44a4-9644-5b8a3cfe210a/e52fff70-3351-426f-8126-e8781d4d7203.png)
+![新建对话框中筛选 Artifact](https://dokki.one/api/i/4f2b93fc-90a9-44a4-9644-5b8a3cfe210a/image/resource/4f2b93fc-90a9-44a4-9644-5b8a3cfe210a/e52fff70-3351-426f-8126-e8781d4d7203.png)
 
 _在 __**新建**__（英文界面为 __**New**__）对话框中按类型筛选 __**Artifact**__，点击 __**Build**__ 下的空白 __**Artifact**__ 卡片开始（当前无额外模板时只显示这一张卡片）。_
 
@@ -58,7 +58,7 @@ Artifact 顶部的工具栏有两个选项卡：
 
 按 Tab 键也可以在 **预览** 和 **代码** 之间切换。光标在代码框、输入框或评论面板里时，Tab 键照常使用，不会切换。
 
-![Artifact 预览与代码工具栏](/api/i/4f2b93fc-90a9-44a4-9644-5b8a3cfe210a/image/resource/4f2b93fc-90a9-44a4-9644-5b8a3cfe210a/afc18212-c3a1-4a73-9980-71309a088ce4.jpg)
+![Artifact 预览与代码工具栏](https://dokki.one/api/i/4f2b93fc-90a9-44a4-9644-5b8a3cfe210a/image/resource/4f2b93fc-90a9-44a4-9644-5b8a3cfe210a/afc18212-c3a1-4a73-9980-71309a088ce4.jpg)
 
 _在顶部工具栏左侧切换 __**预览**__（英文界面为 __**Preview**__）和 __**代码**__（__**Code**__），右侧是 __**重新启动预览**__（__**Restart preview**__）和 __**进入全屏**__（__**Enter fullscreen**__）两个图标按钮。_
 
@@ -96,7 +96,7 @@ Artifact 的分享方式和文档一样。邀请同事需要这份内容的 **�
 
 > **注意：** **公开** 表示所有 Dokki 用户都能找到并使用这个模板。存之前请去掉一次性或敏感的内容。
 
-![Artifact 设置菜单](/api/i/4f2b93fc-90a9-44a4-9644-5b8a3cfe210a/image/resource/4f2b93fc-90a9-44a4-9644-5b8a3cfe210a/b2ec91c2-3426-4aca-9047-6a800e3a998c.png)
+![Artifact 设置菜单](https://dokki.one/api/i/4f2b93fc-90a9-44a4-9644-5b8a3cfe210a/image/resource/4f2b93fc-90a9-44a4-9644-5b8a3cfe210a/b2ec91c2-3426-4aca-9047-6a800e3a998c.png)
 
 _在 __**Artifact 设置**__（英文界面为 __**Artifact settings**__）菜单中可打开 __**版本历史**__（__**Version history**__）、__**表格访问权限**__（__**Table access**__）、__**导出为 HTML**__（__**Export as HTML**__）、__**保存为模板**__（__**Save as template**__）和 __**发布**__（__**Publish**__）。_
 
