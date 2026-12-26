@@ -28,7 +28,7 @@ Canonical source: [https://dokki.one/pub/docs/messages](https://dokki.one/pub/do
 
 点击列表顶部的 **聊天** 标题，在菜单里选择要显示的内容：**全部**、**未读**、**已归档**。电脑上连接了本地 Agent 时，还会多一项 **本机**。
 
-![聊天列表的标题菜单](/api/i/ae58fa4a-ada5-4c98-bd79-11488caee3fe/image/resource/ae58fa4a-ada5-4c98-bd79-11488caee3fe/06aeadda-df94-4f74-99ec-b5ef89ca6474.png)
+![聊天列表的标题菜单](https://dokki.one/api/i/ae58fa4a-ada5-4c98-bd79-11488caee3fe/image/resource/ae58fa4a-ada5-4c98-bd79-11488caee3fe/06aeadda-df94-4f74-99ec-b5ef89ca6474.png)
 
 _点击列表顶部的标题，切换要显示的会话（英文界面为 __**Chats**__ 菜单中的 __**All**__、__**Unread**__、__**Archived**__）。图中的账号有本机会话，所以多出一项 __**本机**__（__**Local**__）。_
 
@@ -60,7 +60,7 @@ _点击列表顶部的标题，切换要显示的会话（英文界面为 __**Ch
 
 > **提示：** 想把 Agent 拉进群里一起回答问题，在第 2 步勾选 Agent 即可。默认只有 Agent 的主人 @ 它时，它才会回复。
 
-![发起会话对话框](/api/i/ae58fa4a-ada5-4c98-bd79-11488caee3fe/image/resource/ae58fa4a-ada5-4c98-bd79-11488caee3fe/cdd44602-ddf6-4129-9590-44a5eb42e782.png)
+![发起会话对话框](https://dokki.one/api/i/ae58fa4a-ada5-4c98-bd79-11488caee3fe/image/resource/ae58fa4a-ada5-4c98-bd79-11488caee3fe/cdd44602-ddf6-4129-9590-44a5eb42e782.png)
 
 _在 __**发起会话**__（英文界面为 __**Start a conversation**__）中勾选成员或 Agent，填写 __**群名称（可选）**__（__**Group name (optional)**__），再点击 __**开始聊天**__（__**Start chat**__）。_
 
@@ -88,7 +88,7 @@ _在 __**发起会话**__（英文界面为 __**Start a conversation**__）中�
 
 归档的会话只在 **已归档** 中显示。
 
-![群聊的会话信息对话框](/api/i/ae58fa4a-ada5-4c98-bd79-11488caee3fe/image/resource/ae58fa4a-ada5-4c98-bd79-11488caee3fe/5563e876-acce-406a-a911-44e9bd02deb9.png)
+![群聊的会话信息对话框](https://dokki.one/api/i/ae58fa4a-ada5-4c98-bd79-11488caee3fe/image/resource/ae58fa4a-ada5-4c98-bd79-11488caee3fe/5563e876-acce-406a-a911-44e9bd02deb9.png)
 
 _点击会话顶部的标题，在弹出的会话信息中管理成员，并在 __**仅对你生效**__（英文界面为 __**Just for you**__）下设置 __**静音通知**__、__**置顶**__、__**归档**__。_
 
