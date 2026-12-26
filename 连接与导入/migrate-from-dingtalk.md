@@ -25,7 +25,7 @@ Canonical source: [https://dokki.one/pub/docs/migrate-from-dingtalk](https://dok
 
 1. 管理员打开 **更多应用** → **迁移**，在 **连接** 区点 **新增连接**，选择 **DingTalk**。填写 **App Key** 和 **App Secret**，点 **保存连接**。
 
-![新增连接对话框：DingTalk](/api/i/852a7b1b-cf86-483d-a8bc-ed84f987bf84/image/resource/852a7b1b-cf86-483d-a8bc-ed84f987bf84/4f33ef67-e0eb-4f3d-a3ed-5a1d2d39e5bd.png)
+![新增连接对话框：DingTalk](https://dokki.one/api/i/852a7b1b-cf86-483d-a8bc-ed84f987bf84/image/resource/852a7b1b-cf86-483d-a8bc-ed84f987bf84/4f33ef67-e0eb-4f3d-a3ed-5a1d2d39e5bd.png)
 
 _选择 __**DingTalk**__ 后的表单：__**App Key**__、__**App Secret**__ 必填，__**Space IDs**__、__**Union ID**__ 和连接名称选填，最后点 __**保存连接**__（__**Save connection**__）。_
 
@@ -35,7 +35,7 @@ _选择 __**DingTalk**__ 后的表单：__**App Key**__、__**App Secret**__ 必
 1. 在 **存放位置** 选文件夹。在 **导入之后** 选 **只复制一次**。
 1. 点 **导入**。窗口会显示 **正在导入** 和进度。关掉窗口也不会中断，点 **完成** 即可。
 
-![钉钉导入对话框](/api/i/852a7b1b-cf86-483d-a8bc-ed84f987bf84/image/resource/852a7b1b-cf86-483d-a8bc-ed84f987bf84/9b2f5c0b-9740-4eb5-8d69-077b9df4e9e1.png)
+![钉钉导入对话框](https://dokki.one/api/i/852a7b1b-cf86-483d-a8bc-ed84f987bf84/image/resource/852a7b1b-cf86-483d-a8bc-ed84f987bf84/9b2f5c0b-9740-4eb5-8d69-077b9df4e9e1.png)
 
 _在 __**导入什么**__（英文界面为 __**What to bring in**__）选 __**DingTalk 的全部内容**__（英文界面为 __**Everything in DingTalk**__），在 __**导入之后**__（英文界面为 __**After importing**__）选 __**只复制一次**__（英文界面为 __**Copy once**__）。未连接时来源行会显示 __**未连接**__ 和 __**去设置**__（__**Set up**__）。_
 
