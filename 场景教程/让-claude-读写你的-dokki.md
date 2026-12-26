@@ -28,11 +28,11 @@ Canonical source: [https://dokki.one/pub/docs/%E8%AE%A9-claude-%E8%AF%BB%E5%86%9
 1. 在 **选一个 Agent 开始** 下，点击 **Claude Code** 卡片。Claude Desktop 也从这张卡片进入。
 1. 在弹出的 **连接 Claude Code** 窗口中选择 **手动设置**。窗口里有 **Claude Code**（终端）和 **Claude Desktop** 两个标签，选你用的那个。
 
-![连接页外部 Agents 卡片网格](/api/i/3a74199e-51a1-4b8e-8b3a-91206d048987/image/resource/3a74199e-51a1-4b8e-8b3a-91206d048987/8c659941-448c-44a1-b0ae-95febf3c4bc4.jpg)
+![连接页外部 Agents 卡片网格](https://dokki.one/api/i/3a74199e-51a1-4b8e-8b3a-91206d048987/image/resource/3a74199e-51a1-4b8e-8b3a-91206d048987/8c659941-448c-44a1-b0ae-95febf3c4bc4.jpg)
 
 _在 __**连接**__（英文界面为 __**Connect**__）→ __**外部 Agents**__（__**External Agents**__）页的 __**选一个 Agent 开始**__（__**Pick an agent**__）下点击 __**Claude Code**__，右上角可 __**复制**__（__**Copy**__）服务地址，底部有 __**添加为团队成员**__（__**Add as a teammate**__）。_
 
-![连接 Claude Code 手动设置窗口](/api/i/3a74199e-51a1-4b8e-8b3a-91206d048987/image/resource/3a74199e-51a1-4b8e-8b3a-91206d048987/bc1fdbd4-afc7-48f3-a601-3ff0c4b3dab2.png)
+![连接 Claude Code 手动设置窗口](https://dokki.one/api/i/3a74199e-51a1-4b8e-8b3a-91206d048987/image/resource/3a74199e-51a1-4b8e-8b3a-91206d048987/bc1fdbd4-afc7-48f3-a601-3ff0c4b3dab2.png)
 
 _在 __**连接 Claude Code**__（英文界面为 __**Connect Claude Code**__）窗口中，可切换 __**让它自己配**__（__**Ask agent to set up**__）或 __**手动设置**__（__**Manual setup**__），再选择 __**Claude Code**__ 或 __**Claude Desktop**__ 并复制命令。_
 
@@ -88,7 +88,7 @@ Claude 会在 Dokki 中搜索并读取这份文档，再回答你。Claude 可�
 
 在 **连接** → **外部 Agents** 页向下滚动到 **已连接与密钥** 区域，里面有 **已连接**、**API 密钥**、**活动记录** 三个标签。**已连接** 中每个 Agent 一行，状态是 **有效**、**近期未使用** 或 **已撤销**，点击 **撤销** 就收回这次授权。**活动记录** 列出 Agent 最近在 Dokki 里做了什么，它只是历史，不代表连接仍然有效。
 
-![已连接与密钥中的已连接标签](/api/i/3a74199e-51a1-4b8e-8b3a-91206d048987/image/resource/3a74199e-51a1-4b8e-8b3a-91206d048987/b69a92dd-bb48-4a12-af04-4d68101e1855.png)
+![已连接与密钥中的已连接标签](https://dokki.one/api/i/3a74199e-51a1-4b8e-8b3a-91206d048987/image/resource/3a74199e-51a1-4b8e-8b3a-91206d048987/b69a92dd-bb48-4a12-af04-4d68101e1855.png)
 
 _在 __**外部 Agents**__ 页底部的 __**已连接与密钥**__（英文界面为 __**Connections & keys**__）区域中，于 __**已连接**__（__**Connected**__）标签查看状态或点击 __**撤销**__（__**Revoke**__）收回授权。_
 
