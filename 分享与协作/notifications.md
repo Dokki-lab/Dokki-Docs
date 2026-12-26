@@ -36,7 +36,7 @@ Canonical source: [https://dokki.one/pub/docs/notifications](https://dokki.one/p
 
 每条通知会标出类别，例如 **@ 提及**、**邀请**、**需要关注**。处理过的请求会显示 **已处理**。
 
-![通知面板](/api/i/5ca870c3-04b5-4a49-b29b-392286e5bb6a/image/resource/5ca870c3-04b5-4a49-b29b-392286e5bb6a/61b8e4d3-f5cb-499b-9d96-63fe6485bbc7.png)
+![通知面板](https://dokki.one/api/i/5ca870c3-04b5-4a49-b29b-392286e5bb6a/image/resource/5ca870c3-04b5-4a49-b29b-392286e5bb6a/61b8e4d3-f5cb-499b-9d96-63fe6485bbc7.png)
 
 _点击左侧图标栏底部的铃铛（英文界面提示为 __**Notifications**__），查看通知并选择 __**全部**__、__**未读**__ 或 __**需要处理**__（__**All**__、__**Unread**__、__**Needs action**__）。_
 
@@ -83,9 +83,9 @@ _点击左侧图标栏底部的铃铛（英文界面提示为 __**Notifications*
 1. 在 **设备** 中查看接收推送的浏览器和手机，以及每台设备的状态，例如 **已开启** 或 **需要重新允许**。
 1. 改过 **聊天软件私信** 的开关后，点击 **保存设置**。
 
-![通知设置页上半部分](/api/i/5ca870c3-04b5-4a49-b29b-392286e5bb6a/image/resource/5ca870c3-04b5-4a49-b29b-392286e5bb6a/c85f8630-f4a7-4888-bdba-220b638c5c0a.jpg)
+![通知设置页上半部分](https://dokki.one/api/i/5ca870c3-04b5-4a49-b29b-392286e5bb6a/image/resource/5ca870c3-04b5-4a49-b29b-392286e5bb6a/c85f8630-f4a7-4888-bdba-220b638c5c0a.jpg)
 
-![通知设置页下半部分](/api/i/5ca870c3-04b5-4a49-b29b-392286e5bb6a/image/resource/5ca870c3-04b5-4a49-b29b-392286e5bb6a/f1641d31-d25f-4bfc-86bb-29faa01a54b8.jpg)
+![通知设置页下半部分](https://dokki.one/api/i/5ca870c3-04b5-4a49-b29b-392286e5bb6a/image/resource/5ca870c3-04b5-4a49-b29b-392286e5bb6a/f1641d31-d25f-4bfc-86bb-29faa01a54b8.jpg)
 
 _通知设置页（英文界面为 __**Notification settings**__）：上方是 __**送到哪里**__（__**Where notices go**__）和 __**通知类别**__（__**Categories**__）；向下滚动依次是 __**免打扰时段**__（__**Quiet hours**__）、__**摘要**__（__**Digest**__）、__**已静音范围**__（__**Muted scopes**__）、__**设备**__（__**Devices**__）和 __**保存设置**__（__**Save settings**__）。图中已连接飞书，所以聊天软件私信一行显示为带开关的飞书私信。_
 
