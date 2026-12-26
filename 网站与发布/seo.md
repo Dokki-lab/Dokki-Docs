@@ -26,7 +26,7 @@ Canonical source: [https://dokki.one/pub/docs/seo](https://dokki.one/pub/docs/se
 
 **公开列出** 在站点创建后默认打开，开关下方说明：**在搜索引擎和 Dokki 站点地图中展示本站。关闭后仍可通过链接访问，但不会被收录或列出。**
 
-![已发布站点卡片](/api/i/018df4bb-e154-4b1c-be56-6753bc55b3a5/image/resource/018df4bb-e154-4b1c-be56-6753bc55b3a5/d3c856a0-9571-4da8-aa13-5af70112dafc.png)
+![已发布站点卡片](https://dokki.one/api/i/018df4bb-e154-4b1c-be56-6753bc55b3a5/image/resource/018df4bb-e154-4b1c-be56-6753bc55b3a5/d3c856a0-9571-4da8-aa13-5af70112dafc.png)
 
 _在 __**站点设置**__ 顶部的 __**已发布站点**__（英文界面为 __**Published site**__）卡片中，用 __**公开列出**__（__**List publicly**__）控制站点是否被收录。_
 
@@ -59,7 +59,7 @@ _在 __**站点设置**__ 顶部的 __**已发布站点**__（英文界面为 __
   - **Meta 描述**：搜索结果中标题下方的介绍，最多 320 个字符。
 1. 点击 **保存**。看到 **文章头图已更新。** 即保存成功。没有改动时，**保存** 是灰色的。
 
-![头图与 SEO 窗口](/api/i/018df4bb-e154-4b1c-be56-6753bc55b3a5/image/resource/018df4bb-e154-4b1c-be56-6753bc55b3a5/cfd37e0d-d026-4aa2-8f8b-108604fc5923.png)
+![头图与 SEO 窗口](https://dokki.one/api/i/018df4bb-e154-4b1c-be56-6753bc55b3a5/image/resource/018df4bb-e154-4b1c-be56-6753bc55b3a5/cfd37e0d-d026-4aa2-8f8b-108604fc5923.png)
 
 _在 __**头图与 SEO**__（英文界面为 __**Cover & SEO**__）窗口中，依次填写 __**头图 URL**__、__**图片替代文本**__、__**Canonical URL 覆盖**__、__**SEO 标题**__ 和 __**Meta 描述**__，点击 __**保存**__（__**Save**__）。_
 
