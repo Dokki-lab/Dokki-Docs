@@ -29,7 +29,7 @@ Canonical source: [https://dokki.one/pub/docs/copilot](https://dokki.one/pub/doc
 
 打开面板后，显示你上次停留的对话。要看其他对话，点击面板左上角的返回箭头，回到对话列表。
 
-![打开 AI 面板](/api/i/2d42c002-0eb5-4670-bfa8-be8d3c2dc3c3/image/resource/2d42c002-0eb5-4670-bfa8-be8d3c2dc3c3/bac4d76f-ac52-4a61-bff1-bec35477199c.jpg)
+![打开 AI 面板](https://dokki.one/api/i/2d42c002-0eb5-4670-bfa8-be8d3c2dc3c3/image/resource/2d42c002-0eb5-4670-bfa8-be8d3c2dc3c3/bac4d76f-ac52-4a61-bff1-bec35477199c.jpg)
 
 _点击页面右上角的 Dokki 图标，AI 面板在右侧展开。_
 
@@ -41,13 +41,13 @@ _点击页面右上角的 Dokki 图标，AI 面板在右侧展开。_
 1. 按回车，或点击 **发送消息**。
 1. 等待 Dokki 回复。需要中途停下时，点击 **停止生成**。
 
-![输入框里写好的问题](/api/i/2d42c002-0eb5-4670-bfa8-be8d3c2dc3c3/image/resource/2d42c002-0eb5-4670-bfa8-be8d3c2dc3c3/54451b83-358a-410f-a9a5-c4152b87012d.jpg)
+![输入框里写好的问题](https://dokki.one/api/i/2d42c002-0eb5-4670-bfa8-be8d3c2dc3c3/image/resource/2d42c002-0eb5-4670-bfa8-be8d3c2dc3c3/54451b83-358a-410f-a9a5-c4152b87012d.jpg)
 
 _在输入框里写好问题，先不发送；当前打开的文档会作为资料显示在输入框上方。_
 
 Dokki 工作时，会列出它做过的每一步，例如读取、修改了哪份资料。完成后，这些步骤会折叠在回复上方，显示为 **处理过程 · 7 步** 这样的一行（步数每次不同），点开即可查看。
 
-![处理完成后的回复](/api/i/2d42c002-0eb5-4670-bfa8-be8d3c2dc3c3/image/resource/2d42c002-0eb5-4670-bfa8-be8d3c2dc3c3/1583f00c-864a-4437-8276-d5d5e9ebe2a8.jpg)
+![处理完成后的回复](https://dokki.one/api/i/2d42c002-0eb5-4670-bfa8-be8d3c2dc3c3/image/resource/2d42c002-0eb5-4670-bfa8-be8d3c2dc3c3/1583f00c-864a-4437-8276-d5d5e9ebe2a8.jpg)
 
 _处理完成后，回复上方折叠着 __**处理过程 · N 步**__（英文界面为 __**Worked · N steps**__），下面是整理好的待办表格。_
 
@@ -67,7 +67,7 @@ Dokki 能读取的资料越准确，回答就越贴切。有三种方式：
 - @ 提及资源：在输入框中输入 @，从弹出的列表中选择工作区里的文档、表格等资源。选中的资源会显示在输入框上方，点击资源旁的 × 可以移除。
 - 添加附件：点击输入框左下角的 + 图标（鼠标悬停时显示 **添加附件**），选择 **添加图片** 或 **添加文件**。也可以直接把文件拖进面板。
 
-![输入 @ 后的提及列表](/api/i/2d42c002-0eb5-4670-bfa8-be8d3c2dc3c3/image/resource/2d42c002-0eb5-4670-bfa8-be8d3c2dc3c3/42a4b6e7-7b87-4892-901e-e5e1ec3bc459.png)
+![输入 @ 后的提及列表](https://dokki.one/api/i/2d42c002-0eb5-4670-bfa8-be8d3c2dc3c3/image/resource/2d42c002-0eb5-4670-bfa8-be8d3c2dc3c3/42a4b6e7-7b87-4892-901e-e5e1ec3bc459.png)
 
 _在输入框中输入 @，从列表中选择要引用的文档；列表里除了文档、表格等资源，还有团队等条目。_
 
@@ -90,7 +90,7 @@ _在输入框中输入 @，从列表中选择要引用的文档；列表里除�
 1. 同意时点击确认按钮（删除时为 **确认删除**，分享时为 **确认分享**；在 **待办** 里打开同一类删除请求时，按钮写作 **Delete document**），不同意时点击 **拒绝**。
 1. 想让 Dokki 换个做法，可以直接在输入框中写下你的要求。
 
-![待办里的删除确认卡](/api/i/2d42c002-0eb5-4670-bfa8-be8d3c2dc3c3/image/resource/2d42c002-0eb5-4670-bfa8-be8d3c2dc3c3/72055789-fe18-4d6a-8ded-a7ee12ff8cc8.png)
+![待办里的删除确认卡](https://dokki.one/api/i/2d42c002-0eb5-4670-bfa8-be8d3c2dc3c3/image/resource/2d42c002-0eb5-4670-bfa8-be8d3c2dc3c3/72055789-fe18-4d6a-8ded-a7ee12ff8cc8.png)
 
 _Agent 请求删除文档时，确认卡上有 __**Delete document**__ 和 __**拒绝**__（英文界面为 __**Reject**__），还有 __**批准，并且这段对话里不再问**__。图中的卡片是在 __**待办**__ 的 __**要你决定**__ 里打开的。_
 
@@ -113,7 +113,7 @@ Dokki 删除的资源会被归档，可以从 **已归档** 中恢复。没有�
 - 点击右上角的 ＋ 按钮（鼠标悬停时显示 **新建会话**），可以选择 **新对话**、**新建群聊**，或选一个 Agent 开始对话。
 - 打开一个对话后，点击右上角的 **更多**，可以 **置顶**、**重命名** 或 **删除对话**。
 
-![新建会话菜单](/api/i/2d42c002-0eb5-4670-bfa8-be8d3c2dc3c3/image/resource/2d42c002-0eb5-4670-bfa8-be8d3c2dc3c3/f4aad3dd-e871-4e2e-8c0b-82e12caeb2a4.png)
+![新建会话菜单](https://dokki.one/api/i/2d42c002-0eb5-4670-bfa8-be8d3c2dc3c3/image/resource/2d42c002-0eb5-4670-bfa8-be8d3c2dc3c3/f4aad3dd-e871-4e2e-8c0b-82e12caeb2a4.png)
 
 _在对话列表中点击右上角的 ＋，菜单里有搜索框、__**全部**__、__**Agent**__、__**本地**__、__**成员**__ 标签，以及 __**新对话**__、__**新建群聊**__ 和 Agent 列表。_
 
