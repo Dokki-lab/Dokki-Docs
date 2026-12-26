@@ -41,9 +41,9 @@ Lumio 有两种主色，分工很明确：
 
 安装后先打开「从这里开始」。它给出一条参观路线，也列出按场景找内容的入口。
 
-![Lumio 示例工作区与资源树上半部分](/api/i/9cd978b5-a760-4869-8264-9dbfac9a8100/image/resource/9cd978b5-a760-4869-8264-9dbfac9a8100/79a98481-a733-431d-ab07-7d567c49da9a.jpg)
+![Lumio 示例工作区与资源树上半部分](https://dokki.one/api/i/9cd978b5-a760-4869-8264-9dbfac9a8100/image/resource/9cd978b5-a760-4869-8264-9dbfac9a8100/79a98481-a733-431d-ab07-7d567c49da9a.jpg)
 
-![Lumio 示例工作区资源树下半部分](/api/i/9cd978b5-a760-4869-8264-9dbfac9a8100/image/resource/9cd978b5-a760-4869-8264-9dbfac9a8100/503ab555-e03f-44f7-9c21-6904d1197086.jpg)
+![Lumio 示例工作区资源树下半部分](https://dokki.one/api/i/9cd978b5-a760-4869-8264-9dbfac9a8100/image/resource/9cd978b5-a760-4869-8264-9dbfac9a8100/503ab555-e03f-44f7-9c21-6904d1197086.jpg)
 
 _「从这里开始」（英文界面为 __**Start here**__）页面与展开的左侧资源树（分上下两屏展示），可见 __**Lumio design system**__、__**Brand**__、__**Experience guidelines**__、__**Data and reports**__、__**AI collaboration**__、__**Brand in use: worked examples**__ 等文件夹与根页面。_
 
@@ -75,7 +75,7 @@ _「从这里开始」（英文界面为 __**Start here**__）页面与展开的
 
 每个组件都有一篇规范页，下面挂着同名的组件。在设计系统页的 **组件** 标签里可以一次看到全部。
 
-![Lumio 设计系统的组件标签](/api/i/9cd978b5-a760-4869-8264-9dbfac9a8100/image/resource/9cd978b5-a760-4869-8264-9dbfac9a8100/2f54f2ba-66d1-40a1-8760-594d040b837d.jpg)
+![Lumio 设计系统的组件标签](https://dokki.one/api/i/9cd978b5-a760-4869-8264-9dbfac9a8100/image/resource/9cd978b5-a760-4869-8264-9dbfac9a8100/2f54f2ba-66d1-40a1-8760-594d040b837d.jpg)
 
 _「Lumio 设计系统」页面的 __**组件**__（英文界面为 __**Components**__）标签，顶部可见 __**Tokens**__、__**Rules**__、__**Components**__、__**Assets**__、__**Files**__ 五个标签，下方列出全部 14 个组件。_
 
@@ -102,7 +102,7 @@ _「Lumio 设计系统」页面的 __**组件**__（英文界面为 __**Componen
 
 「Lumio 设计系统」的「素材」文件夹里有 7 个 SVG：横版 Logo 和图形标志各有珊瑚橙、白色、墨色三个版本，再加一个 1024 尺寸的应用图标。
 
-![Lumio 设计系统的素材标签](/api/i/9cd978b5-a760-4869-8264-9dbfac9a8100/image/resource/9cd978b5-a760-4869-8264-9dbfac9a8100/f32f7c6f-4a91-4d12-bf53-cd9153e432e8.jpg)
+![Lumio 设计系统的素材标签](https://dokki.one/api/i/9cd978b5-a760-4869-8264-9dbfac9a8100/image/resource/9cd978b5-a760-4869-8264-9dbfac9a8100/f32f7c6f-4a91-4d12-bf53-cd9153e432e8.jpg)
 
 _「Lumio 设计系统」页面的 __**素材**__（英文界面为 __**Assets**__）标签，7 个 Logo 和应用图标显示在 __**图片**__（__**Images**__）下。_
 
@@ -124,7 +124,7 @@ _「Lumio 设计系统」页面的 __**素材**__（英文界面为 __**Assets**
 
 「设计评审」表记录每一次评审，按状态分成待评审、评审中、需修改、已通过四列。示例里的「项目健康度看板」就是一条完整的评审记录。
 
-![设计评审表的看板视图](/api/i/9cd978b5-a760-4869-8264-9dbfac9a8100/image/resource/9cd978b5-a760-4869-8264-9dbfac9a8100/bc7b140f-a027-43ea-a1ad-af1515a77289.jpg)
+![设计评审表的看板视图](https://dokki.one/api/i/9cd978b5-a760-4869-8264-9dbfac9a8100/image/resource/9cd978b5-a760-4869-8264-9dbfac9a8100/bc7b140f-a027-43ea-a1ad-af1515a77289.jpg)
 
 _「设计评审」（英文界面为 __**Design reviews**__）表的看板视图按状态分列（__**To review**__、__**In review**__、__**Changes needed**__、__**Passed**__），图中 __**Changes needed**__ 列可见 __**Project health dashboard**__ 评审卡片。_
 
