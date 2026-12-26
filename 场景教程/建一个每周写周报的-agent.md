@@ -33,11 +33,11 @@ Canonical source: [https://dokki.one/pub/docs/%E5%BB%BA%E4%B8%80%E4%B8%AA%E6%AF%
 
 「周报助手」的 **指令** 可以这样写：「读取表格「Q4 项目任务」，找出本周已完成、仍在进行中，以及未来 7 天内到期的任务。在「周报」文件夹中新建一份文档，标题为“研发周报（本周起止日期）”，按本周完成、进行中、风险、下周计划四部分撰写。不要修改任务表中的任何数据。」
 
-![创建 Agent 页面](/api/i/defb8ccb-e402-402f-9a8b-824c02fdab8b/image/resource/defb8ccb-e402-402f-9a8b-824c02fdab8b/a5d504ff-43d2-404a-9b63-b8a66fe39d7f.jpg)
+![创建 Agent 页面](https://dokki.one/api/i/defb8ccb-e402-402f-9a8b-824c02fdab8b/image/resource/defb8ccb-e402-402f-9a8b-824c02fdab8b/a5d504ff-43d2-404a-9b63-b8a66fe39d7f.jpg)
 
 _点击 __**新建 Agent**__ 后打开 __**创建 Agent**__（英文界面为 __**Create Agent**__）页面，在 __**创建**__（__**Create**__）标签下选择 __**空白 Agent**__（__**Blank agent**__）。_
 
-![空白 Agent 职责设置对话框](/api/i/defb8ccb-e402-402f-9a8b-824c02fdab8b/image/resource/defb8ccb-e402-402f-9a8b-824c02fdab8b/0925326f-c35c-4fe8-a6c5-a6880d639df0.png)
+![空白 Agent 职责设置对话框](https://dokki.one/api/i/defb8ccb-e402-402f-9a8b-824c02fdab8b/image/resource/defb8ccb-e402-402f-9a8b-824c02fdab8b/0925326f-c35c-4fe8-a6c5-a6880d639df0.png)
 
 _点击 __**空白 Agent**__ 后弹出创建对话框，在 __**职责**__（英文界面为 __**Responsibilities**__）一步填写 __**Agent 名称**__（__**Agent name**__）和 __**指令**__（__**Instructions**__），再点击 __**继续**__（__**Continue**__）。_
 
@@ -53,7 +53,7 @@ _点击 __**空白 Agent**__ 后弹出创建对话框，在 __**职责**__（英
 
 > **注意：** 新装的技能不会自动对 Agent 生效，需要回到 **Agent 技能** 列表里打开。
 
-![Agent 技能列表](/api/i/defb8ccb-e402-402f-9a8b-824c02fdab8b/image/resource/defb8ccb-e402-402f-9a8b-824c02fdab8b/43519f40-fb36-481f-bbad-703185fbe62f.jpg)
+![Agent 技能列表](https://dokki.one/api/i/defb8ccb-e402-402f-9a8b-824c02fdab8b/image/resource/defb8ccb-e402-402f-9a8b-824c02fdab8b/43519f40-fb36-481f-bbad-703185fbe62f.jpg)
 
 _在 __**知识**__（英文界面为 __**Knowledge**__）选项卡点击 __**技能**__（__**Skills**__）行进入技能区，在 __**Agent 技能**__ 列表打开需要的开关，右上角可点击 __**打开 Hub**__（__**Open Hub**__）。_
 
@@ -76,7 +76,7 @@ _在 __**知识**__（英文界面为 __**Knowledge**__）选项卡点击 __**�
 1. 核对 Cron 输入框右侧的时区选择框（无独立标签）。默认是浏览器的时区，需要时改为团队所在的时区，例如 `Asia/Shanghai`。
 1. 确认已勾选 **按此计划运行**（默认勾选），点击 **创建定时任务**。
 
-![Agent 新建定时任务表单](/api/i/defb8ccb-e402-402f-9a8b-824c02fdab8b/image/resource/defb8ccb-e402-402f-9a8b-824c02fdab8b/7aa26f50-8e39-4b9c-bee2-38287f2c91e7.jpg)
+![Agent 新建定时任务表单](https://dokki.one/api/i/defb8ccb-e402-402f-9a8b-824c02fdab8b/image/resource/defb8ccb-e402-402f-9a8b-824c02fdab8b/7aa26f50-8e39-4b9c-bee2-38287f2c91e7.jpg)
 
 _在 __**定时任务**__（英文界面为 __**Schedule**__）选项卡中点击 __**新建定时任务**__（__**New schedule**__）展开内联表单，填写 __**任务内容**__（__**Task**__）、选择 __**运行方式**__（__**Runs**__），在 __**运行频率**__（__**Cadence**__）中输入 Cron 表达式并核对右侧时区，勾选 __**按此计划运行**__（__**Run on this schedule**__）后点击 __**创建定时任务**__（__**Create schedule**__）。_
 
@@ -92,7 +92,7 @@ _在 __**定时任务**__（英文界面为 __**Schedule**__）选项卡中点�
 - 运行过程和文档链接在你和「周报助手」的对话中。
 - 在 Agents 侧栏点击 **定时任务**，在 **日程** 中点选日历上带圆点标记的日期，即可在右侧查看该日计划运行的「每周研发周报」及时间，并点击 **跳过一次** 或 **暂停**（也可切换到 **全部定时任务** 查看完整列表）。
 
-![定时任务日程页](/api/i/defb8ccb-e402-402f-9a8b-824c02fdab8b/image/resource/defb8ccb-e402-402f-9a8b-824c02fdab8b/f8d48814-4f64-4591-a402-5585845ba9ad.jpg)
+![定时任务日程页](https://dokki.one/api/i/defb8ccb-e402-402f-9a8b-824c02fdab8b/image/resource/defb8ccb-e402-402f-9a8b-824c02fdab8b/f8d48814-4f64-4591-a402-5585845ba9ad.jpg)
 
 _在 Agents 侧栏的 __**定时任务**__（英文界面为 __**Schedule**__）→ __**日程**__（__**Agenda**__）中，于日历上点选有计划运行的日期，即可在右侧查看任务及 __**跳过一次**__（__**Skip once**__）、__**暂停**__（__**Pause**__）按钮。_
 
