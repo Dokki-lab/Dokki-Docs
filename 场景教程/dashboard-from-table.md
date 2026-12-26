@@ -14,7 +14,7 @@ Canonical source: [https://dokki.one/pub/docs/dashboard-from-table](https://dokk
 
 用一张表格和一段话，做出一张能筛选的数据看板。数字放在表格里，看板打开时去读。改了表格，重新加载看板，数字就变了。
 
-![表格、设计系统和看板的关系](/api/i/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/image/resource/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/a8248b77-3007-4db7-8445-1030cedfae08.png)
+![表格、设计系统和看板的关系](https://dokki.one/api/i/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/image/resource/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/a8248b77-3007-4db7-8445-1030cedfae08.png)
 
 _看板由三样东西组成：表格放数字，设计系统管样子，Artifact 负责显示。_
 
@@ -43,7 +43,7 @@ _看板由三样东西组成：表格放数字，设计系统管样子，Artifac
 
 看板上的总数、平均和占比，都从表格算出来。表格乱，看板就会算错。
 
-![整理表格时看的三处](/api/i/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/image/resource/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/69a62270-fe79-4699-92e3-da5965b5ec7f.png)
+![整理表格时看的三处](https://dokki.one/api/i/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/image/resource/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/69a62270-fe79-4699-92e3-da5965b5ec7f.png)
 
 _整理表格时看这三处。图中 Region 是地区，Amount (USD) 是金额。_
 
@@ -70,13 +70,13 @@ _整理表格时看这三处。图中 Region 是地区，Amount (USD) 是金额�
 
 > **提示：** 第四条最重要。少了它，AI 可能把当时的数字抄进页面。看起来一样，以后却不会变。
 
-![在 AI 助手里贴上提示词](/api/i/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/image/resource/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/a60aa3d3-b7bc-4d1a-86f8-6d655ab53ca3.png)
+![在 AI 助手里贴上提示词](https://dokki.one/api/i/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/image/resource/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/a60aa3d3-b7bc-4d1a-86f8-6d655ab53ca3.png)
 
 _在 AI 助手里贴上这段话。图中贴的是英文版，意思一样。_
 
 AI 做完后会给你一个链接，点开就是看板。它也会出现在左侧资源树里。
 
-![示例销售看板](/api/i/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/image/resource/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/825939f0-172b-4439-a724-10dafeec9d9f.png)
+![示例销售看板](https://dokki.one/api/i/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/image/resource/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/825939f0-172b-4439-a724-10dafeec9d9f.png)
 
 _示例看板。本篇的图都用英文画面，Won revenue 是已成交金额。你做出来的版面会不太一样。_
 
@@ -88,7 +88,7 @@ _示例看板。本篇的图都用英文画面，Won revenue 是已成交金额�
 1. 回到看板，重新加载页面。
 1. 看总金额有没有跟着变。
 
-![改一格金额前后的看板](/api/i/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/image/resource/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/a7eb9cb0-4b49-4895-ba24-7ce6f4960074.png)
+![改一格金额前后的看板](https://dokki.one/api/i/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/image/resource/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/a7eb9cb0-4b49-4895-ba24-7ce6f4960074.png)
 
 _表格多了 54,000，看板的总金额也多了 54,000。_
 
@@ -110,7 +110,7 @@ _表格多了 54,000，看板的总金额也多了 54,000。_
 在「销售看板」最上面加一排筛选：时间、地区、套餐。选了以后，所有数字、图表和订单列表一起变。
 ```
 
-![选第四季度后的看板](/api/i/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/image/resource/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/37a16e8b-d5f4-4781-9158-67ef306622bf.png)
+![选第四季度后的看板](https://dokki.one/api/i/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/image/resource/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/37a16e8b-d5f4-4781-9158-67ef306622bf.png)
 
 _在 Period（时间）里选第四季度，已成交金额从 $256,300 变成 $100,900。_
 
@@ -124,7 +124,7 @@ _在 Period（时间）里选第四季度，已成交金额从 $256,300 变成 $
 
 设计系统就是全团队共用的一套颜色、字号和规则。
 
-![各自配色和照设计系统来的两张看板](/api/i/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/image/resource/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/613eaf40-9bd3-4775-90f6-dcafcbd66af2.png)
+![各自配色和照设计系统来的两张看板](https://dokki.one/api/i/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/image/resource/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/613eaf40-9bd3-4775-90f6-dcafcbd66af2.png)
 
 _两张看板读同一张表格，数字一样，只有样子不同。_
 
@@ -149,7 +149,7 @@ token 是设计系统里有名字的值。例如 `primary` 这个名字，对应
 1. 修改刚才问到的那几格。
 1. 重新加载看板。还没变的话，等半分钟再加载一次。
 
-![修改两个 token 前后的看板](/api/i/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/image/resource/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/5e7d3296-cb0a-46cd-94d2-31a12fd55366.png)
+![修改两个 token 前后的看板](https://dokki.one/api/i/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/image/resource/dd9e3f6b-930a-4f56-b89d-6eece4efcc3b/5e7d3296-cb0a-46cd-94d2-31a12fd55366.png)
 
 _图中这张看板用了 primary 和 chart-highlight 两格。改完重新加载，按钮和图表重点一起换了颜色。_
 
