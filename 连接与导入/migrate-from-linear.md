@@ -24,7 +24,7 @@ Canonical source: [https://dokki.one/pub/docs/migrate-from-linear](https://dokki
 
 1. 管理员打开 **更多应用** → **迁移**，在 **连接** 区点 **新增连接**，选择 **Linear**，点 **连接**，登录 Linear 授权。也可以点 **改用令牌**，填入 **Linear API 令牌**，再点 **保存连接**。
 
-![新增连接对话框：Linear](/api/i/eaf386f0-f2ee-4583-a439-bd1b4062b2ab/image/resource/eaf386f0-f2ee-4583-a439-bd1b4062b2ab/4f88d3d1-9ee0-4688-a299-a7d387df673a.png)
+![新增连接对话框：Linear](https://dokki.one/api/i/eaf386f0-f2ee-4583-a439-bd1b4062b2ab/image/resource/eaf386f0-f2ee-4583-a439-bd1b4062b2ab/4f88d3d1-9ee0-4688-a299-a7d387df673a.png)
 
 _在 __**新增连接**__（英文界面为 __**Add a connection**__）中选择 __**Linear**__，点 __**连接 Linear**__（__**Connect Linear**__）登录授权；也可以点 __**改用令牌**__（__**Use a token instead**__）。_
 
@@ -37,7 +37,7 @@ _在 __**新增连接**__（英文界面为 __**Add a connection**__）中选择
 1. 在 **存放位置** 选文件夹。在 **导入之后** 选 **只复制一次**。
 1. 点 **导入**。窗口会显示 **正在导入** 和进度，点 **完成** 关闭，导入会继续。
 
-![Linear 导入对话框](/api/i/eaf386f0-f2ee-4583-a439-bd1b4062b2ab/image/resource/eaf386f0-f2ee-4583-a439-bd1b4062b2ab/b0ad14c3-813a-4c93-b4d5-c2555ed7d430.png)
+![Linear 导入对话框](https://dokki.one/api/i/eaf386f0-f2ee-4583-a439-bd1b4062b2ab/image/resource/eaf386f0-f2ee-4583-a439-bd1b4062b2ab/b0ad14c3-813a-4c93-b4d5-c2555ed7d430.png)
 
 _在 __**来源**__（英文界面为 __**Source**__）选 __**Linear**__，在 __**导入什么**__（__**What to bring in**__）的 __**指定的item**__（__**Specific items**__）中粘贴链接或议题编号，每行一项，并在 __**导入之后**__（__**After importing**__）选 __**只复制一次**__（__**Copy once**__）。_
 
