@@ -27,7 +27,7 @@ Canonical source: [https://dokki.one/pub/docs/translations](https://dokki.one/pu
 1. 在下方的语言按钮中，点击要提供的语言，选中的按钮会高亮。再点一次取消选择。按钮上的语言名用的是该语言自己的写法，例如 **简体中文**、**日本語**。
 1. 点击 **保存**，看到 **语言已更新** 即完成。
 
-![语言设置](/api/i/1d0c9d20-b61b-4536-89ff-fd0ff6cec3d6/image/resource/1d0c9d20-b61b-4536-89ff-fd0ff6cec3d6/d78d8d2d-450f-4de5-aca6-b1a82a4ac40a.png)
+![语言设置](https://dokki.one/api/i/1d0c9d20-b61b-4536-89ff-fd0ff6cec3d6/image/resource/1d0c9d20-b61b-4536-89ff-fd0ff6cec3d6/d78d8d2d-450f-4de5-aca6-b1a82a4ac40a.png)
 
 _在 __**站点设置**__ 的 __**语言**__（英文界面为 __**Languages**__）中选择 __**原始语言**__（__**Original language**__）和要提供的语言，点击 __**保存**__（__**Save**__）。图中原始语言是 English，已选的语言是 __**简体中文**__ 和 __**繁體中文**__，__**保存**__ 在没有改动时是灰色的。_
 
@@ -45,7 +45,7 @@ Dokki 目前支持 20 种语言：English、简体中文、繁體中文、Españ
 - 读者的选择会保存在浏览器里，下次打开同一个站点时沿用。
 - 读者第一次访问时，如果浏览器语言刚好在站点的语言列表里，会自动切换过去。
 
-![站点顶栏的语言菜单](/api/i/1d0c9d20-b61b-4536-89ff-fd0ff6cec3d6/image/resource/1d0c9d20-b61b-4536-89ff-fd0ff6cec3d6/3b7744c2-a748-42d2-8093-5a080a2892f9.png)
+![站点顶栏的语言菜单](https://dokki.one/api/i/1d0c9d20-b61b-4536-89ff-fd0ff6cec3d6/image/resource/1d0c9d20-b61b-4536-89ff-fd0ff6cec3d6/3b7744c2-a748-42d2-8093-5a080a2892f9.png)
 
 _读者点击顶栏的语言图标（英文界面为 __**Language**__），菜单里列出站点启用的语言，当前语言带勾。_
 
