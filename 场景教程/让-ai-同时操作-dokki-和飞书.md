@@ -43,7 +43,7 @@ codex mcp login dokki
 
 在弹出的浏览器里登录 Dokki，勾选允许 Codex 访问的工作区。
 
-![外部 Agents 选择页面](/api/i/b0375827-5b74-4749-a26d-4c290636464e/image/resource/b0375827-5b74-4749-a26d-4c290636464e/d92de2a8-6612-440e-9925-791481104fb7.jpg)
+![外部 Agents 选择页面](https://dokki.one/api/i/b0375827-5b74-4749-a26d-4c290636464e/image/resource/b0375827-5b74-4749-a26d-4c290636464e/d92de2a8-6612-440e-9925-791481104fb7.jpg)
 
 _在 __**连接**__（英文界面为 __**Connect**__）→ __**外部 Agents**__（__**External Agents**__）的 __**选一个 Agent 开始**__（__**Pick an agent**__）下选择 __**Claude Code**__ 或 __**Codex**__（已连接时会显示 __**Connected**__ 标记）。_
 
@@ -92,7 +92,7 @@ AI 会先从 Dokki 读取文档，再列出要创建的日程。确认无误后�
 
 之后在这个 Agent 的对话里交代飞书相关的事，它会交给这台 Mac 上的 Claude Code 去做。
 
-![电脑页启用 Claude Code 开关](/api/i/b0375827-5b74-4749-a26d-4c290636464e/image/resource/b0375827-5b74-4749-a26d-4c290636464e/1958b952-6d20-4ae8-8be2-b6fb86ccc416.jpg)
+![电脑页启用 Claude Code 开关](https://dokki.one/api/i/b0375827-5b74-4749-a26d-4c290636464e/image/resource/b0375827-5b74-4749-a26d-4c290636464e/1958b952-6d20-4ae8-8be2-b6fb86ccc416.jpg)
 
 _在 __**连接**__（__**Connect**__）→ __**电脑**__（英文界面为 __**Computers**__）页确认电脑显示 __**在线**__（__**Online · Agents can use it**__），并在 __**AI 应用**__（__**AI apps**__）中打开 __**Claude Code**__ 一行的开关。_
 
