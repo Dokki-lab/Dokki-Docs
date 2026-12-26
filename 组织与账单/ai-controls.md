@@ -2,7 +2,7 @@
 title: "AI 政策与模型"
 canonical: "https://dokki.one/pub/docs/ai-controls"
 source_url: "https://dokki.one/pub/docs/ai-controls"
-updated_at: "2026-12-08T07:27:44.531642+00:00"
+updated_at: "2026-12-26T16:01:25.241525+00:00"
 generated_by: Dokki
 ---
 
@@ -22,9 +22,9 @@ Canonical source: [https://dokki.one/pub/docs/ai-controls](https://dokki.one/pub
 
 打开方法：点击头像，在菜单中选择 **管理后台**，在 **AI 与 Agent** 分组里点击 **AI**。页面顶部有 **模型访问** 和 **用量与限额** 两个分区。
 
-![管理后台 AI 页](/api/i/c315fb47-9a7c-4685-924b-92ad26f97e3d/image/resource/c315fb47-9a7c-4685-924b-92ad26f97e3d/77751ae9-dc29-45a8-9a1e-a38187d1d544.jpg)
+![管理后台 AI 页](https://dokki.one/api/i/c315fb47-9a7c-4685-924b-92ad26f97e3d/image/resource/c315fb47-9a7c-4685-924b-92ad26f97e3d/77751ae9-dc29-45a8-9a1e-a38187d1d544.jpg)
 
-_**AI**__ 页顶部分成 __**模型访问**__（英文界面为 __**Model access**__）和 __**用量与限额**__（__**Usage & limits**__），__**模型访问**__ 依次显示 __**组织自有模型**__（__**Organization models**__）、__**自动模式兜底**__（__**Auto fallback**__）、__**添加模型**__（__**Add a model**__）和 __**AI 模型**__（__**AI models**__）卡片。_
+_**AI**__ 页顶部分成 __**模型访问**__（英文界面为 __**Model access**__）和 __**用量与限额**__（__**Usage & limits**__）。__**模型访问**__ 依次显示 __**组织自有模型**__（__**Organization models**__）、__**自动模式兜底**__（__**Auto fallback**__）、__**添加模型**__（__**Add a model**__）和 __**AI 模型**__（__**AI models**__）卡片。_
 
 ## 限制成员可用的模型
 
@@ -34,7 +34,7 @@ _**AI**__ 页顶部分成 __**模型访问**__（英文界面为 __**Model acces
 1. 打开或关闭模型右侧的开关。
 1. 点击页面底部的 **保存更改**。
 
-![AI 模型卡片](/api/i/c315fb47-9a7c-4685-924b-92ad26f97e3d/image/resource/c315fb47-9a7c-4685-924b-92ad26f97e3d/a6eaad53-7427-482e-bd14-54a9f643e5ba.jpg)
+![AI 模型卡片](https://dokki.one/api/i/c315fb47-9a7c-4685-924b-92ad26f97e3d/image/resource/c315fb47-9a7c-4685-924b-92ad26f97e3d/a6eaad53-7427-482e-bd14-54a9f643e5ba.jpg)
 
 _在 __**AI 模型**__（英文界面为 __**AI models**__）卡片中搜索和筛选模型、拨动开关，再点击底部固定栏的 __**保存更改**__（__**Save changes**__）。_
 
@@ -96,9 +96,9 @@ _在 __**AI 模型**__（英文界面为 __**AI models**__）卡片中搜索和�
   - **关闭**：任何成员的 Agent 都不能通过 Agent API 访问，已有的接入会停止回答。
 - **连接器导入主机**：Dokki 云默认拒绝从内网地址导入。组织自建服务已能通过隧道供 Dokki 云访问时，可以在这里添加主机名，格式是主机名或 IPv4 地址，不含协议、路径或端口。
 
-![外部 Agent 政策卡片](/api/i/c315fb47-9a7c-4685-924b-92ad26f97e3d/image/resource/c315fb47-9a7c-4685-924b-92ad26f97e3d/e60997e0-0801-48ac-8d7e-980dffae0b1c.jpg)
+![外部 Agent 政策卡片](https://dokki.one/api/i/c315fb47-9a7c-4685-924b-92ad26f97e3d/image/resource/c315fb47-9a7c-4685-924b-92ad26f97e3d/e60997e0-0801-48ac-8d7e-980dffae0b1c.jpg)
 
-![Agent 分享与 Agent API 政策卡片](/api/i/c315fb47-9a7c-4685-924b-92ad26f97e3d/image/resource/c315fb47-9a7c-4685-924b-92ad26f97e3d/9dfde5c3-ae41-41b9-92ce-4f447c7f1e85.jpg)
+![Agent 分享与 Agent API 政策卡片](https://dokki.one/api/i/c315fb47-9a7c-4685-924b-92ad26f97e3d/image/resource/c315fb47-9a7c-4685-924b-92ad26f97e3d/9dfde5c3-ae41-41b9-92ce-4f447c7f1e85.jpg)
 
 _Agent 相关政策卡片：上方为 __**外部 Agent**__（英文界面为 __**Outside agents**__），下方为 __**Agent 分享**__（__**Agent sharing**__）与 __**Agent API**__（在下拉菜单中选择 __**允许**__ __**Allowed**__、__**只允许受信接入**__ __**Trusted connections only**__ 或 __**关闭**__ __**Off**__）。_
 
@@ -110,7 +110,7 @@ _Agent 相关政策卡片：上方为 __**外部 Agent**__（英文界面为 __*
 1. 选择期限的计算方式：**按每则消息的时间** 或 **按整串闲置多久**。
 1. 点击 **保存更改**。
 
-![对话保存多久卡片](/api/i/c315fb47-9a7c-4685-924b-92ad26f97e3d/image/resource/c315fb47-9a7c-4685-924b-92ad26f97e3d/5d5be74d-cd68-4c37-9da3-09315cd12b37.png)
+![对话保存多久卡片](https://dokki.one/api/i/c315fb47-9a7c-4685-924b-92ad26f97e3d/image/resource/c315fb47-9a7c-4685-924b-92ad26f97e3d/5d5be74d-cd68-4c37-9da3-09315cd12b37.png)
 
 _在 __**对话保存多久**__（英文界面为 __**How long conversations are kept**__）卡片中为四类对话分别选择期限和计算方式，再点击 __**保存更改**__（__**Save changes**__）。_
 
@@ -128,7 +128,7 @@ _在 __**对话保存多久**__（英文界面为 __**How long conversations are
 
 限额只管额外用量，不会放宽成员的席位额度，也不会让成员用到席位不包含的模型。
 
-![用量与限额页面](/api/i/c315fb47-9a7c-4685-924b-92ad26f97e3d/image/resource/c315fb47-9a7c-4685-924b-92ad26f97e3d/61736c66-a58e-480f-8854-c0fe69cbdad5.png)
+![用量与限额页面](https://dokki.one/api/i/c315fb47-9a7c-4685-924b-92ad26f97e3d/image/resource/c315fb47-9a7c-4685-924b-92ad26f97e3d/61736c66-a58e-480f-8854-c0fe69cbdad5.png)
 
 _在 __**用量与限额**__（英文界面为 __**Usage & limits**__）中管理 __**使用组织余额支付额外用量**__（__**Use Org Balance for extra usage**__）、__**默认额外用量限额**__（__**Default extra-usage limits**__）和每位成员的 __**AI 额度**__（__**AI allowance**__）、__**MCP 额度**__（__**MCP allowance**__）及额外用量限额。_
 
