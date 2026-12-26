@@ -34,7 +34,7 @@ Canonical source: [https://dokki.one/pub/docs/workspaces](https://dokki.one/pub/
 
 在 **搜索工作区** 中输入名称可以筛选，点击 **清除搜索** 恢复。要看已归档的工作区，打开 **显示已归档**，它们会带上 **已归档** 标记。点击行右侧的 **打开**，可以直接进入这个工作区。
 
-![管理后台工作区列表](/api/i/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/image/resource/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/96df2bd7-8770-4e4c-8715-d7a641b6f0ec.jpg)
+![管理后台工作区列表](https://dokki.one/api/i/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/image/resource/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/96df2bd7-8770-4e4c-8715-d7a641b6f0ec.jpg)
 
 _**管理后台**__ 的 __**工作区**__（英文界面为 __**Workspaces**__）页列出组织里的全部工作区，顶部有 __**搜索工作区**__（__**Search workspaces**__）和 __**显示已归档**__（__**Show archived**__）。_
 
@@ -45,7 +45,7 @@ _**管理后台**__ 的 __**工作区**__（英文界面为 __**Workspaces**__�
 1. 要加人，点击 **授予访问**，在 **搜索成员或群组** 中找到对象，选择角色后点击该行的 **授予访问**。
 1. 要留档，点击 **导出 CSV**。
 
-![谁能访问工作区对话框](/api/i/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/image/resource/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/e987c3c7-2f9d-4765-ae2b-2759f9de5850.png)
+![谁能访问工作区对话框](https://dokki.one/api/i/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/image/resource/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/e987c3c7-2f9d-4765-ae2b-2759f9de5850.png)
 
 _点击 __**可访问**__（__**Can access**__）人数打开 __**谁能访问**__（英文界面为 __**Who can access Product R&D**__）对话框，列出能打开该工作区的人员与角色，右上角有 __**导出 CSV**__（__**Export CSV**__）和 __**授予访问**__（__**Grant access**__）。_
 
@@ -61,7 +61,7 @@ _点击 __**可访问**__（__**Can access**__）人数打开 __**谁能访问**
 1. 在 **角色** 中选择角色，默认是 **可编辑**。
 1. 点击 **应用**。
 
-![工作区多选操作提示条](/api/i/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/image/resource/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/f54e3c2a-75f2-4e7b-bc39-535b91fce529.jpg)
+![工作区多选操作提示条](https://dokki.one/api/i/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/image/resource/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/f54e3c2a-75f2-4e7b-bc39-535b91fce529.jpg)
 
 _勾选工作区后，列表下方出现 __**已选 2 个**__（英文界面为 __**2 selected**__）提示条，可点击 __**批量授权**__（__**Bulk grant**__）、__**移到…**__（__**Move to…**__）、__**复制到组织**__（__**Copy to organization**__）或 __**取消选择**__（__**Clear selection**__）。_
 
@@ -93,7 +93,7 @@ _勾选工作区后，列表下方出现 __**已选 2 个**__（英文界面为 
 
 选择后立即生效，不需要另外保存。这个设置适用于现有及未来加入的组织成员，不包含访客。更改它不会影响个人、群组和外部分享的授权。如果更改会让一些人失去访问或只能查看，会先显示受影响的人数，点击 **更改访问** 确认。
 
-![工作区组织访问设置面板](/api/i/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/image/resource/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/6b5de505-abc2-4303-b3b8-fb86654d96f1.png)
+![工作区组织访问设置面板](https://dokki.one/api/i/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/image/resource/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/6b5de505-abc2-4303-b3b8-fb86654d96f1.png)
 
 _在 __**设置**__ → __**通用**__ 点击 __**组织访问**__（英文界面为 __**Organization access**__）后，右侧面板提供 __**仅工作区成员**__（__**Workspace members only**__）、__**组织成员可查看**__（__**Organization can view**__）和 __**组织成员可编辑**__（__**Organization can edit**__）三个选项。_
 
@@ -113,7 +113,7 @@ _在 __**设置**__ → __**通用**__ 点击 __**组织访问**__（英文界�
 1. 点击页面底部的 **已归档的工作区**。
 1. 点击这个工作区旁边的 **恢复**。
 
-![已归档的工作区页面](/api/i/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/image/resource/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/3d56fab1-2029-40f1-8c2d-568fc682651e.jpg)
+![已归档的工作区页面](https://dokki.one/api/i/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/image/resource/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/3d56fab1-2029-40f1-8c2d-568fc682651e.jpg)
 
 _在 __**已归档的工作区**__（英文界面为 __**Archived workspaces**__）中点击 __**恢复**__（__**Restore**__），工作区会回到切换器。_
 
@@ -154,7 +154,7 @@ _在 __**已归档的工作区**__（英文界面为 __**Archived workspaces**__
 1. 点击 **通用**，在 **策略** 中找到 **允许将工作区复制到其他组织**。它就在 **允许外部协作者** 下面。
 1. 打开这个开关。
 
-![允许将工作区复制到其他组织开关](/api/i/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/image/resource/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/499b3b82-8c8b-4fcc-803d-975bd485b9be.png)
+![允许将工作区复制到其他组织开关](https://dokki.one/api/i/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/image/resource/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/499b3b82-8c8b-4fcc-803d-975bd485b9be.png)
 
 _在 __**通用**__（__**General**__）页的 __**策略**__（__**Policies**__）中，__**允许将工作区复制到其他组织**__（英文界面为 __**Allow copying workspaces to other organizations**__）位于 __**允许外部协作者**__（__**Allow external collaborators**__）下方（图中为默认关闭状态）。_
 
@@ -165,7 +165,7 @@ _在 __**通用**__（__**General**__）页的 __**策略**__（__**Policies**__
 1. 打开要复制的工作区，点击侧栏顶部的 **设置** 图标。
 1. 在 **通用** 页的 **内容** 中点击 **复制到组织**。
 
-![工作区设置中的复制到组织入口](/api/i/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/image/resource/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/90134188-0b5c-4d56-8937-113dae8fd47e.png)
+![工作区设置中的复制到组织入口](https://dokki.one/api/i/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/image/resource/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/90134188-0b5c-4d56-8937-113dae8fd47e.png)
 
 _开关打开后，工作区 __**设置**__ → __**通用**__ 的 __**内容**__（__**Content**__）分组中会出现 __**复制到组织**__（英文界面为 __**Copy to organization**__）。_
 
@@ -173,9 +173,9 @@ _开关打开后，工作区 __**设置**__ → __**通用**__ 的 __**内容**_
 1. 按需要修改 **新工作区名称**，默认和原工作区同名。
 1. 点击 **复制**。
 
-![复制到组织对话框展开组织列表](/api/i/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/image/resource/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/3e605e74-a168-4073-9e52-1add7423da79.png)
+![复制到组织对话框展开组织列表](https://dokki.one/api/i/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/image/resource/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/3e605e74-a168-4073-9e52-1add7423da79.png)
 
-![复制到组织对话框填写新名称](/api/i/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/image/resource/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/49116c9c-e241-40a0-a0e8-d0f763388398.png)
+![复制到组织对话框填写新名称](https://dokki.one/api/i/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/image/resource/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/49116c9c-e241-40a0-a0e8-d0f763388398.png)
 
 _在 __**复制到组织**__（英文界面为 __**Copy to organization**__）对话框的 __**组织**__（__**Organization**__）下拉列表中选择目标组织，并按需修改 __**新工作区名称**__（__**New workspace name**__），再点击 __**复制**__（__**Copy**__）。_
 
@@ -191,7 +191,7 @@ _在 __**复制到组织**__（英文界面为 __**Copy to organization**__）�
 
 详情列出 **谁**、**对象**、**来源工作区**、**目标工作区**、**其他组织**、**已复制资源数**、**跳过的项目**、**未保留的角色数**、**未复制的连接数** 和 **已重置的公开链接数**。
 
-![审计日志中的工作区复制完成详情](/api/i/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/image/resource/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/760f1c70-b177-4d68-9095-732e590c41cf.png)
+![审计日志中的工作区复制完成详情](https://dokki.one/api/i/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/image/resource/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/760f1c70-b177-4d68-9095-732e590c41cf.png)
 
 _在 __**审计日志**__（__**Audit log**__）→ __**操作记录**__（__**Activity**__）中展开 __**工作区复制完成**__（英文界面为 __**Completed a workspace copy**__）的 __**显示详情**__（__**Show details**__），可查看 __**谁**__（__**Who**__）、__**来源工作区**__（__**Source workspace**__）、__**目标工作区**__（__**Destination workspace**__）、__**其他组织**__（__**Other organization**__）、__**已复制资源数**__（__**Resources copied**__）和 __**跳过的项目**__（__**Items skipped**__）等明细。_
 
@@ -207,7 +207,7 @@ _在 __**审计日志**__（__**Audit log**__）→ __**操作记录**__（__**A
 
 工作区会一个接一个提交，每一行依次显示 **等待中**、**提交中**、**已开始复制**。全部提交后，下方会显示结果，例如 **已开始 2 个复制 · 0 个失败**。有无法复制的项目时，会列在对应的那一行里。
 
-![批量复制工作区结果对话框](/api/i/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/image/resource/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/1c427a6a-3819-48e4-9b59-2708d94b8a3e.png)
+![批量复制工作区结果对话框](https://dokki.one/api/i/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/image/resource/3839eb8d-e88c-4ae2-b7dd-6cf653a50c01/1c427a6a-3819-48e4-9b59-2708d94b8a3e.png)
 
 _在批量 __**复制到组织**__（英文界面为 __**Copy to organization**__）对话框点击开始复制后，每个工作区显示 __**已开始复制**__（__**Copy started**__），下方汇总 __**已开始 2 个复制 · 0 个失败**__（__**2 copies started · 0 failed**__），点击 __**关闭**__（__**Close**__）后复制会在后台继续。_
 
