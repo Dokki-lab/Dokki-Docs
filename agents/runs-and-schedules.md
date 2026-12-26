@@ -44,7 +44,7 @@ Canonical source: [https://dokki.one/pub/docs/runs-and-schedules](https://dokki.
 
 > **提示：** **任务内容** 写得像交代给同事的一句话，再补上结果放哪里。例如：“读取「Q4 项目任务」，在「周报」文件夹中写一份本周研发周报，不要改其他文档。”
 
-![新建定时任务窗口](/api/i/90f2d430-b876-469c-8806-a8af6a28ff19/image/resource/90f2d430-b876-469c-8806-a8af6a28ff19/92c5363f-ec7b-404b-8e4d-2034a5f5a1c9.png)
+![新建定时任务窗口](https://dokki.one/api/i/90f2d430-b876-469c-8806-a8af6a28ff19/image/resource/90f2d430-b876-469c-8806-a8af6a28ff19/92c5363f-ec7b-404b-8e4d-2034a5f5a1c9.png)
 
 _在 __**定时任务**__（英文界面为 __**Schedule**__）页面点击 __**新建定时任务**__（__**New schedule**__），先选 Agent，再填写名称、任务内容、运行方式和频率；时区在 Cron 表达式旁边。_
 
@@ -78,9 +78,9 @@ _在 __**定时任务**__（英文界面为 __**Schedule**__）页面点击 __**
 
 在 **全部定时任务** 中点击一条，会打开对应 Agent 的 **定时任务** 选项卡。展开月历后，底部会标出时间按哪个时区显示。
 
-![定时任务页面的日程：某一天的执行记录](/api/i/90f2d430-b876-469c-8806-a8af6a28ff19/image/resource/90f2d430-b876-469c-8806-a8af6a28ff19/4f0edfb6-2ed5-457c-a4da-e63756de3265.jpg)
+![定时任务页面的日程：某一天的执行记录](https://dokki.one/api/i/90f2d430-b876-469c-8806-a8af6a28ff19/image/resource/90f2d430-b876-469c-8806-a8af6a28ff19/4f0edfb6-2ed5-457c-a4da-e63756de3265.jpg)
 
-![定时任务页面的日程：某一天接下来的任务](/api/i/90f2d430-b876-469c-8806-a8af6a28ff19/image/resource/90f2d430-b876-469c-8806-a8af6a28ff19/ecaa039c-c8d9-435d-9ae4-f755f4ff2422.jpg)
+![定时任务页面的日程：某一天接下来的任务](https://dokki.one/api/i/90f2d430-b876-469c-8806-a8af6a28ff19/image/resource/90f2d430-b876-469c-8806-a8af6a28ff19/ecaa039c-c8d9-435d-9ae4-f755f4ff2422.jpg)
 
 _在 __**定时任务**__ 页面的 __**日程**__（英文界面为 __**Agenda**__）中查看某一天的任务：有执行记录的日子显示 __**执行记录**__（__**Run history**__，第一张图），还没运行的任务显示在 __**接下来**__（__**Upcoming**__，第二张图），旁边有 __**跳过一次**__ 和 __**暂停**__。_
 
@@ -93,7 +93,7 @@ _在 __**定时任务**__ 页面的 __**日程**__（英文界面为 __**Agenda*
 
 > **注意：** 删除的定时任务会被永久删除，无法撤销。只想暂时停下时，请用开关暂停。
 
-![Agent 详情页的定时任务选项卡](/api/i/90f2d430-b876-469c-8806-a8af6a28ff19/image/resource/90f2d430-b876-469c-8806-a8af6a28ff19/0214a5b5-0c16-4b73-92ee-29db387e8d15.png)
+![Agent 详情页的定时任务选项卡](https://dokki.one/api/i/90f2d430-b876-469c-8806-a8af6a28ff19/image/resource/90f2d430-b876-469c-8806-a8af6a28ff19/0214a5b5-0c16-4b73-92ee-29db387e8d15.png)
 
 _在 Agent 的 __**定时任务**__（英文界面为 __**Schedule**__）选项卡里，每条任务右侧有开关（__**Enabled**__）、__**编辑**__（__**Edit**__）和 __**删除**__（__**Delete**__）。_
 
