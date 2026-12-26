@@ -30,7 +30,7 @@ Canonical source: [https://dokki.one/pub/docs/tags](https://dokki.one/pub/docs/t
 
 选中的标签会显示在 **标签** 一栏里。再次点击已选的标签，或点击标签上的移除按钮，就能取消。表格和 Artifact 也一样，分别在 **表格设置**、**Artifact 设置** 菜单里。
 
-![文档设置菜单中的添加标签面板](/api/i/3c14fb57-9cea-4b3f-96d2-830f5e394dbd/image/resource/3c14fb57-9cea-4b3f-96d2-830f5e394dbd/c5f382fa-5bf1-4716-becf-adf86b427e24.png)
+![文档设置菜单中的添加标签面板](https://dokki.one/api/i/3c14fb57-9cea-4b3f-96d2-830f5e394dbd/image/resource/3c14fb57-9cea-4b3f-96d2-830f5e394dbd/c5f382fa-5bf1-4716-becf-adf86b427e24.png)
 
 _在 __**文档设置**__（英文界面为 __**Document Settings**__）菜单的 __**标签**__（__**Tags**__）一栏中点击 ＋ 添加标签，在 __**搜索或创建**__（__**Search or create**__）中输入文字，没有合适的标签时点击 __**创建“…”**__。_
 
@@ -50,7 +50,7 @@ _在 __**文档设置**__（英文界面为 __**Document Settings**__）菜单�
 
 > **注意：** 删除标签会从所有用到它的内容上拿掉这个标签，无法恢复。删除确认框里的数字只算你看得到的内容。
 
-![标签管理面板](/api/i/3c14fb57-9cea-4b3f-96d2-830f5e394dbd/image/resource/3c14fb57-9cea-4b3f-96d2-830f5e394dbd/da84895b-ae9d-4ecb-83ca-e3b898df97e0.png)
+![标签管理面板](https://dokki.one/api/i/3c14fb57-9cea-4b3f-96d2-830f5e394dbd/image/resource/3c14fb57-9cea-4b3f-96d2-830f5e394dbd/da84895b-ae9d-4ecb-83ca-e3b898df97e0.png)
 
 _在 __**标签**__（英文界面为 __**Tags**__）面板中新建、编辑和删除标签。_
 
@@ -58,9 +58,9 @@ _在 __**标签**__（英文界面为 __**Tags**__）面板中新建、编辑和
 
 在左侧边栏 **工作区** 一行点击 ⋯（**更多操作**），选择 **视图** → **分组**，菜单里才会出现 **分组方式**，把它设为 **按 Tags**。侧边栏会按标签把内容分成几组，没有标签的内容在 **未打标签** 下。一份内容有多个标签时，会出现在每个标签下。
 
-![视图菜单中的分组方式](/api/i/3c14fb57-9cea-4b3f-96d2-830f5e394dbd/image/resource/3c14fb57-9cea-4b3f-96d2-830f5e394dbd/1ee5bc81-9393-4c66-8a12-cd266384c4ff.png)
+![视图菜单中的分组方式](https://dokki.one/api/i/3c14fb57-9cea-4b3f-96d2-830f5e394dbd/image/resource/3c14fb57-9cea-4b3f-96d2-830f5e394dbd/1ee5bc81-9393-4c66-8a12-cd266384c4ff.png)
 
-![按标签分组的侧边栏](/api/i/3c14fb57-9cea-4b3f-96d2-830f5e394dbd/image/resource/3c14fb57-9cea-4b3f-96d2-830f5e394dbd/1d7c6fdd-706d-4e0e-8afd-ff4b34bb4d54.png)
+![按标签分组的侧边栏](https://dokki.one/api/i/3c14fb57-9cea-4b3f-96d2-830f5e394dbd/image/resource/3c14fb57-9cea-4b3f-96d2-830f5e394dbd/1d7c6fdd-706d-4e0e-8afd-ff4b34bb4d54.png)
 
 _在 __**视图**__ 菜单中选择 __**分组**__，再把 __**分组方式**__ 设为 __**按 Tags**__（英文界面为 __**Tags**__，第一张图），侧边栏就按标签分组，没有标签的内容在最后一组 __**未打标签**__（__**Untagged**__，第二张图）。_
 
