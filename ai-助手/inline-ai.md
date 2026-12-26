@@ -26,11 +26,11 @@ Canonical source: [https://dokki.one/pub/docs/inline-ai](https://dokki.one/pub/d
 1. 在文字上方出现的工具栏中，点击最左侧的 **问 AI**。
 1. 在菜单中选择一个动作：**解释**、**回答** 或 **扩写**。
 
-![选中文字后的工具栏](/api/i/36904d66-5b4e-4f44-8682-3472ef62a2ec/image/resource/36904d66-5b4e-4f44-8682-3472ef62a2ec/0b6d0eb0-5d2f-4b63-a128-622226dbe0ae.png)
+![选中文字后的工具栏](https://dokki.one/api/i/36904d66-5b4e-4f44-8682-3472ef62a2ec/image/resource/36904d66-5b4e-4f44-8682-3472ef62a2ec/0b6d0eb0-5d2f-4b63-a128-622226dbe0ae.png)
 
 _选中文字后，点击工具栏最左侧的 __**问 AI**__（英文界面为 __**Ask AI**__）。_
 
-![问 AI 菜单](/api/i/36904d66-5b4e-4f44-8682-3472ef62a2ec/image/resource/36904d66-5b4e-4f44-8682-3472ef62a2ec/c588bed1-ab8d-4881-b71d-2002e6d5b95c.png)
+![问 AI 菜单](https://dokki.one/api/i/36904d66-5b4e-4f44-8682-3472ef62a2ec/image/resource/36904d66-5b4e-4f44-8682-3472ef62a2ec/c588bed1-ab8d-4881-b71d-2002e6d5b95c.png)
 
 _在菜单中选择 __**解释**__、__**回答**__ 或 __**扩写**__（英文界面为 __**Explain**__、__**Answer this**__、__**Expand**__）。_
 
