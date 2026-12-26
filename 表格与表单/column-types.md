@@ -31,9 +31,9 @@ Canonical source: [https://dokki.one/pub/docs/column-types](https://dokki.one/pu
 
 打开列标题菜单，选择 **修改列**，可以在 **列类型** 下拉列表中看到 **基础** 和 **系统** 两个分组（**关联记录** 和 **查找引用** 不在此列表中，需要通过列标题菜单单独创建）。想快速找到某一种，在 **搜索列类型** 中输入文字。
 
-![修改列中的列类型基础分组](/api/i/830d2ec3-97eb-481d-828a-4f53eb28b9dd/image/resource/830d2ec3-97eb-481d-828a-4f53eb28b9dd/4365289c-468b-417c-87c7-e7d1b87924ff.png)
+![修改列中的列类型基础分组](https://dokki.one/api/i/830d2ec3-97eb-481d-828a-4f53eb28b9dd/image/resource/830d2ec3-97eb-481d-828a-4f53eb28b9dd/4365289c-468b-417c-87c7-e7d1b87924ff.png)
 
-![修改列中的列类型系统分组](/api/i/830d2ec3-97eb-481d-828a-4f53eb28b9dd/image/resource/830d2ec3-97eb-481d-828a-4f53eb28b9dd/18c79644-39f2-426f-8bdf-2dd58e33dd99.png)
+![修改列中的列类型系统分组](https://dokki.one/api/i/830d2ec3-97eb-481d-828a-4f53eb28b9dd/image/resource/830d2ec3-97eb-481d-828a-4f53eb28b9dd/18c79644-39f2-426f-8bdf-2dd58e33dd99.png)
 
 _在 __**修改列**__（英文界面为 __**Edit field / column**__）中展开 __**列类型**__（__**Field type**__）下拉列表，分为 __**基础**__（__**Basic**__）和 __**系统**__（__**System**__）两组，可通过 __**搜索列类型**__（__**Search field types**__）筛选。_
 
@@ -114,7 +114,7 @@ _在 __**修改列**__（英文界面为 __**Edit field / column**__）中展开
   - **同时在对方表格加一列指回这里**：默认勾选。勾选后，「客户名单」表也会多一列，显示这个客户的所有合同。可以在 **对方表格里的列名** 中改列名。
 1. 点击 **添加列**。
 
-![关联到表格对话框](/api/i/830d2ec3-97eb-481d-828a-4f53eb28b9dd/image/resource/830d2ec3-97eb-481d-828a-4f53eb28b9dd/46c9d83e-13ea-4e0b-8a63-a82b65b48d07.png)
+![关联到表格对话框](https://dokki.one/api/i/830d2ec3-97eb-481d-828a-4f53eb28b9dd/image/resource/830d2ec3-97eb-481d-828a-4f53eb28b9dd/46c9d83e-13ea-4e0b-8a63-a82b65b48d07.png)
 
 _在 __**关联到表格**__（英文界面为 __**Link to table**__）对话框中选择 __**工作区**__（__**Workspace**__）和 __**要关联的表格**__（__**Table to link**__），填写 __**列名**__（__**Column name**__）并按需勾选选项后点击 __**添加列**__（__**Add column**__）。_
 
