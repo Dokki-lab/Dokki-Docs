@@ -38,7 +38,7 @@ Canonical source: [https://dokki.one/pub/docs/workspace-home](https://dokki.one/
 
 > **提示：** 首页最下面有一个小按钮 **自定义视图**。点击后进入自定义状态，按钮变成 **完成自定义**。
 
-![工作区首页](/api/i/b6ebd303-3fc4-48e7-8390-63aef8927c64/image/resource/b6ebd303-3fc4-48e7-8390-63aef8927c64/a95f5385-aa59-473e-9c54-4f0dfffbb0ce.jpg)
+![工作区首页](https://dokki.one/api/i/b6ebd303-3fc4-48e7-8390-63aef8927c64/image/resource/b6ebd303-3fc4-48e7-8390-63aef8927c64/a95f5385-aa59-473e-9c54-4f0dfffbb0ce.jpg)
 
 _工作区首页：上方是问候语和输入框，下面依次是 __**早间简报**__（英文界面为 __**Morning digest**__）、__**待办**__（__**Tasks**__）、__**继续工作**__（__**Continue**__）、__**Agents**__ 和 __**动态**__（__**Activity**__）。_
 
@@ -65,7 +65,7 @@ _工作区首页：上方是问候语和输入框，下面依次是 __**早间�
 
 已经在首页上的项目显示 **已添加**，不能重复添加。
 
-![添加小组件对话框](/api/i/b6ebd303-3fc4-48e7-8390-63aef8927c64/image/resource/b6ebd303-3fc4-48e7-8390-63aef8927c64/e43339d2-e788-425d-b243-9149b0c4571e.png)
+![添加小组件对话框](https://dokki.one/api/i/b6ebd303-3fc4-48e7-8390-63aef8927c64/image/resource/b6ebd303-3fc4-48e7-8390-63aef8927c64/e43339d2-e788-425d-b243-9149b0c4571e.png)
 
 _在 __**添加小组件**__（英文界面为 __**Add a widget**__）对话框中按 __**Overview**__、__**Agents**__ 和 __**资源**__（__**Resources**__）分组浏览并添加内容。_
 
@@ -93,7 +93,7 @@ _在 __**添加小组件**__（英文界面为 __**Add a widget**__）对话框�
 
 > **注意：** 自定义视图区域宽度不到约 860 像素时，小组件不能移动和调整大小，手机上也是如此。请把窗口拉宽后再调整。
 
-![自定义状态下的自定义视图区域](/api/i/b6ebd303-3fc4-48e7-8390-63aef8927c64/image/resource/b6ebd303-3fc4-48e7-8390-63aef8927c64/4c1711af-271d-485d-a4b6-b993c1f82969.png)
+![自定义状态下的自定义视图区域](https://dokki.one/api/i/b6ebd303-3fc4-48e7-8390-63aef8927c64/image/resource/b6ebd303-3fc4-48e7-8390-63aef8927c64/4c1711af-271d-485d-a4b6-b993c1f82969.png)
 
 _进入自定义状态后的空状态：虚线框内为 __**自定义视图**__（英文界面为 __**Pinned views**__）区域，显示 __**可拖拽或调整大小**__（__**Drag or resize cards**__）提示与右上角 __**添加小组件**__（__**Add widget**__）按钮，底部为 __**完成自定义**__（__**Done**__）。_
 
