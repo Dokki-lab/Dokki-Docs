@@ -25,7 +25,7 @@ Canonical source: [https://dokki.one/pub/docs/migrate-from-wecom](https://dokki.
 
 1. 管理员打开 **更多应用** → **迁移**，在 **连接** 区点 **新增连接**，选择 **WeCom**。填写 **Corp ID** 和 **Corp Secret**。
 
-![新增连接对话框：WeCom](/api/i/5e4a8079-8f26-43ff-abd9-11d2e45cb9c9/image/resource/5e4a8079-8f26-43ff-abd9-11d2e45cb9c9/1c41d891-915d-4956-be4c-b3ea50a114c9.png)
+![新增连接对话框：WeCom](https://dokki.one/api/i/5e4a8079-8f26-43ff-abd9-11d2e45cb9c9/image/resource/5e4a8079-8f26-43ff-abd9-11d2e45cb9c9/1c41d891-915d-4956-be4c-b3ea50a114c9.png)
 
 _选择 __**WeCom**__ 后的表单：__**Corp ID**__、__**Corp Secret**__ 必填，__**Space IDs**__、__**User ID**__ 和连接名称选填，最后点 __**保存连接**__（__**Save connection**__）。_
 
@@ -35,7 +35,7 @@ _选择 __**WeCom**__ 后的表单：__**Corp ID**__、__**Corp Secret**__ 必�
 1. 在 **存放位置** 选文件夹。在 **导入之后** 选 **只复制一次**。
 1. 点 **导入**。窗口会显示 **正在导入** 和进度。关掉窗口也不会中断，点 **完成** 即可。
 
-![企业微信导入对话框](/api/i/5e4a8079-8f26-43ff-abd9-11d2e45cb9c9/image/resource/5e4a8079-8f26-43ff-abd9-11d2e45cb9c9/ddc37827-6a9c-4e64-882f-6a02e5341624.png)
+![企业微信导入对话框](https://dokki.one/api/i/5e4a8079-8f26-43ff-abd9-11d2e45cb9c9/image/resource/5e4a8079-8f26-43ff-abd9-11d2e45cb9c9/ddc37827-6a9c-4e64-882f-6a02e5341624.png)
 
 _在 __**导入什么**__（英文界面为 __**What to bring in**__）选 __**WeCom 的全部内容**__（英文界面为 __**Everything in WeCom**__），在 __**导入之后**__（__**After importing**__）选 __**只复制一次**__（__**Copy once**__）。未连接时来源行会显示 __**未连接**__ 和 __**去设置**__（__**Set up**__）。_
 
