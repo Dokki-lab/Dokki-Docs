@@ -57,7 +57,7 @@ Canonical source: [https://dokki.one/pub/docs/memory-skills-and-connections](htt
 
 > **提示：** **浏览** 中的技能来自公开的 GitHub 仓库。安装前请先审阅来源，仓库的星标数不代表通过了安全审查。**预计安装** 只是根据公开仓库热度估算的参考，不是 Dokki 记录到的真实安装次数。
 
-![Skill Hub 的浏览选项卡](/api/i/f9e56d52-b750-4369-a9a0-a27ca889bfec/image/resource/f9e56d52-b750-4369-a9a0-a27ca889bfec/9db1d8c4-7b4f-4f1a-b7a3-77e2166a8a18.jpg)
+![Skill Hub 的浏览选项卡](https://dokki.one/api/i/f9e56d52-b750-4369-a9a0-a27ca889bfec/image/resource/f9e56d52-b750-4369-a9a0-a27ca889bfec/9db1d8c4-7b4f-4f1a-b7a3-77e2166a8a18.jpg)
 
 _在 __**Skill Hub**__ 的 __**浏览**__（__**Browse**__）中搜索技能（搜索框提示 __**按名称或用途搜索技能目录**__），点击 __**安装**__（__**Install**__）。_
 
@@ -77,7 +77,7 @@ _在 __**Skill Hub**__ 的 __**浏览**__（__**Browse**__）中搜索技能（�
 
 **Agent 技能** 列表上方有一块 **Skill 检查**。它会告诉你这个 Agent 能看到多少个技能。数量过多时 Agent 更容易选错，建议把用不到的关掉。它还会指出描述太相近、Agent 可能随便选一个的几个技能。
 
-![Agent 技能列表](/api/i/f9e56d52-b750-4369-a9a0-a27ca889bfec/image/resource/f9e56d52-b750-4369-a9a0-a27ca889bfec/8157eb73-75db-40c9-b5c1-9181b05e3e4c.png)
+![Agent 技能列表](https://dokki.one/api/i/f9e56d52-b750-4369-a9a0-a27ca889bfec/image/resource/f9e56d52-b750-4369-a9a0-a27ca889bfec/8157eb73-75db-40c9-b5c1-9181b05e3e4c.png)
 
 _在 Agent 的 __**知识**__（__**Knowledge**__）选项卡进入 __**技能**__（__**Skills**__），在 __**Agent 技能**__（__**Agent skills**__）中，__**Skill 检查**__（__**Skill check**__）下面的 __**Skill Hub**__ 列出每个技能，每个技能有自己的开关，__**打开 Hub**__（__**Open Hub**__）可以去安装更多。_
 
@@ -100,7 +100,7 @@ _在 Agent 的 __**知识**__（__**Knowledge**__）选项卡进入 __**技能**
 
 **添加外部 Skill** 可以从 GitHub、Dokki 文档或 **.zip** 文件添加技能。上传的 .zip 只能包含文本文件，最大 4 MB，最多 200 个文件，带脚本的文件会被拒绝。
 
-![新建 Skill 窗口](/api/i/f9e56d52-b750-4369-a9a0-a27ca889bfec/image/resource/f9e56d52-b750-4369-a9a0-a27ca889bfec/392a8c08-48f2-47d8-a9f5-43232cfaf7fa.png)
+![新建 Skill 窗口](https://dokki.one/api/i/f9e56d52-b750-4369-a9a0-a27ca889bfec/image/resource/f9e56d52-b750-4369-a9a0-a27ca889bfec/392a8c08-48f2-47d8-a9f5-43232cfaf7fa.png)
 
 _点击 __**新建 Skill**__（__**New Skill**__），在弹出的窗口里，左侧文件列表有 __**SKILL.md**__ 和 __**＋ 新文件**__（__**New file**__），右侧是编辑区；写好后点击 __**保存**__（__**Save**__）。_
 
@@ -128,7 +128,7 @@ Agent 做完任务后会回头看一遍，闲下来时也会出去学，把管�
 
 > **注意：** 记忆删除后无法恢复。如果不想让这个 Agent 使用记忆，请在同一页上方的 **记忆设置** 中取消勾选 **Agent 记忆**，再点击 **保存更改**。不要把密码、密钥放进记忆。
 
-![Agent 记忆页面](/api/i/f9e56d52-b750-4369-a9a0-a27ca889bfec/image/resource/f9e56d52-b750-4369-a9a0-a27ca889bfec/a4b10b3c-88ce-49a9-9466-3a89bc812407.png)
+![Agent 记忆页面](https://dokki.one/api/i/f9e56d52-b750-4369-a9a0-a27ca889bfec/image/resource/f9e56d52-b750-4369-a9a0-a27ca889bfec/a4b10b3c-88ce-49a9-9466-3a89bc812407.png)
 
 _在 __**知识**__ 选项卡打开 __**记忆**__，查看和编辑 __**Agent 记忆**__（__**Agent memory**__）：上方有 __**整理记忆**__（__**Organize memories**__），每条记忆有 __**编辑**__（__**Edit**__）和垃圾桶图标，底部可以 __**添加记忆**__（__**Add memory**__）。_
 
@@ -143,7 +143,7 @@ Dokki 也会记住和你本人有关的信息，例如你喜欢的写作风格�
 
 个人账户和每个组织的记忆是分开的。在组织中，这里只显示你在这个组织工作时使用的记忆。
 
-![个人记忆页面](/api/i/f9e56d52-b750-4369-a9a0-a27ca889bfec/image/resource/f9e56d52-b750-4369-a9a0-a27ca889bfec/143fdd84-2738-40a7-867c-412da452ee27.jpg)
+![个人记忆页面](https://dokki.one/api/i/f9e56d52-b750-4369-a9a0-a27ca889bfec/image/resource/f9e56d52-b750-4369-a9a0-a27ca889bfec/143fdd84-2738-40a7-867c-412da452ee27.jpg)
 
 _在左侧导航的 __**AI**__ 分组下打开 __**记忆**__（英文界面为 __**Memory**__）：点击 __**添加**__（__**Add**__）手动新增，点击 __**整理**__（__**Organize**__）合并相似内容，每条记忆右侧有编辑和删除图标。_
 
