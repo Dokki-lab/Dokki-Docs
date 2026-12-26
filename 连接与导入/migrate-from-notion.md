@@ -24,7 +24,7 @@ Canonical source: [https://dokki.one/pub/docs/migrate-from-notion](https://dokki
 
 1. 管理员打开 **更多应用** → **迁移**，在 **连接** 区点 **新增连接**，选择 **Notion**，点 **连接**，登录 Notion 授权。也可以点 **改用令牌**，填入 **Notion API 令牌**，再点 **保存连接**。
 
-![新增连接对话框：Notion](/api/i/7e1afa71-b505-4f05-9322-2e89fdd6ba49/image/resource/7e1afa71-b505-4f05-9322-2e89fdd6ba49/72c8ba94-061f-4310-a2e1-596cf7f292d9.png)
+![新增连接对话框：Notion](https://dokki.one/api/i/7e1afa71-b505-4f05-9322-2e89fdd6ba49/image/resource/7e1afa71-b505-4f05-9322-2e89fdd6ba49/72c8ba94-061f-4310-a2e1-596cf7f292d9.png)
 
 _在 __**新增连接**__（英文界面为 __**Add a connection**__）中选择 __**Notion**__，点 __**连接 Notion**__（__**Connect Notion**__）登录授权；也可以点 __**改用令牌**__（__**Use a token instead**__）。_
 
@@ -37,7 +37,7 @@ _在 __**新增连接**__（英文界面为 __**Add a connection**__）中选择
 1. 在 **存放位置** 选文件夹。在 **导入之后** 选 **只复制一次**（迁移选这个）或 **保持同步**。
 1. 点 **导入**。窗口会显示 **正在导入** 和进度。关掉窗口也不会中断，点 **完成** 即可。
 
-![Notion 导入对话框](/api/i/7e1afa71-b505-4f05-9322-2e89fdd6ba49/image/resource/7e1afa71-b505-4f05-9322-2e89fdd6ba49/7368fcfe-b751-48d1-8dc8-4b313b50a205.png)
+![Notion 导入对话框](https://dokki.one/api/i/7e1afa71-b505-4f05-9322-2e89fdd6ba49/image/resource/7e1afa71-b505-4f05-9322-2e89fdd6ba49/7368fcfe-b751-48d1-8dc8-4b313b50a205.png)
 
 _在 __**来源**__（英文界面为 __**Source**__）选 __**Notion**__，在 __**导入什么**__（__**What to bring in**__）的 __**指定的page**__（__**Specific pages**__）中每行粘贴一个 Notion 链接，并在 __**导入之后**__（__**After importing**__）选 __**只复制一次**__（__**Copy once**__）。_
 
