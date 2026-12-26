@@ -51,7 +51,7 @@ Agent 是能长期负责一类工作的 AI 同事。每个 Agent 有自己的指
 1. 页面默认打开 **办公室**。
 1. 在左侧的侧栏中点击其他页面，例如 **团队**。
 
-![Agents 主导航与侧栏](/api/i/293c1a4e-3427-46fc-84a8-45299c3dd99b/image/resource/293c1a4e-3427-46fc-84a8-45299c3dd99b/766f4f63-fa79-41b6-acd8-5cadd091281e.jpg)
+![Agents 主导航与侧栏](https://dokki.one/api/i/293c1a4e-3427-46fc-84a8-45299c3dd99b/image/resource/293c1a4e-3427-46fc-84a8-45299c3dd99b/766f4f63-fa79-41b6-acd8-5cadd091281e.jpg)
 
 _点击主导航里的机器人图标（英文界面为 __**Agents**__），默认打开 __**办公室**__（__**Office**__），左侧的 Agents 侧栏列出 __**办公室**__、__**Agents**__、__**团队**__、__**预算**__、__**定时任务**__、__**技能**__ 和 __**Vault**__。_
 
@@ -81,7 +81,7 @@ _点击主导航里的机器人图标（英文界面为 __**Agents**__），默�
 
 你的 Dokki 带有 **默认 Agent** 标记；在 Dokki 之外运行的 Agent 带有 **外部** 标记。
 
-![Agents 页面](/api/i/293c1a4e-3427-46fc-84a8-45299c3dd99b/image/resource/293c1a4e-3427-46fc-84a8-45299c3dd99b/49d2fc5d-94bd-4cc5-9377-a62cd00398b2.jpg)
+![Agents 页面](https://dokki.one/api/i/293c1a4e-3427-46fc-84a8-45299c3dd99b/image/resource/293c1a4e-3427-46fc-84a8-45299c3dd99b/49d2fc5d-94bd-4cc5-9377-a62cd00398b2.jpg)
 
 _在 __**Agents**__ 页用筛选和搜索找到 Agent；鼠标移到一行上时，右侧出现 __**办公室**__（__**Office**__）和 __**对话**__（__**Chat**__）。_
 
@@ -96,7 +96,7 @@ _在 __**Agents**__ 页用筛选和搜索找到 Agent；鼠标移到一行上时
 
 页面右上角的 **列表** 可以改用列表查看，**组织图** 打开 Agent 之间的汇报关系，**暂停** 会停下办公室的动画。
 
-![办公室里的 Agent 卡片](/api/i/293c1a4e-3427-46fc-84a8-45299c3dd99b/image/resource/293c1a4e-3427-46fc-84a8-45299c3dd99b/a90d1e1b-f836-423a-8dd9-2df495a83471.jpg)
+![办公室里的 Agent 卡片](https://dokki.one/api/i/293c1a4e-3427-46fc-84a8-45299c3dd99b/image/resource/293c1a4e-3427-46fc-84a8-45299c3dd99b/a90d1e1b-f836-423a-8dd9-2df495a83471.jpg)
 
 _在 __**办公室**__（英文界面为 __**Office**__）中点击一位 Agent，卡片上有 __**发消息**__（__**Message**__）和 __**打开**__（__**Open**__）；标题下方的一行字汇总现状。_
 
@@ -112,7 +112,7 @@ _在 __**办公室**__（英文界面为 __**Office**__）中点击一位 Agent�
 
 在 **组织图** 里，最上面是你自己，下面是你的 Dokki，其他 Agent 排在 Dokki 下面。点击一位 Agent，可以 **发消息**，也可以用 **汇报给** 改它的汇报对象。图上的按钮可以 **放大**、**缩小**、**适应画布**，或 **定位 Dokki**。
 
-![团队页面](/api/i/293c1a4e-3427-46fc-84a8-45299c3dd99b/image/resource/293c1a4e-3427-46fc-84a8-45299c3dd99b/5b849aef-7f96-4fc9-92cb-54b89fae4e44.jpg)
+![团队页面](https://dokki.one/api/i/293c1a4e-3427-46fc-84a8-45299c3dd99b/image/resource/293c1a4e-3427-46fc-84a8-45299c3dd99b/5b849aef-7f96-4fc9-92cb-54b89fae4e44.jpg)
 
 _在 __**团队**__（英文界面为 __**Teams**__）中分组，右上角有 __**新建小组**__（__**New team**__）；也可以在 __**列表**__（__**List**__）和 __**组织图**__（__**Org chart**__）之间切换。_
 
@@ -140,7 +140,7 @@ _在 __**团队**__（英文界面为 __**Teams**__）中分组，右上角有 _
 
 > **注意：** **卸载** 会删除这个 Agent 及其记忆、技能列表和 MCP 连接，运行历史会保留。
 
-![Agent 详情页的指令选项卡](/api/i/293c1a4e-3427-46fc-84a8-45299c3dd99b/image/resource/293c1a4e-3427-46fc-84a8-45299c3dd99b/5a9b9339-e31a-4f43-992f-bb0fe709fec7.jpg)
+![Agent 详情页的指令选项卡](https://dokki.one/api/i/293c1a4e-3427-46fc-84a8-45299c3dd99b/image/resource/293c1a4e-3427-46fc-84a8-45299c3dd99b/5a9b9339-e31a-4f43-992f-bb0fe709fec7.jpg)
 
 _Agent 详情页顶部的选项卡（英文界面为 __**Work**__、__**Instructions**__、__**Knowledge**__ 等），右上角是 __**更多 Agent 操作**__（__**More agent actions**__）。_
 
