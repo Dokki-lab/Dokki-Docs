@@ -39,7 +39,7 @@ Dokki 的内容从大到小分为这几层：
 
 ![工作区切换器](https://dokki.one/api/i/44229fad-08bd-4f45-bc21-7ba6351e1c8c/image/resource/44229fad-08bd-4f45-bc21-7ba6351e1c8c/0f240e05-e7e8-412a-a200-af4bb50ead56.png)
 
-_工作区切换器顶部是搜索框（英文界面为 __**Search workspaces**__），下方列出 DEMO Dokki Corp. 的工作区，底部有 __**添加工作区**__（__**Add workspace**__）、__**查看所有工作区**__（__**View all workspaces**__）和 __**分享的文档**__（__**Shared docs**__）。_
+_工作区切换器顶部是搜索框（英文界面为 **Search workspaces**），下方列出 DEMO Dokki Corp. 的工作区，底部有 **添加工作区**（**Add workspace**）、**查看所有工作区**（**View all workspaces**）和 **分享的文档**（**Shared docs**）。_
 
 ## 个人账户和组织
 
@@ -55,7 +55,7 @@ _工作区切换器顶部是搜索框（英文界面为 __**Search workspaces**_
 
 ![账户菜单中的组织切换子菜单](https://dokki.one/api/i/44229fad-08bd-4f45-bc21-7ba6351e1c8c/image/resource/44229fad-08bd-4f45-bc21-7ba6351e1c8c/fd842921-020d-4f66-905f-0ec65782e969.png)
 
-_在账户菜单中把鼠标移到组织名称，可以在你所属的各个组织之间切换（其中 __**Lin Xiaowen's Space**__ 是注册时自动建立的、以账户名命名的组织），也可以 __**创建组织**__（__**Create organization**__）。_
+_在账户菜单中把鼠标移到组织名称，可以在你所属的各个组织之间切换（其中 **Lin Xiaowen's Space** 是注册时自动建立的、以账户名命名的组织），也可以 **创建组织**（**Create organization**）。_
 
 > **提示：** 工作区、首页布局按个人账户或组织分开保存。在组织里看不到个人账户下的工作区，反之亦然。新建工作区需要在组织里进行，个人账户下不能添加。
 
@@ -83,7 +83,7 @@ _在账户菜单中把鼠标移到组织名称，可以在你所属的各个组�
 
 ![创建菜单与创意子菜单](https://dokki.one/api/i/44229fad-08bd-4f45-bc21-7ba6351e1c8c/image/resource/44229fad-08bd-4f45-bc21-7ba6351e1c8c/e35ecdc8-e77c-4f75-a59d-012798693b68.png)
 
-_点击资源树上的 ＋ 打开创建菜单，__**新建**__（英文界面为 __**New**__）是分组标题，图中展开了 __**创意**__（__**Creative**__）子菜单（含 __**流程图**__ __**Diagram**__、__**思维导图**__ __**Mind map**__、__**视频项目**__ __**Video Project**__ 和 __**空间设计**__ __**Spatial design**__），底部为 __**从模板…**__（__**From template…**__）。_
+_点击资源树上的 ＋ 打开创建菜单，**新建**（英文界面为 **New**）是分组标题，图中展开了 **创意**（**Creative**）子菜单（含 **流程图** **Diagram**、**思维导图** **Mind map**、**视频项目** **Video Project** 和 **空间设计** **Spatial design**），底部为 **从模板…**（**From template…**）。_
 
 ## 成员、群组和角色
 
