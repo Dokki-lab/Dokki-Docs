@@ -40,23 +40,23 @@ Canonical source: [https://dokki.one/pub/docs/%E6%8A%8A%E9%A3%9E%E4%B9%A6%E5%BA%
 ## 第 1 步：在飞书创建应用
 
 1. 打开飞书开放平台（open.feishu.cn；Lark 为 open.larksuite.com），进入开发者后台。
-1. 创建 **企业自建应用**，填写名称和图标。同事在飞书里看到的机器人名称就是它。
-1. 在 **添加应用能力** 中添加 **机器人**。
-1. 在 **凭证与基础信息** 中找到 App ID 和 App Secret，第 4 步会用到。
+2. 创建 **企业自建应用**，填写名称和图标。同事在飞书里看到的机器人名称就是它。
+3. 在 **添加应用能力** 中添加 **机器人**。
+4. 在 **凭证与基础信息** 中找到 App ID 和 App Secret，第 4 步会用到。
 
 > **注意：** App Secret 只填入 Dokki 的连接表单。不要贴进文档、聊天或代码仓库。
 
 ![创建企业自建应用](https://dokki.one/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/af8a2e7f-e8c0-499c-9dd4-803b256dc803.png)
 
-_填写应用名称和描述，名称就是同事看到的机器人名称（英文界面为 __**Create custom app**__ 对话框）。_
+_填写应用名称和描述，名称就是同事看到的机器人名称（英文界面为 **Create custom app** 对话框）。_
 
 ![添加应用能力](https://dokki.one/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/0ff87923-a101-4a64-9a56-623ba0f78f34.png)
 
-_在 __**添加应用能力**__（英文界面为 __**Add Features**__）里找到 __**机器人**__（__**Bot**__），点击 __**添加**__（__**Add**__）。_
+_在 **添加应用能力**（英文界面为 **Add Features**）里找到 **机器人**（**Bot**），点击 **添加**（**Add**）。_
 
 ![凭证与基础信息](https://dokki.one/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/d5dc7dfc-6b54-4dc4-9919-de3cfc898a1d.png)
 
-_App ID 和 App Secret 在 __**凭证与基础信息**__（英文界面为 __**Credentials & Basic Info**__）。点击旁边的复制图标复制；App Secret 默认以星号显示。_
+_App ID 和 App Secret 在 **凭证与基础信息**（英文界面为 **Credentials & Basic Info**）。点击旁边的复制图标复制；App Secret 默认以星号显示。_
 
 ## 第 2 步：开通权限
 
@@ -91,11 +91,11 @@ _App ID 和 App Secret 在 __**凭证与基础信息**__（英文界面为 __**C
 
 ![批量导入权限](https://dokki.one/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/0ae90ede-9aac-49c8-b4d4-4d90e8e9b99f.png)
 
-_在 __**批量导入/导出权限**__ 对话框的 __**Import**__ 选项卡中粘贴权限列表，点击 __**下一步，确认新增权限**__（英文界面为 __**Next, Review New Scopes**__）。_
+_在 **批量导入/导出权限** 对话框的 **Import** 选项卡中粘贴权限列表，点击 **下一步，确认新增权限**（英文界面为 **Next, Review New Scopes**）。_
 
 ![权限列表](https://dokki.one/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/05b50d73-140b-435b-8755-f95f2c9758c9.png)
 
-_导入后，五项权限都出现在 __**权限管理**__ 的列表里，状态显示 __**Added**__；应用发布版本之后，权限才会生效。_
+_导入后，五项权限都出现在 **权限管理** 的列表里，状态显示 **Added**；应用发布版本之后，权限才会生效。_
 
 > **提示：** 导入的权限里有消息类权限、而应用还没有添加机器人能力时，Lark 会先提示 **You need to enable the bot feature first...**，并给出 **Enable Bot Feature** 按钮。先添加机器人，再继续导入。应用已经有权限后，**批量导入/导出权限** 会收在 **批量处理**（**Batch Actions**）菜单里。
 
@@ -106,30 +106,30 @@ _导入后，五项权限都出现在 __**权限管理**__ 的列表里，状态
 ## 第 3 步：设置加密策略
 
 1. 打开 **事件与回调** → **加密策略**。
-1. Encrypt Key 一开始显示“未开启”。点击它右侧的 **重置**，在确认框中再点击 **重置**，生成一个 Encrypt Key。
-1. 记下同一页的 Encrypt Key 和 Verification Token。
+2. Encrypt Key 一开始显示“未开启”。点击它右侧的 **重置**，在确认框中再点击 **重置**，生成一个 Encrypt Key。
+3. 记下同一页的 Encrypt Key 和 Verification Token。
 
 ![加密策略](https://dokki.one/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/66707a40-5127-4d30-b87c-d165e9ee5138.png)
 
-_Encrypt Key 和 Verification Token 都在 __**事件与回调**__ 的 __**加密策略**__ 页签（英文界面为 __**Events & Callbacks**__、__**Encryption Strategy**__）。_
+_Encrypt Key 和 Verification Token 都在 **事件与回调** 的 **加密策略** 页签（英文界面为 **Events & Callbacks**、**Encryption Strategy**）。_
 
 Dokki 要求必须设置 Encrypt Key。没有它，飞书推送的消息不带签名，Dokki 会拒收。
 
 ## 第 4 步：在 Dokki 保存连接
 
 1. 在 Dokki 左侧主导航打开 **连接** → **聊天软件**。
-1. 在 **飞书** 一行点击 **连接**。已有连接时，按钮是 **再连接一个**。
-1. 在 **连接飞书应用** 中，选择 **由哪个 Agent 回复**。默认是 **Dokki Agent**，之后可以更改。要选其他 Agent，你必须是这个 Agent 的所有者。
-1. 选择 **平台**：**飞书（open.feishu.cn）** 或 **Lark（open.larksuite.com）**。
-1. 填写 **App ID**、**App Secret**、**Verification Token** 和 **Encrypt Key**，点击 **保存并获取请求地址**。四项都填好之前，这个按钮是灰色的。
+2. 在 **飞书** 一行点击 **连接**。已有连接时，按钮是 **再连接一个**。
+3. 在 **连接飞书应用** 中，选择 **由哪个 Agent 回复**。默认是 **Dokki Agent**，之后可以更改。要选其他 Agent，你必须是这个 Agent 的所有者。
+4. 选择 **平台**：**飞书（open.feishu.cn）** 或 **Lark（open.larksuite.com）**。
+5. 填写 **App ID**、**App Secret**、**Verification Token** 和 **Encrypt Key**，点击 **保存并获取请求地址**。四项都填好之前，这个按钮是灰色的。
 
 ![聊天软件](https://dokki.one/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/9fa91336-e1e4-41e7-ac64-25e48839cc06.png)
 
-_在 __**聊天软件**__ 中找到飞书一行（英文界面为 __**Feishu / Lark**__）。还没有连接时，右侧只有 __**连接**__ 按钮；已有连接时，按钮是 __**再连接一个**__。_
+_在 **聊天软件** 中找到飞书一行（英文界面为 **Feishu / Lark**）。还没有连接时，右侧只有 **连接** 按钮；已有连接时，按钮是 **再连接一个**。_
 
 ![连接飞书应用](https://dokki.one/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/444350c8-e40b-4e54-9484-0fe300c878e6.png)
 
-_在 __**连接飞书应用**__ 对话框中依次选择 __**由哪个 Agent 回复**__ 和 __**平台**__，再填写 App ID、App Secret、Verification Token 和 Encrypt Key（英文界面为 __**Connect a Feishu app**__）。平台要和创建应用的网站一致：在 open.larksuite.com 创建的应用选 Lark。_
+_在 **连接飞书应用** 对话框中依次选择 **由哪个 Agent 回复** 和 **平台**，再填写 App ID、App Secret、Verification Token 和 Encrypt Key（英文界面为 **Connect a Feishu app**）。平台要和创建应用的网站一致：在 open.larksuite.com 创建的应用选 Lark。_
 
 保存时，Dokki 会用 App ID 和 App Secret 登录飞书，并检查应用是否开启了机器人。填错时对话框会直接提示，并且不会保存。Verification Token 和 Encrypt Key 要到第 5 步才会被检查。
 
@@ -137,24 +137,24 @@ _在 __**连接飞书应用**__ 对话框中依次选择 __**由哪个 Agent 回
 
 ![保存成功后的飞书一行](https://dokki.one/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/aaa773db-4b06-43a0-9f0f-979e55017941.png)
 
-_保存成功后，飞书一行显示 __**已连接**__，下面是机器人名称和请求地址，再下面是 __**待办通知里的回答按钮**__（英文界面为 __**Connected**__、__**Answer buttons in to-do notices**__）和它的卡片回调地址，两个地址旁边都有复制图标。_
+_保存成功后，飞书一行显示 **已连接**，下面是机器人名称和请求地址，再下面是 **待办通知里的回答按钮**（英文界面为 **Connected**、**Answer buttons in to-do notices**）和它的卡片回调地址，两个地址旁边都有复制图标。_
 
 ## 第 5 步：填写请求地址并订阅消息
 
 1. 在 Dokki 的飞书一行，点击请求地址旁边的复制图标，复制请求地址。
-1. 回到飞书开放平台的 **事件与回调** → **事件配置**，点击订阅方式旁的编辑图标。
-1. 选择 **将事件发送至开发者服务器**（英文界面为 **Send notifications to developer's server**），粘贴请求地址并点击 **保存**。飞书会立即发一次校验请求，通过后才能保存。
-1. 点击 **添加事件**，搜索 `im.message.receive_v1`，勾选 **接收消息 v2.0**（英文界面为 **Message received v2.0**）并添加。英文界面里搜 Receive message 搜不到，请搜事件标识 `im.message.receive_v1`。
+2. 回到飞书开放平台的 **事件与回调** → **事件配置**，点击订阅方式旁的编辑图标。
+3. 选择 **将事件发送至开发者服务器**（英文界面为 **Send notifications to developer's server**），粘贴请求地址并点击 **保存**。飞书会立即发一次校验请求，通过后才能保存。
+4. 点击 **添加事件**，搜索 `im.message.receive_v1`，勾选 **接收消息 v2.0**（英文界面为 **Message received v2.0**）并添加。英文界面里搜 Receive message 搜不到，请搜事件标识 `im.message.receive_v1`。
 
 > **注意：** 飞书默认选中的是 **使用长连接接收事件（推荐）**。Dokki 不支持长连接，一定要改成 **将事件发送至开发者服务器**。Lark 英文界面里，默认选项是 **Receive events through persistent connection**（**Recommended**）。
 
 ![事件配置的订阅方式](https://dokki.one/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/94c9dd52-70d5-4beb-a2c5-67ee5474e9e6.png)
 
-_在 __**事件配置**__（英文界面为 __**Event Configuration**__）中，订阅方式选择发送至开发者服务器（__**Send notifications to developer's server**__），再粘贴 Dokki 给的请求地址，点击 __**保存**__。_
+_在 **事件配置**（英文界面为 **Event Configuration**）中，订阅方式选择发送至开发者服务器（**Send notifications to developer's server**），再粘贴 Dokki 给的请求地址，点击 **保存**。_
 
 ![已添加的事件](https://dokki.one/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/c98b24cb-8b14-4d8a-9a89-82b1744889fb.png)
 
-_添加后，已添加的事件里出现 接收消息 v2.0（英文界面为 Message received v2.0，事件标识 _`im.message.receive_v1`_）。_
+*添加后，已添加的事件里出现 接收消息 v2.0（英文界面为 Message received v2.0，事件标识 `im.message.receive_v1`）。*
 
 校验没通过时，通常是 Encrypt Key 或 Verification Token 和 Dokki 里填的不一致。见下方常见问题。
 
@@ -163,27 +163,27 @@ _添加后，已添加的事件里出现 接收消息 v2.0（英文界面为 Mes
 设置后，待办通知会以卡片送达，负责人点一下按钮就能回答。不设置时，待办通知仍是文字。
 
 1. 在 Dokki 的飞书一行，找到 **待办通知里的回答按钮**，点击地址旁边的复制图标（提示文字为 **复制卡片回调地址**）。
-1. 在飞书开放平台打开 **事件与回调** → **回调配置**，粘贴这个地址，并添加回调 `card.action.trigger`。和事件一样，要发送至开发者服务器，不能用长连接。
-1. 飞书保存地址时会校验一次。通过后，Dokki 的飞书一行显示“按钮已于（日期）开启”。
+2. 在飞书开放平台打开 **事件与回调** → **回调配置**，粘贴这个地址，并添加回调 `card.action.trigger`。和事件一样，要发送至开发者服务器，不能用长连接。
+3. 飞书保存地址时会校验一次。通过后，Dokki 的飞书一行显示“按钮已于（日期）开启”。
 
 ## 第 6 步：发布应用版本
 
 1. 在 **版本管理与发布** 中点击 **创建版本**，填写版本号和更新说明。
-1. 在 **可用范围**（英文界面为 **Availability**）中选择要使用机器人的同事或部门。创建应用的人默认已经在里面。点击 **Edit**，在 **Availability Settings** 中可以选择 **All members** 或 **Some members**。
-1. 点击 **保存**，再点击 **申请线上发布**，等待飞书管理员审核通过。如果你自己就是企业管理员，会直接发布。
+2. 在 **可用范围**（英文界面为 **Availability**）中选择要使用机器人的同事或部门。创建应用的人默认已经在里面。点击 **Edit**，在 **Availability Settings** 中可以选择 **All members** 或 **Some members**。
+3. 点击 **保存**，再点击 **申请线上发布**，等待飞书管理员审核通过。如果你自己就是企业管理员，会直接发布。
 
 > **注意：** 只有发布后，机器人能力、权限和事件订阅才会生效。之后再改权限、事件或回调，也要重新发布一个版本。不在可用范围里的同事私聊机器人，机器人收不到，也无法回复对方。
 
 ![创建版本的可用范围](https://dokki.one/api/i/e8ab89a2-d18c-48d6-8939-0da15323831d/image/resource/e8ab89a2-d18c-48d6-8939-0da15323831d/6336a2df-efad-4078-ada2-9b10250b2da5.png)
 
-_创建版本时，__**可用范围**__ 决定谁能和机器人聊天（英文界面为 __**Availability**__，图中显示 __**Selected members**__）。_
+_创建版本时，**可用范围** 决定谁能和机器人聊天（英文界面为 **Availability**，图中显示 **Selected members**）。_
 
 ## 第 7 步：发第一条消息
 
 1. 在飞书搜索机器人名称，打开和它的私聊，发一条消息。
-1. 第一次使用时，机器人会回复一个关联链接。打开链接。还没登录 Dokki 时，先点击 **登录**。
-1. 在 **关联你的聊天账号** 页面，确认显示的是你本人的飞书账号，点击 **关联**。
-1. 回到飞书，再发一次你的问题。
+2. 第一次使用时，机器人会回复一个关联链接。打开链接。还没登录 Dokki 时，先点击 **登录**。
+3. 在 **关联你的聊天账号** 页面，确认显示的是你本人的飞书账号，点击 **关联**。
+4. 回到飞书，再发一次你的问题。
 
 > **注意：** 关联后，这个飞书账号发给 Agent 的消息，都会以你的 Dokki 身份和权限执行。别人转给你的链接，或者不是你本人的账号，不要点 **关联**。
 
@@ -209,7 +209,7 @@ _创建版本时，__**可用范围**__ 决定谁能和机器人聊天（英文�
 ## 在群里使用
 
 1. 在飞书群的 **设置** → **群机器人** 中添加这个机器人。
-1. 在群里 @ 机器人，写下要它做的事。
+2. 在群里 @ 机器人，写下要它做的事。
 
 - 机器人只处理 @ 它的消息。群里其他聊天不会触发 Agent。
 - 每个群在 Dokki 里有自己的对话，和私聊分开。
@@ -223,9 +223,9 @@ _创建版本时，__**可用范围**__ 决定谁能和机器人聊天（英文�
 飞书保存请求地址时会先发一次校验，Dokki 没能通过就会这样提示。最常见的原因是 Encrypt Key 或 Verification Token 和 Dokki 里保存的不一致。按顺序处理：
 
 1. 在飞书 **事件与回调** → **加密策略** 确认已设置 Encrypt Key，并复制这一页现在的 Encrypt Key 和 Verification Token。
-1. 在 Dokki 的 **连接** → **聊天软件**，点击 **再连接一个**，用同一个 App ID 填入刚复制的两个值，再连接一次。Dokki 会更新原来的连接，两条请求地址都不变。
-1. 回到飞书，在 **事件配置** 里再点一次 **保存**；如果也填了 **回调配置**，那里也要再保存一次。只在 Dokki 里改、不回飞书保存，飞书不会重新校验。
-1. 校验通过后，刷新 Dokki 的连接页：飞书一行的“校验没通过”提示会消失；填了回调配置的，还会显示“按钮已于（日期）开启”。
+2. 在 Dokki 的 **连接** → **聊天软件**，点击 **再连接一个**，用同一个 App ID 填入刚复制的两个值，再连接一次。Dokki 会更新原来的连接，两条请求地址都不变。
+3. 回到飞书，在 **事件配置** 里再点一次 **保存**；如果也填了 **回调配置**，那里也要再保存一次。只在 Dokki 里改、不回飞书保存，飞书不会重新校验。
+4. 校验通过后，刷新 Dokki 的连接页：飞书一行的“校验没通过”提示会消失；填了回调配置的，还会显示“按钮已于（日期）开启”。
 
 ### 飞书一行提示“校验没通过”？
 
