@@ -33,25 +33,24 @@ Canonical source: [https://dokki.one/pub/docs/%E5%9C%A8%E9%A3%9E%E4%B9%A6%E9%87%
 ## 一、导航栏加入 Dokki
 
 1. 打开飞书 **管理后台**，进入 **企业设置** → **企业文化** → **用户端导航栏设置**（Lark 国际版英文界面为 **Settings** → **Customization** → **In-App Navigation Bar**）。也可以在后台顶部搜索“导航栏”。
-1. 切到 **桌面端** 页签，在 **默认设置** 里点击 **编辑导航**（**Edit Navigation**）。页面会进入编辑状态，右上角出现 **Cancel** 和 **Save**。
-1. 点击 **+**，在打开的 **Add apps** 窗口中点击 **新增** → **通过链接新增**（英文界面为 **Add** → **Add via Link**），填写：
-  
-  - 链接地址：`https://dokki.one/workspace`
-  - 显示名称：`Dokki`
-  - 显示图标：上传 Dokki 标志，PNG 或 JPG，大于 240×240 px，白底、无圆角。也可以从图标库选择（英文界面为 **Select from Icon Gallery**）。
-1. 点击 **新增**（**Add**）→ **确定**（**Confirm**）→ 页面右上角的 **保存**（**Save**），在确认框点击 **修改**。
+2. 切到 **桌面端** 页签，在 **默认设置** 里点击 **编辑导航**（**Edit Navigation**）。页面会进入编辑状态，右上角出现 **Cancel** 和 **Save**。
+3. 点击 **+**，在打开的 **Add apps** 窗口中点击 **新增** → **通过链接新增**（英文界面为 **Add** → **Add via Link**），填写：
+   - 链接地址：`https://dokki.one/workspace`
+   - 显示名称：`Dokki`
+   - 显示图标：上传 Dokki 标志，PNG 或 JPG，大于 240×240 px，白底、无圆角。也可以从图标库选择（英文界面为 **Select from Icon Gallery**）。
+4. 点击 **新增**（**Add**）→ **确定**（**Confirm**）→ 页面右上角的 **保存**（**Save**），在确认框点击 **修改**。
 
 ![用户端导航栏设置](https://dokki.one/api/i/90f84ac6-12fe-4d67-b377-b0320ee15f00/image/resource/90f84ac6-12fe-4d67-b377-b0320ee15f00/ceec3866-4ce4-4fdc-842e-598becbb4b0b.png)
 
-_在 __**用户端导航栏设置**__ 中切到 __**桌面端**__ 页签，在 __**默认设置**__ 里点击 __**编辑导航**__；配置完成后，Dokki 出现在导航栏应用列表的最后（英文界面为 __**In-App Navigation Bar**__、__**Desktop**__、__**Default settings**__、__**Edit Navigation**__）。_
+_在 **用户端导航栏设置** 中切到 **桌面端** 页签，在 **默认设置** 里点击 **编辑导航**；配置完成后，Dokki 出现在导航栏应用列表的最后（英文界面为 **In-App Navigation Bar**、**Desktop**、**Default settings**、**Edit Navigation**）。_
 
 ![添加应用窗口](https://dokki.one/api/i/90f84ac6-12fe-4d67-b377-b0320ee15f00/image/resource/90f84ac6-12fe-4d67-b377-b0320ee15f00/5f0ace9a-af62-4dea-91ae-e31740d4f613.png)
 
-_在 __**Add apps**__ 窗口中点击 __**新增**__，选择 __**通过链接新增**__（英文界面为 __**Add**__ → __**Add via Link**__）；菜单里的另一项是 __**Select from Installed Apps**__。_
+_在 **Add apps** 窗口中点击 **新增**，选择 **通过链接新增**（英文界面为 **Add** → **Add via Link**）；菜单里的另一项是 **Select from Installed Apps**。_
 
 ![通过链接新增](https://dokki.one/api/i/90f84ac6-12fe-4d67-b377-b0320ee15f00/image/resource/90f84ac6-12fe-4d67-b377-b0320ee15f00/6efb6231-1dee-40b3-9f89-8edcb062dfbc.png)
 
-_在 __**Add via Link**__ 窗口中填写链接地址、显示名称和图标，再点击 __**新增**__（英文界面为 __**Link URL**__、__**Name**__、__**Icon**__、__**Add**__）。_
+_在 **Add via Link** 窗口中填写链接地址、显示名称和图标，再点击 **新增**（英文界面为 **Link URL**、**Name**、**Icon**、**Add**）。_
 
 保存后，成员会收到导航栏更新提示。成员可以自己调整导航栏顺序，所以实际显示位置可能不同。
 
@@ -62,36 +61,36 @@ _在 __**Add via Link**__ 窗口中填写链接地址、显示名称和图标，
 在飞书开发者后台打开连接 Dokki 的那个应用：
 
 1. 在 **添加应用能力** 中添加 **网页应用**。
-1. 桌面端主页和移动端主页都填写 `https://dokki.one/workspace`。
-1. 在 **网页应用配置** 的 **打开方式配置** 里选择 **在飞书内新标签页打开**（Lark 为 **在Lark内新标签页打开**，标有“推荐”）。Lark 英文界面中，这一项所在的区域叫 **How to launch page**，选项是 **New tab in Lark**（**Recommended**），另一项是 **New tab in browser**。
-1. 创建新版本，默认能力（桌面端、移动端）选择 **网页应用**，提交发布。
+2. 桌面端主页和移动端主页都填写 `https://dokki.one/workspace`。
+3. 在 **网页应用配置** 的 **打开方式配置** 里选择 **在飞书内新标签页打开**（Lark 为 **在Lark内新标签页打开**，标有“推荐”）。Lark 英文界面中，这一项所在的区域叫 **How to launch page**，选项是 **New tab in Lark**（**Recommended**），另一项是 **New tab in browser**。
+4. 创建新版本，默认能力（桌面端、移动端）选择 **网页应用**，提交发布。
 
 ![网页应用配置](https://dokki.one/api/i/90f84ac6-12fe-4d67-b377-b0320ee15f00/image/resource/90f84ac6-12fe-4d67-b377-b0320ee15f00/eb428f4d-0247-4cd4-a125-489dc683925b.png)
 
-_在 __**网页应用配置**__（英文界面为 __**Web app configurations**__）中填写桌面端主页，在 __**How to launch page**__ 中选择 __**New tab in Lark**__。_
+_在 **网页应用配置**（英文界面为 **Web app configurations**）中填写桌面端主页，在 **How to launch page** 中选择 **New tab in Lark**。_
 
 发布后，同事私聊机器人时，会话里会出现打开应用的入口，点击后在飞书标签页里打开 Dokki。
 
 ## 三、聊天链接预览
 
 1. 在 **添加应用能力** 中添加 **链接预览**，URL 规则填写 `dokki.one`（不带 `https://`，会匹配所有子路径）。一个组织里，同一条 URL 规则只能由一个应用占用，见下文常见问题。
-1. 打开 **事件与回调** → **回调配置**，订阅方式选择请求地址（英文界面为 **Send callbacks to developer's server**；默认选中的是 **Receive callbacks through persistent connection**，需要改过来），填写 Dokki 连接页面里的卡片回调地址（格式是 `https://dokki.one/api/external-im/feishu/<连接 ID>/card`，结尾是 `/card`）。保存时，飞书会校验这个地址。
-1. 添加回调 `url.preview.get`（拉取链接预览数据）。同时添加 `card.action.trigger`，待办通知里的回答按钮也要用这个地址。`url.preview.get` 旁会有橙色提示：只有开通了链接预览能力，这个回调才会生效。
-1. 创建新版本并发布。
+2. 打开 **事件与回调** → **回调配置**，订阅方式选择请求地址（英文界面为 **Send callbacks to developer's server**；默认选中的是 **Receive callbacks through persistent connection**，需要改过来），填写 Dokki 连接页面里的卡片回调地址（格式是 `https://dokki.one/api/external-im/feishu/<连接 ID>/card`，结尾是 `/card`）。保存时，飞书会校验这个地址。
+3. 添加回调 `url.preview.get`（拉取链接预览数据）。同时添加 `card.action.trigger`，待办通知里的回答按钮也要用这个地址。`url.preview.get` 旁会有橙色提示：只有开通了链接预览能力，这个回调才会生效。
+4. 创建新版本并发布。
 
 > **请求地址在哪里复制：** 用连接飞书应用的那个 Dokki 账号登录，打开 **连接** → **聊天软件**。飞书里每个“机器人 <应用名>”下面有两条灰色网址：第一条是机器人收消息用的，接入飞书时已填在“事件配置”；这里要用“待办通知里的回答按钮”下面那条（结尾是 `/card`），点一下即复制。飞书一个应用只有一个回调地址，链接预览和待办按钮都发到这里，这条地址两种都能处理。连了多个机器人时，用和飞书后台应用同名的那一行。连接 ID 由 Dokki 在第一次保存应用信息时生成，不需要自己拼。
 
 ![连接页的聊天软件](https://dokki.one/api/i/90f84ac6-12fe-4d67-b377-b0320ee15f00/image/resource/90f84ac6-12fe-4d67-b377-b0320ee15f00/60703e1f-978e-4c03-a80b-6cf2648da86a.png)
 
-_在 Dokki 的 __**连接**__ → __**聊天软件**__ 中，飞书一行的机器人名称下有请求地址，__**待办通知里的回答按钮**__（英文界面为 __**Answer buttons in to-do notices**__）下面是结尾为 _`/card`_ 的回调地址，点击旁边的复制图标即可复制。回调地址保存后，下面的状态会显示按钮已开启。_
+_在 Dokki 的 **连接** → **聊天软件** 中，飞书一行的机器人名称下有请求地址，**待办通知里的回答按钮**（英文界面为 **Answer buttons in to-do notices**）下面是结尾为 `/card` 的回调地址，点击旁边的复制图标即可复制。回调地址保存后，下面的状态会显示按钮已开启。_
 
 ![链接预览能力](https://dokki.one/api/i/90f84ac6-12fe-4d67-b377-b0320ee15f00/image/resource/90f84ac6-12fe-4d67-b377-b0320ee15f00/a59221a4-4194-4d04-bf27-08a6bade427f.png)
 
-_在 __**链接预览**__（英文界面为 __**Link preview**__）中添加 URL 规则 _`dokki.one`_，规则生效后状态显示“已生效”（英文界面为 __**Active**__）。页面下方还有订阅链接预览回调和自定义预览内容两步。_
+_在 **链接预览**（英文界面为 **Link preview**）中添加 URL 规则 `dokki.one`，规则生效后状态显示“已生效”（英文界面为 **Active**）。页面下方还有订阅链接预览回调和自定义预览内容两步。_
 
 ![回调配置](https://dokki.one/api/i/90f84ac6-12fe-4d67-b377-b0320ee15f00/image/resource/90f84ac6-12fe-4d67-b377-b0320ee15f00/37bcd76e-8333-44a5-b1d9-b7ea9dbe79b7.png)
 
-_在 __**事件与回调**__ → __**回调配置**__（英文界面为 __**Events & Callbacks**__ → __**Callback Configuration**__）中，订阅方式选择请求地址，填入结尾是 _`/card`_ 的卡片回调地址，并添加 _`card.action.trigger`_ 和 _`url.preview.get`_ 两个回调。_
+_在 **事件与回调** → **回调配置**（英文界面为 **Events & Callbacks** → **Callback Configuration**）中，订阅方式选择请求地址，填入结尾是 `/card` 的卡片回调地址，并添加 `card.action.trigger` 和 `url.preview.get` 两个回调。_
 
 效果：
 
@@ -122,8 +121,8 @@ _在 __**事件与回调**__ → __**回调配置**__（英文界面为 __**Even
 链接预览由添加了 `dokki.one` URL 规则的那个应用回答，一个组织里只有一个。公司连了好几个机器人时，先到飞书开发者后台确认是哪一个应用的 **链接预览** 里有这条规则。只看到“Dokki 文档”的同事，按顺序检查：
 
 1. **他有没有关联 Dokki 账号**：飞书每个应用分开认人。应用由 Dokki 组织的所有者或管理员连接、并开通了通讯录权限时，他第一次看到不公开的 Dokki 链接就会按通讯录自动关联。飞书通讯录里的邮箱、手机号不是他登录 Dokki 用的，或者同时对上几位成员时，不会自动关联。这时请他在飞书搜索这个应用的机器人，私聊它发一条消息，按提示关联 Dokki 账号。
-1. **在 Dokki 里能不能打开这个页面**：没有权限的人只会看到页面类型。把页面分享给他，或把他加进页面所在的工作区。
-1. **在不在应用的可用范围里**：不在的人看到的是原始链接，不是“Dokki 文档”。
+2. **在 Dokki 里能不能打开这个页面**：没有权限的人只会看到页面类型。把页面分享给他，或把他加进页面所在的工作区。
+3. **在不在应用的可用范围里**：不在的人看到的是原始链接，不是“Dokki 文档”。
 
 机器人如果回复某个 Agent“还没有分享给你”，不影响关联：关联已经完成，链接预览照样会显示标题。关联后，建议在聊天里重新发一次链接确认。
 
