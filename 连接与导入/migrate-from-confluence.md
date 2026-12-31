@@ -23,39 +23,38 @@ Canonical source: [https://dokki.one/pub/docs/migrate-from-confluence](https://d
 ## 通过连接迁移
 
 1. 管理员打开 **更多应用** → **迁移**，在 **连接** 区点 **新增连接**，选择 **Confluence**。
-1. 点 **连接**，用 Atlassian 账号登录授权。也可以点 **改用令牌**，填写 **站点地址**、**账号邮箱** 和 **Confluence API 令牌**，再点 **保存连接**。
+2. 点 **连接**，用 Atlassian 账号登录授权。也可以点 **改用令牌**，填写 **站点地址**、**账号邮箱** 和 **Confluence API 令牌**，再点 **保存连接**。
 
 ![新增连接对话框：Confluence](https://dokki.one/api/i/2bc6e9de-b0c9-45fe-bcd5-001d68bf5fdc/image/resource/2bc6e9de-b0c9-45fe-bcd5-001d68bf5fdc/465bec7c-c2e0-4795-86f2-952a3a7905a1.png)
 
-_在 __**新增连接**__（英文界面为 __**Add a connection**__）中选择 __**Confluence**__，默认用 __**连接 Confluence**__（__**Connect Confluence**__）登录授权；需要用令牌时点下方的 __**改用令牌**__（__**Use a token instead**__）。_
+_在 **新增连接**（英文界面为 **Add a connection**）中选择 **Confluence**，默认用 **连接 Confluence**（**Connect Confluence**）登录授权；需要用令牌时点下方的 **改用令牌**（**Use a token instead**）。_
 
-1. 回到 **迁移** 页，点 **导入**。
-1. 在 **来源** 里选 **Confluence**。
-1. 在 **导入什么** 里选一种范围：
-  
-  - 第一项（界面显示为 **指定的page**）：每行粘贴一个页面链接、空间链接或内容 ID。
-  - **<账号> 的全部内容**：导入这个连接能读到的全部内容。点 **导入** 后会再确认一次，选 **导入全部**。
+3. 回到 **迁移** 页，点 **导入**。
+4. 在 **来源** 里选 **Confluence**。
+5. 在 **导入什么** 里选一种范围：
+   - 第一项（界面显示为 **指定的page**）：每行粘贴一个页面链接、空间链接或内容 ID。
+   - **<账号> 的全部内容**：导入这个连接能读到的全部内容。点 **导入** 后会再确认一次，选 **导入全部**。
 
 > **注意：** 一次最多提交 100 项。超过的话分批提交，或直接选整个空间链接。
 
-1. 在 **存放位置** 选一个文件夹。在 **导入之后** 选 **只复制一次**（迁移选这个）或 **保持同步**。
-1. 点 **导入**。窗口会显示 **正在导入** 和进度。关掉窗口也不会中断，点 **完成** 即可。
+6. 在 **存放位置** 选一个文件夹。在 **导入之后** 选 **只复制一次**（迁移选这个）或 **保持同步**。
+7. 点 **导入**。窗口会显示 **正在导入** 和进度。关掉窗口也不会中断，点 **完成** 即可。
 
 ![Confluence 导入对话框](https://dokki.one/api/i/2bc6e9de-b0c9-45fe-bcd5-001d68bf5fdc/image/resource/2bc6e9de-b0c9-45fe-bcd5-001d68bf5fdc/fd8ff3b4-6c0f-4f00-acdb-1fb84e485dca.png)
 
-_在导入对话框（英文界面为 __**Import into General**__）中依次设置 __**来源**__（__**Source**__）、__**导入什么**__（__**What to bring in**__）、__**存放位置**__（__**Destination**__）和 __**导入之后**__（__**After importing**__），并选 __**只复制一次**__（__**Copy once**__）或 __**保持同步**__（__**Keep in sync**__）。_
+_在导入对话框（英文界面为 **Import into General**）中依次设置 **来源**（**Source**）、**导入什么**（**What to bring in**）、**存放位置**（**Destination**）和 **导入之后**（**After importing**），并选 **只复制一次**（**Copy once**）或 **保持同步**（**Keep in sync**）。_
 
 > 提示：先用一个小空间或几个页面试一遍，确认效果再导入全部。已导入过的页面会被跳过，不会重复创建。
 
 ## 无法连接时：上传导出文件
 
 1. 在 Confluence 的空间设置里导出空间，格式选 **XML**，并勾选包含附件。
-1. 在 Dokki 的 **迁移** 页的 **连接** 区找到 **Confluence 导出文件**，点 **上传导出文件**，选择下载到的 `.zip`。
-1. 页面会随转换逐步出现。完成后，文件夹里还会多一篇名为 **导入记录 — 空间标识 — 日期** 的文档，列出没能完整迁移的内容。
+2. 在 Dokki 的 **迁移** 页的 **连接** 区找到 **Confluence 导出文件**，点 **上传导出文件**，选择下载到的 `.zip`。
+3. 页面会随转换逐步出现。完成后，文件夹里还会多一篇名为 **导入记录 — 空间标识 — 日期** 的文档，列出没能完整迁移的内容。
 
 ![Confluence 导出文件上传入口](https://dokki.one/api/i/2bc6e9de-b0c9-45fe-bcd5-001d68bf5fdc/image/resource/2bc6e9de-b0c9-45fe-bcd5-001d68bf5fdc/7c625c1a-d0e4-490d-93ce-9ffd198bd663.png)
 
-_在 __**连接**__（英文界面为 __**Connections**__）区的 __**Confluence 导出文件**__（英文界面为 __**Confluence export**__）一行点 __**上传导出文件**__（英文界面为 __**Upload export**__），选择不超过 500 MB（英文提示为 up to 500 MB）的 _`.zip`_。_
+_在 **连接**（英文界面为 **Connections**）区的 **Confluence 导出文件**（英文界面为 **Confluence export**）一行点 **上传导出文件**（英文界面为 **Upload export**），选择不超过 500 MB（英文提示为 up to 500 MB）的 `.zip`。_
 
 > 注意：必须导出 XML。HTML 导出里的宏已经变成静态页面，Dokki 会直接拒绝。`.zip` 不能超过 500 MB，超过就按空间分批导出。
 
