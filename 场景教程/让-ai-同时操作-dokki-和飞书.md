@@ -45,7 +45,7 @@ codex mcp login dokki
 
 ![外部 Agents 选择页面](https://dokki.one/api/i/b0375827-5b74-4749-a26d-4c290636464e/image/resource/b0375827-5b74-4749-a26d-4c290636464e/d92de2a8-6612-440e-9925-791481104fb7.jpg)
 
-_在 __**连接**__（英文界面为 __**Connect**__）→ __**外部 Agents**__（__**External Agents**__）的 __**选一个 Agent 开始**__（__**Pick an agent**__）下选择 __**Claude Code**__ 或 __**Codex**__（已连接时会显示 __**Connected**__ 标记）。_
+_在 **连接**（英文界面为 **Connect**）→ **外部 Agents**（**External Agents**）的 **选一个 Agent 开始**（**Pick an agent**）下选择 **Claude Code** 或 **Codex**（已连接时会显示 **Connected** 标记）。_
 
 ## 第 2 步：安装飞书 CLI
 
@@ -60,8 +60,8 @@ npx @larksuite/cli@latest install
 ## 第 3 步：设置飞书应用并授权
 
 1. 设置应用时，新建一个应用，或沿用安装程序找到的已有应用。
-1. 安装程序询问是否允许 AI 访问你个人的消息、文档、日历等数据，并以你的名义执行操作。要让 AI 读写你的日历、消息和文档，就选择同意。选择不同意时，之后可以运行 `lark-cli auth login` 再授权。
-1. 运行 `lark-cli auth status`，确认已经登录，以及登录的是哪个身份。
+2. 安装程序询问是否允许 AI 访问你个人的消息、文档、日历等数据，并以你的名义执行操作。要让 AI 读写你的日历、消息和文档，就选择同意。选择不同意时，之后可以运行 `lark-cli auth login` 再授权。
+3. 运行 `lark-cli auth status`，确认已经登录，以及登录的是哪个身份。
 
 要用管理员给的应用，运行 `lark-cli config init --app-id <App ID> --app-secret-stdin`，再按提示输入 App Secret。国际版 Lark 在命令后加 `--brand lark`，不加时默认是飞书。
 
@@ -86,15 +86,15 @@ AI 会先从 Dokki 读取文档，再列出要创建的日程。确认无误后�
 上面是你在 Claude Code 或 Codex 里直接使用。想让 Dokki 里你自己建的 Agent 也能用飞书，可以让它把活交给这台 Mac 上的 Claude Code，由 Claude Code 用飞书 CLI 完成。
 
 1. 在同一台 Mac 上完成第 2～4 步，飞书里用的就是这台 Mac 上登录飞书 CLI 的那个身份。
-1. 在这台 Mac 上装好 Dokki Desktop，登录同一个 Dokki 账号，把这台 Mac 接入。
-1. 在 Dokki 的 **连接** → **电脑** 页，确认这台电脑显示 **在线** 且电脑开关已打开（显示 **Agent 可以使用**），再在 **AI 应用** 中打开 **Claude Code** 一行的开关。
-1. 打开你要授权的 Agent，在 **工具** 选项卡的 **本机能力** 中，打开 **允许 {Agent 名称} 使用这台电脑**。
+2. 在这台 Mac 上装好 Dokki Desktop，登录同一个 Dokki 账号，把这台 Mac 接入。
+3. 在 Dokki 的 **连接** → **电脑** 页，确认这台电脑显示 **在线** 且电脑开关已打开（显示 **Agent 可以使用**），再在 **AI 应用** 中打开 **Claude Code** 一行的开关。
+4. 打开你要授权的 Agent，在 **工具** 选项卡的 **本机能力** 中，打开 **允许 {Agent 名称} 使用这台电脑**。
 
 之后在这个 Agent 的对话里交代飞书相关的事，它会交给这台 Mac 上的 Claude Code 去做。
 
 ![电脑页启用 Claude Code 开关](https://dokki.one/api/i/b0375827-5b74-4749-a26d-4c290636464e/image/resource/b0375827-5b74-4749-a26d-4c290636464e/1958b952-6d20-4ae8-8be2-b6fb86ccc416.jpg)
 
-_在 __**连接**__（__**Connect**__）→ __**电脑**__（英文界面为 __**Computers**__）页确认电脑显示 __**在线**__（__**Online · Agents can use it**__），并在 __**AI 应用**__（__**AI apps**__）中打开 __**Claude Code**__ 一行的开关。_
+_在 **连接**（**Connect**）→ **电脑**（英文界面为 **Computers**）页确认电脑显示 **在线**（**Online · Agents can use it**），并在 **AI 应用**（**AI apps**）中打开 **Claude Code** 一行的开关。_
 
 > **注意：** 只有你自己建的 Agent 能用你的电脑。飞书 CLI 的命令要联网，Claude Code 的提示里，删除、项目外、联网等操作一律要在这台 Mac 上确认，网页上不能放行。Mac 要开机联网，Dokki Desktop 要在运行。
 
