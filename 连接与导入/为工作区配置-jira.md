@@ -25,18 +25,18 @@ Canonical source: [https://dokki.one/pub/docs/%E4%B8%BA%E5%B7%A5%E4%BD%9C%E5%8C%
 ## 配置 Jira
 
 1. 在左侧栏工作区名称旁点击 **设置** 图标，再点击 **集成**。
-1. 在 Jira 一行点击 **配置**。
-1. 在 **账号** 中选择一个已连接的 Jira 账号。还没有账号时，点击 **连接 Jira**，在弹出的窗口中登录 Atlassian 并授权，新账号会自动选中。
-1. 填写 **名称** 和 **这个凭证授权了什么？**（可选），例如「Jira · 产品团队」和「只读 OPS 和 ENG 项目的 issue」。
-1. 点击 **保存**。
+2. 在 Jira 一行点击 **配置**。
+3. 在 **账号** 中选择一个已连接的 Jira 账号。还没有账号时，点击 **连接 Jira**，在弹出的窗口中登录 Atlassian 并授权，新账号会自动选中。
+4. 填写 **名称** 和 **这个凭证授权了什么？**（可选），例如「Jira · 产品团队」和「只读 OPS 和 ENG 项目的 issue」。
+5. 点击 **保存**。
 
 ![在“集成”中找到 Jira，点击“配置”。](https://dokki.one/api/i/dc8a02d8-c9e3-4e8f-86ad-390ef090fe5f/image/resource/dc8a02d8-c9e3-4e8f-86ad-390ef090fe5f/fefbc28e-382d-4d59-8f25-1fc1a3c2fb8d.png)
 
-_在“集成”中找到 Jira，点击“配置”（英文界面为 Set up）。_
+*在“集成”中找到 Jira，点击“配置”（英文界面为 Set up）。*
 
 ![还没有连接 Jira 账号时，点击“连接 Jira”。](https://dokki.one/api/i/dc8a02d8-c9e3-4e8f-86ad-390ef090fe5f/image/resource/dc8a02d8-c9e3-4e8f-86ad-390ef090fe5f/8bbacb36-cbe8-43d2-903b-4e0533b50517.png)
 
-_还没有连接 Jira 账号时，点击“连接 Jira”（英文界面为 Connect Jira）。_
+*还没有连接 Jira 账号时，点击“连接 Jira”（英文界面为 Connect Jira）。*
 
 配置完成后，Jira 一行显示 **已启用**，下方写着这个账号能读取的站点，例如「读取 your-company.atlassian.net」。
 
@@ -45,7 +45,7 @@ _还没有连接 Jira 账号时，点击“连接 Jira”（英文界面为 Conn
 ## 在文档里查看 issue
 
 1. 在 Jira 中复制 issue 链接，例如 `https://your-company.atlassian.net/browse/OPS-128`。
-1. 粘贴到文档中。
+2. 粘贴到文档中。
 
 链接会变成一张卡片，显示 issue 编号、标题、状态、优先级、负责人和更新时间。点击卡片右侧的刷新图标可以重新读取，点击打开图标会在 Jira 中打开这个 issue。
 
@@ -62,7 +62,7 @@ _还没有连接 Jira 账号时，点击“连接 Jira”（英文界面为 Conn
 
 ![工作区还没配置 Jira 时，管理员可以从卡片直接打开集成设置。](https://dokki.one/api/i/dc8a02d8-c9e3-4e8f-86ad-390ef090fe5f/image/resource/dc8a02d8-c9e3-4e8f-86ad-390ef090fe5f/c189caf3-02c7-4f6f-b281-0ad35861f65c.png)
 
-_工作区还没配置 Jira 时，管理员可以从卡片直接打开集成设置（英文界面为 Open workspace integrations）。_
+*工作区还没配置 Jira 时，管理员可以从卡片直接打开集成设置（英文界面为 Open workspace integrations）。*
 
 ### 卡片显示「Jira 集成需要有效连接」怎么办？
 
