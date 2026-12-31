@@ -22,13 +22,13 @@ Canonical source: [https://dokki.one/pub/docs/slash-commands-blocks](https://dok
 ## 打开菜单并插入
 
 1. 把光标放在要插入的位置，输入 `/`。
-1. 继续输入关键词，菜单会随着输入筛选。关键词用英文，例如输入 `/table` 找到表格。
-1. 用方向键选择，按 Enter 插入。
-1. 不想插入时，按 Esc 关闭菜单。
+2. 继续输入关键词，菜单会随着输入筛选。关键词用英文，例如输入 `/table` 找到表格。
+3. 用方向键选择，按 Enter 插入。
+4. 不想插入时，按 Esc 关闭菜单。
 
 ![文档斜杠命令菜单](https://dokki.one/api/i/ff26a82a-bc0a-4183-b50f-055e5e4d72a1/image/resource/ff26a82a-bc0a-4183-b50f-055e5e4d72a1/148731ff-b0b0-453d-b933-d7e847b84200.png)
 
-_输入 _`/`_ 后弹出命令菜单，依次显示 __**Send Feedback**__、__**Text**__、__**To-do List**__、__**Table**__、__**Heading 1**__ 等选项，继续输入英文关键词即可筛选。_
+_输入 `/` 后弹出命令菜单，依次显示 **Send Feedback**、**Text**、**To-do List**、**Table**、**Heading 1** 等选项，继续输入英文关键词即可筛选。_
 
 > **提示：** 光标在代码块里时，`/` 只是普通字符，不会弹出菜单。先离开代码块再输入。
 
