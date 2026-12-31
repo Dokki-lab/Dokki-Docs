@@ -45,7 +45,7 @@ Lumio 有两种主色，分工很明确：
 
 ![Lumio 示例工作区资源树下半部分](https://dokki.one/api/i/9cd978b5-a760-4869-8264-9dbfac9a8100/image/resource/9cd978b5-a760-4869-8264-9dbfac9a8100/503ab555-e03f-44f7-9c21-6904d1197086.jpg)
 
-_「从这里开始」（英文界面为 __**Start here**__）页面与展开的左侧资源树（分上下两屏展示），可见 __**Lumio design system**__、__**Brand**__、__**Experience guidelines**__、__**Data and reports**__、__**AI collaboration**__、__**Brand in use: worked examples**__ 等文件夹与根页面。_
+_「从这里开始」（英文界面为 **Start here**）页面与展开的左侧资源树（分上下两屏展示），可见 **Lumio design system**、**Brand**、**Experience guidelines**、**Data and reports**、**AI collaboration**、**Brand in use: worked examples** 等文件夹与根页面。_
 
 | 文件夹或页面 | 内容 |
 | --- | --- |
@@ -65,9 +65,9 @@ _「从这里开始」（英文界面为 __**Start here**__）页面与展开的
 想快速理解各部分怎么连在一起，可以跟着主色 `primary` 走一遍：
 
 1. 在 Tokens 表中找到 `primary`，看它的浅色值、深色值和 **Usage**。
-1. 打开「组件」里的「Button 按钮」，看主按钮怎么用这个颜色。
-1. 打开它下面的组件「Button」，在 **说明** 标签里看实际效果。
-1. 到「设计评审」表里，看评审记录怎么引用这些规则。
+2. 打开「组件」里的「Button 按钮」，看主按钮怎么用这个颜色。
+3. 打开它下面的组件「Button」，在 **说明** 标签里看实际效果。
+4. 到「设计评审」表里，看评审记录怎么引用这些规则。
 
 「品牌」里的「品牌与界面」解释了为什么界面用靛蓝、品牌用珊瑚橙，适合接着读。
 
@@ -77,7 +77,7 @@ _「从这里开始」（英文界面为 __**Start here**__）页面与展开的
 
 ![Lumio 设计系统的组件标签](https://dokki.one/api/i/9cd978b5-a760-4869-8264-9dbfac9a8100/image/resource/9cd978b5-a760-4869-8264-9dbfac9a8100/2f54f2ba-66d1-40a1-8760-594d040b837d.jpg)
 
-_「Lumio 设计系统」页面的 __**组件**__（英文界面为 __**Components**__）标签，顶部可见 __**Tokens**__、__**Rules**__、__**Components**__、__**Assets**__、__**Files**__ 五个标签，下方列出全部 14 个组件。_
+_「Lumio 设计系统」页面的 **组件**（英文界面为 **Components**）标签，顶部可见 **Tokens**、**Rules**、**Components**、**Assets**、**Files** 五个标签，下方列出全部 14 个组件。_
 
 | 规范页 | 组件 |
 | --- | --- |
@@ -104,7 +104,7 @@ _「Lumio 设计系统」页面的 __**组件**__（英文界面为 __**Componen
 
 ![Lumio 设计系统的素材标签](https://dokki.one/api/i/9cd978b5-a760-4869-8264-9dbfac9a8100/image/resource/9cd978b5-a760-4869-8264-9dbfac9a8100/f32f7c6f-4a91-4d12-bf53-cd9153e432e8.jpg)
 
-_「Lumio 设计系统」页面的 __**素材**__（英文界面为 __**Assets**__）标签，7 个 Logo 和应用图标显示在 __**图片**__（__**Images**__）下。_
+_「Lumio 设计系统」页面的 **素材**（英文界面为 **Assets**）标签，7 个 Logo 和应用图标显示在 **图片**（**Images**）下。_
 
 什么场合用哪个版本，写在「品牌」的「标志使用」里。
 
@@ -126,7 +126,7 @@ _「Lumio 设计系统」页面的 __**素材**__（英文界面为 __**Assets**
 
 ![设计评审表的看板视图](https://dokki.one/api/i/9cd978b5-a760-4869-8264-9dbfac9a8100/image/resource/9cd978b5-a760-4869-8264-9dbfac9a8100/bc7b140f-a027-43ea-a1ad-af1515a77289.jpg)
 
-_「设计评审」（英文界面为 __**Design reviews**__）表的看板视图按状态分列（__**To review**__、__**In review**__、__**Changes needed**__、__**Passed**__），图中 __**Changes needed**__ 列可见 __**Project health dashboard**__ 评审卡片。_
+_「设计评审」（英文界面为 **Design reviews**）表的看板视图按状态分列（**To review**、**In review**、**Changes needed**、**Passed**），图中 **Changes needed** 列可见 **Project health dashboard** 评审卡片。_
 
 「AI 协作」文件夹写的是怎么让 AI 照着这套规则工作：
 
@@ -143,10 +143,10 @@ _「设计评审」（英文界面为 __**Design reviews**__）表的看板视�
 「从这里开始」建议按下面的顺序替换，大约 30 分钟：
 
 1. 先改 token：在 Tokens 表里换成你们的颜色、字体和圆角，名字和代码里保持一致，用不到的删掉。
-1. 再改 DESIGN.md：保留 9 段的顺序和标题，改写内容，并删掉所有提到 Lumio 的地方。
-1. 再改组件：照新规则调整规范页和组件，没有的就删掉。
-1. 删掉示例行：清掉组件清单、设计评审、变更与决策记录、词表和标准任务里 Lumio 的示例行，改写「品牌」里的页面。
-1. 改名：把「Lumio 设计系统」改成你们产品的名字。
+2. 再改 DESIGN.md：保留 9 段的顺序和标题，改写内容，并删掉所有提到 Lumio 的地方。
+3. 再改组件：照新规则调整规范页和组件，没有的就删掉。
+4. 删掉示例行：清掉组件清单、设计评审、变更与决策记录、词表和标准任务里 Lumio 的示例行，改写「品牌」里的页面。
+5. 改名：把「Lumio 设计系统」改成你们产品的名字。
 
 「品牌落地示例」用完可以整个删掉。如果一开始就只想要空框架，直接安装「设计系统框架」更快。
 
