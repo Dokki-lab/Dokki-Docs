@@ -46,7 +46,7 @@ Canonical source: [https://dokki.one/pub/docs/keyboard-shortcuts](https://dokki.
 | 下划线 | ⌘ U | Ctrl + U |
 | 删除线 | ⇧ ⌘ S | Ctrl + Shift + S |
 | 行内代码 | ⌘ E | Ctrl + E |
-| 清除格式 | ⌘ \ | Ctrl + \ |
+| 清除格式 | ⌘ \\ | Ctrl + \\ |
 | 设为 1 到 6 级标题 | ⌥ ⌘ 1 至 ⌥ ⌘ 6 | Ctrl + Alt + 1 至 Ctrl + Alt + 6 |
 | 项目符号列表 | ⇧ ⌘ 8 | Ctrl + Shift + 8 |
 | 编号列表 | ⇧ ⌘ 7 | Ctrl + Shift + 7 |
