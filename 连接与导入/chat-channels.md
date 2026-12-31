@@ -37,22 +37,22 @@ Canonical source: [https://dokki.one/pub/docs/chat-channels](https://dokki.one/p
 
 ![聊天软件页](https://dokki.one/api/i/ff29b347-26ef-4b7f-a96e-7f7b2bd75cc3/image/resource/ff29b347-26ef-4b7f-a96e-7f7b2bd75cc3/d7c2a3e2-e506-4058-b1ba-b4f21b212498.png)
 
-_在 __**连接**__ 的 __**聊天软件**__（英文界面为 __**Chat apps**__）中，各个聊天软件各占一行，依次是微信、Slack、钉钉、飞书、Microsoft Teams 和邮件。Slack 在这个部署上没有配置，按钮是灰色的；邮件一行的按钮是 __**打开 Agent**__（__**Open agents**__）；最下面是折叠的 __**更多渠道**__，其中有 2 个计划中。_
+_在 **连接** 的 **聊天软件**（英文界面为 **Chat apps**）中，各个聊天软件各占一行，依次是微信、Slack、钉钉、飞书、Microsoft Teams 和邮件。Slack 在这个部署上没有配置，按钮是灰色的；邮件一行的按钮是 **打开 Agent**（**Open agents**）；最下面是折叠的 **更多渠道**，其中有 2 个计划中。_
 
 ## 连接钉钉机器人
 
 1. 在钉钉开放平台创建企业内部应用，并添加机器人能力。
-1. 在 Dokki 打开 **连接** → **聊天软件**，在 **钉钉** 一行点击 **连接**。已有连接时，按钮是 **再连接一个**。
-1. 在 **连接钉钉机器人** 对话框中，选择 **由哪个 Agent 回复**。
-1. **消息接收模式** 保持 **Stream（推荐）**。
-1. 填写 **组织 ID（CorpId）** 和 **AppKey（ClientId）**。再填写 **AppSecret（ClientSecret）**，点击 **保存连接**。
-1. 回到钉钉的机器人设置，同样选择 Stream，保存并发布。
+2. 在 Dokki 打开 **连接** → **聊天软件**，在 **钉钉** 一行点击 **连接**。已有连接时，按钮是 **再连接一个**。
+3. 在 **连接钉钉机器人** 对话框中，选择 **由哪个 Agent 回复**。
+4. **消息接收模式** 保持 **Stream（推荐）**。
+5. 填写 **组织 ID（CorpId）** 和 **AppKey（ClientId）**。再填写 **AppSecret（ClientSecret）**，点击 **保存连接**。
+6. 回到钉钉的机器人设置，同样选择 Stream，保存并发布。
 
 > **注意：** AppSecret、客户端密钥和 token 等凭据，请只填入连接表单。不要贴进文档、聊天或代码仓库。
 
 ![连接钉钉机器人](https://dokki.one/api/i/ff29b347-26ef-4b7f-a96e-7f7b2bd75cc3/image/resource/ff29b347-26ef-4b7f-a96e-7f7b2bd75cc3/624c7356-0923-4c21-a9b2-302a4ead6110.png)
 
-_在 __**连接钉钉机器人**__（英文界面为 __**Connect a DingTalk robot**__）中选择 __**由哪个 Agent 回复**__，__**消息接收模式**__ 选 __**Stream（推荐）**__，填写 __**组织 ID（CorpId）**__、__**AppKey（ClientId）**__ 和 __**AppSecret（ClientSecret）**__；__**机器人编码**__ 可以留空，最后点击 __**保存连接**__。_
+_在 **连接钉钉机器人**（英文界面为 **Connect a DingTalk robot**）中选择 **由哪个 Agent 回复**，**消息接收模式** 选 **Stream（推荐）**，填写 **组织 ID（CorpId）**、**AppKey（ClientId）** 和 **AppSecret（ClientSecret）**；**机器人编码** 可以留空，最后点击 **保存连接**。_
 
 **机器人编码** 一般不用填，留空时使用 AppKey。保存时 Dokki 会先向钉钉验证凭据，填错会直接提示。
 
@@ -65,12 +65,12 @@ _在 __**连接钉钉机器人**__（英文界面为 __**Connect a DingTalk robo
 飞书应用要在开放平台开启机器人能力、开通权限、设置加密策略、订阅事件并发布版本，步骤较多。这里只列主线，每一项权限和设置的细节，请看飞书专篇。
 
 1. 在飞书开放平台创建企业自建应用，并开启机器人能力。
-1. 在应用的「事件与回调 → 加密策略」中设置 Encrypt Key，这一项必填。
-1. 在 Dokki 的 **聊天软件** 中，在 **飞书** 一行点击 **连接**。
-1. 选择 **平台**：**飞书（open.feishu.cn）** 或 **Lark（open.larksuite.com）**。
-1. 填写 **App ID**、**App Secret**、**Verification Token** 和 **Encrypt Key**，点击 **保存并获取请求地址**。
-1. 在飞书一行点击请求地址复制，填到飞书应用的事件订阅中，并订阅接收消息事件 `im.message.receive_v1`。
-1. 在飞书开放平台发布应用版本。
+2. 在应用的「事件与回调 → 加密策略」中设置 Encrypt Key，这一项必填。
+3. 在 Dokki 的 **聊天软件** 中，在 **飞书** 一行点击 **连接**。
+4. 选择 **平台**：**飞书（open.feishu.cn）** 或 **Lark（open.larksuite.com）**。
+5. 填写 **App ID**、**App Secret**、**Verification Token** 和 **Encrypt Key**，点击 **保存并获取请求地址**。
+6. 在飞书一行点击请求地址复制，填到飞书应用的事件订阅中，并订阅接收消息事件 `im.message.receive_v1`。
+7. 在飞书开放平台发布应用版本。
 
 > **注意：** App Secret 和 Encrypt Key 请只填入连接表单。不要贴进文档、聊天或代码仓库。
 
@@ -79,10 +79,10 @@ _在 __**连接钉钉机器人**__（英文界面为 __**Connect a DingTalk robo
 ## 连接 Teams 机器人
 
 1. 在 Azure 门户创建一个 Azure Bot，记下应用 ID、客户端密钥和租户 ID，并启用 Microsoft Teams 渠道。
-1. 在 Dokki 的 **聊天软件** 中，在 **Microsoft Teams** 一行点击 **连接**。
-1. 在 **连接 Teams 机器人** 中填写 **目录（租户）ID**、**Microsoft 应用 ID** 和 **客户端密钥**，点击 **保存并获取消息端点**。
-1. 在 Teams 一行点击消息端点地址复制，填到 Azure Bot 配置中的消息端点。
-1. 在 Teams 中把这个机器人作为应用安装。
+2. 在 Dokki 的 **聊天软件** 中，在 **Microsoft Teams** 一行点击 **连接**。
+3. 在 **连接 Teams 机器人** 中填写 **目录（租户）ID**、**Microsoft 应用 ID** 和 **客户端密钥**，点击 **保存并获取消息端点**。
+4. 在 Teams 一行点击消息端点地址复制，填到 Azure Bot 配置中的消息端点。
+5. 在 Teams 中把这个机器人作为应用安装。
 
 > **注意：** 客户端密钥请只填入连接表单。不要贴进文档、聊天或代码仓库。
 
@@ -97,8 +97,8 @@ _在 __**连接钉钉机器人**__（英文界面为 __**Connect a DingTalk robo
 Dokki 需要知道发消息的人是谁，才能用这个人的身份办事。
 
 1. 私聊机器人，发一条消息。
-1. 机器人会回复一个关联链接。打开链接，登录 Dokki。
-1. 在 **关联你的聊天账号** 页面，确认显示的是你本人的账号，点击 **关联**。
+2. 机器人会回复一个关联链接。打开链接，登录 Dokki。
+3. 在 **关联你的聊天账号** 页面，确认显示的是你本人的账号，点击 **关联**。
 
 链接 15 分钟内有效，只能使用一次。过期后再给机器人发一条消息，就会收到新的链接。
 
