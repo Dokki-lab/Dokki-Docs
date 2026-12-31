@@ -25,16 +25,16 @@ Canonical source: [https://dokki.one/pub/docs/%E8%AE%A9-claude-%E8%AF%BB%E5%86%9
 ## 第 1 步：打开 Claude Code 的连接窗口
 
 1. 在 Dokki 左侧主导航点击 **连接**，默认打开的是 **外部 Agents** 标签。
-1. 在 **选一个 Agent 开始** 下，点击 **Claude Code** 卡片。Claude Desktop 也从这张卡片进入。
-1. 在弹出的 **连接 Claude Code** 窗口中选择 **手动设置**。窗口里有 **Claude Code**（终端）和 **Claude Desktop** 两个标签，选你用的那个。
+2. 在 **选一个 Agent 开始** 下，点击 **Claude Code** 卡片。Claude Desktop 也从这张卡片进入。
+3. 在弹出的 **连接 Claude Code** 窗口中选择 **手动设置**。窗口里有 **Claude Code**（终端）和 **Claude Desktop** 两个标签，选你用的那个。
 
 ![连接页外部 Agents 卡片网格](https://dokki.one/api/i/3a74199e-51a1-4b8e-8b3a-91206d048987/image/resource/3a74199e-51a1-4b8e-8b3a-91206d048987/8c659941-448c-44a1-b0ae-95febf3c4bc4.jpg)
 
-_在 __**连接**__（英文界面为 __**Connect**__）→ __**外部 Agents**__（__**External Agents**__）页的 __**选一个 Agent 开始**__（__**Pick an agent**__）下点击 __**Claude Code**__，右上角可 __**复制**__（__**Copy**__）服务地址，底部有 __**添加为团队成员**__（__**Add as a teammate**__）。_
+_在 **连接**（英文界面为 **Connect**）→ **外部 Agents**（**External Agents**）页的 **选一个 Agent 开始**（**Pick an agent**）下点击 **Claude Code**，右上角可 **复制**（**Copy**）服务地址，底部有 **添加为团队成员**（**Add as a teammate**）。_
 
 ![连接 Claude Code 手动设置窗口](https://dokki.one/api/i/3a74199e-51a1-4b8e-8b3a-91206d048987/image/resource/3a74199e-51a1-4b8e-8b3a-91206d048987/bc1fdbd4-afc7-48f3-a601-3ff0c4b3dab2.png)
 
-_在 __**连接 Claude Code**__（英文界面为 __**Connect Claude Code**__）窗口中，可切换 __**让它自己配**__（__**Ask agent to set up**__）或 __**手动设置**__（__**Manual setup**__），再选择 __**Claude Code**__ 或 __**Claude Desktop**__ 并复制命令。_
+_在 **连接 Claude Code**（英文界面为 **Connect Claude Code**）窗口中，可切换 **让它自己配**（**Ask agent to set up**）或 **手动设置**（**Manual setup**），再选择 **Claude Code** 或 **Claude Desktop** 并复制命令。_
 
 > **提示：** 默认的 **让它自己配** 也能用：点击 **复制这段话**，把它发给 Claude Code，让它自己完成配置。下面按 **手动设置** 说明。
 
@@ -51,8 +51,8 @@ claude mcp add --transport http dokki https://dokki.one/mcp/v2
 **Claude Desktop**：不需要编辑配置文件，也不需要运行终端命令。
 
 1. 切换到 **Claude Desktop** 标签，复制 **MCP 端点** 地址。
-1. 在 Claude Desktop 中打开 **Customize** → **Connectors**，点击 **+**，选择 **Add custom connector**。
-1. 名称填写 Dokki，粘贴地址，点击 **Add**，再点击 **Connect**。
+2. 在 Claude Desktop 中打开 **Customize** → **Connectors**，点击 **+**，选择 **Add custom connector**。
+3. 名称填写 Dokki，粘贴地址，点击 **Add**，再点击 **Connect**。
 
 Claude 的菜单是英文，以 Claude 当前界面为准。
 
@@ -61,8 +61,8 @@ Claude 的菜单是英文，以 Claude 当前界面为准。
 浏览器打开 Dokki 授权页后：
 
 1. 在 **选择工作区** 中勾选你的组织，例如「DEMO Dokki Corp.」。只想开放其中几个工作区时，展开组织逐个勾选，例如只勾「产品研发」。
-1. 需要收紧权限时，展开 **权限详情**。默认启用所有权限，关闭不想允许的项目：**读取** 查看内容，**写入** 在你已有权限的位置创建和编辑内容，**操作** 分享、发送消息和发布。要让 Claude 写回摘要，请保留 **写入**。
-1. 点击 **允许访问**。页面会回到 Claude 完成连接。如果它没有接着完成连接，请回到 Claude 重新连接。
+2. 需要收紧权限时，展开 **权限详情**。默认启用所有权限，关闭不想允许的项目：**读取** 查看内容，**写入** 在你已有权限的位置创建和编辑内容，**操作** 分享、发送消息和发布。要让 Claude 写回摘要，请保留 **写入**。
+3. 点击 **允许访问**。页面会回到 Claude 完成连接。如果它没有接着完成连接，请回到 Claude 重新连接。
 
 不想连接时点击 **拒绝**，不会授予任何访问权限。你关闭的权限，在这个连接中都会被拒绝。
 
@@ -90,7 +90,7 @@ Claude 会在 Dokki 中搜索并读取这份文档，再回答你。Claude 可�
 
 ![已连接与密钥中的已连接标签](https://dokki.one/api/i/3a74199e-51a1-4b8e-8b3a-91206d048987/image/resource/3a74199e-51a1-4b8e-8b3a-91206d048987/b69a92dd-bb48-4a12-af04-4d68101e1855.png)
 
-_在 __**外部 Agents**__ 页底部的 __**已连接与密钥**__（英文界面为 __**Connections & keys**__）区域中，于 __**已连接**__（__**Connected**__）标签查看状态或点击 __**撤销**__（__**Revoke**__）收回授权。_
+_在 **外部 Agents** 页底部的 **已连接与密钥**（英文界面为 **Connections & keys**）区域中，于 **已连接**（**Connected**）标签查看状态或点击 **撤销**（**Revoke**）收回授权。_
 
 ## 常见问题
 
