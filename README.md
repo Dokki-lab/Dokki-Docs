@@ -1,12 +1,12 @@
 ---
-title: "Dokki Docs | 人与 AI Agent 一起协作的工作空间"
+title: "人与 AI Agent 一起协作的工作空间"
 canonical: "https://dokki.one/pub/docs"
 generated_by: Dokki
 ---
 
-# Dokki Docs | 人与 AI Agent 一起协作的工作空间
+# 人与 AI Agent 一起协作的工作空间
 
-Dokki 使用说明。在 Dokki 里，人和 AI Agent 共用文档、表格、消息、权限和公开知识。
+在 Dokki 里，人和 AI Agent 共用文档、表格、消息、权限和公开知识。
 
 Canonical site: [https://dokki.one/pub/docs](https://dokki.one/pub/docs)
 
@@ -22,6 +22,7 @@ Canonical site: [https://dokki.one/pub/docs](https://dokki.one/pub/docs)
   - [目标、值守与预算](agents/目标-值守与预算.md) - [canonical](https://dokki.one/pub/docs/%E7%9B%AE%E6%A0%87-%E5%80%BC%E5%AE%88%E4%B8%8E%E9%A2%84%E7%AE%97)
   - [认识你的 AI 幕僚长](agents/认识你的-ai-幕僚长.md) - [canonical](https://dokki.one/pub/docs/%E8%AE%A4%E8%AF%86%E4%BD%A0%E7%9A%84-ai-%E5%B9%95%E5%83%9A%E9%95%BF)
   - [让 Agent 使用你的 Mac](agents/让-agent-使用你的-mac.md) - [canonical](https://dokki.one/pub/docs/%E8%AE%A9-agent-%E4%BD%BF%E7%94%A8%E4%BD%A0%E7%9A%84-mac)
+  - [让 Agent 在代码沙盒里使用命令行工具](agents/让-agent-在代码沙盒里使用命令行工具.md) - [canonical](https://dokki.one/pub/docs/%E8%AE%A9-agent-%E5%9C%A8%E4%BB%A3%E7%A0%81%E6%B2%99%E7%9B%92%E9%87%8C%E4%BD%BF%E7%94%A8%E5%91%BD%E4%BB%A4%E8%A1%8C%E5%B7%A5%E5%85%B7)
   - [连接外部 Agent](agents/连接外部-agent.md) - [canonical](https://dokki.one/pub/docs/%E8%BF%9E%E6%8E%A5%E5%A4%96%E9%83%A8-agent)
   - [和 AI 助手对话](ai-助手/copilot.md) - [canonical](https://dokki.one/pub/docs/copilot)
   - [选中文字问 AI](ai-助手/inline-ai.md) - [canonical](https://dokki.one/pub/docs/inline-ai)
@@ -70,12 +71,21 @@ Canonical site: [https://dokki.one/pub/docs](https://dokki.one/pub/docs)
   - [流程图](文档与内容/流程图.md) - [canonical](https://dokki.one/pub/docs/%E6%B5%81%E7%A8%8B%E5%9B%BE)
   - [演示文稿](文档与内容/演示文稿.md) - [canonical](https://dokki.one/pub/docs/%E6%BC%94%E7%A4%BA%E6%96%87%E7%A8%BF)
   - [用 Lumio 示例了解设计系统](文档与内容/用-lumio-示例了解设计系统.md) - [canonical](https://dokki.one/pub/docs/%E7%94%A8-lumio-%E7%A4%BA%E4%BE%8B%E4%BA%86%E8%A7%A3%E8%AE%BE%E8%AE%A1%E7%B3%BB%E7%BB%9F)
+  - [管理员快速导入路线（4 步）](新人上手攻略/quickstart-admin.md) - [canonical](https://dokki.one/pub/docs/quickstart-admin)
+  - [第三课：用好 AI 幕僚长与专职 Agent，管住权限和预算](新人上手攻略/quickstart-agents.md) - [canonical](https://dokki.one/pub/docs/quickstart-agents)
+  - [第二课：文档、表格与交付物，和 AI 同页共创](新人上手攻略/quickstart-create.md) - [canonical](https://dokki.one/pub/docs/quickstart-create)
+  - [第四课：把开会、沟通和旧工具接进工作区](新人上手攻略/quickstart-meetings-and-connect.md) - [canonical](https://dokki.one/pub/docs/quickstart-meetings-and-connect)
+  - [第五课：按需开启工作流与关系星图](新人上手攻略/quickstart-workflows-and-atlas.md) - [canonical](https://dokki.one/pub/docs/quickstart-workflows-and-atlas)
+  - [第一课：先认识工作区，前 5 分钟做完这 5 件事](新人上手攻略/quickstart-workspace.md) - [canonical](https://dokki.one/pub/docs/quickstart-workspace)
+  - [从这里开始：15 分钟上手 Dokki](新人上手攻略/quickstart.md) - [canonical](https://dokki.one/pub/docs/quickstart)
   - [AI 政策与模型](组织与账单/ai-controls.md) - [canonical](https://dokki.one/pub/docs/ai-controls)
   - [角色与权限](组织与账单/org-members-roles.md) - [canonical](https://dokki.one/pub/docs/org-members-roles)
   - [方案与 Credits](组织与账单/plans-and-billing.md) - [canonical](https://dokki.one/pub/docs/plans-and-billing)
   - [管理组织的工作区](组织与账单/workspaces.md) - [canonical](https://dokki.one/pub/docs/workspaces)
   - [创建和管理群组](组织与账单/创建和管理群组.md) - [canonical](https://dokki.one/pub/docs/%E5%88%9B%E5%BB%BA%E5%92%8C%E7%AE%A1%E7%90%86%E7%BE%A4%E7%BB%84)
   - [开启或关闭功能](组织与账单/开启或关闭功能.md) - [canonical](https://dokki.one/pub/docs/%E5%BC%80%E5%90%AF%E6%88%96%E5%85%B3%E9%97%AD%E5%8A%9F%E8%83%BD)
+  - [把 Dokki 云的工作区搬到私有版](组织与账单/把-dokki-云的工作区搬到私有版.md) - [canonical](https://dokki.one/pub/docs/%E6%8A%8A-dokki-%E4%BA%91%E7%9A%84%E5%B7%A5%E4%BD%9C%E5%8C%BA%E6%90%AC%E5%88%B0%E7%A7%81%E6%9C%89%E7%89%88)
+  - [用 Microsoft Entra ID 同步员工和部门](组织与账单/用-microsoft-entra-id-同步员工和部门.md) - [canonical](https://dokki.one/pub/docs/%E7%94%A8-microsoft-entra-id-%E5%90%8C%E6%AD%A5%E5%91%98%E5%B7%A5%E5%92%8C%E9%83%A8%E9%97%A8)
   - [用 SCIM 同步成员和群组](组织与账单/用-scim-同步成员和群组.md) - [canonical](https://dokki.one/pub/docs/%E7%94%A8-scim-%E5%90%8C%E6%AD%A5%E6%88%90%E5%91%98%E5%92%8C%E7%BE%A4%E7%BB%84)
   - [管理成员的许可证](组织与账单/管理成员的许可证.md) - [canonical](https://dokki.one/pub/docs/%E7%AE%A1%E7%90%86%E6%88%90%E5%91%98%E7%9A%84%E8%AE%B8%E5%8F%AF%E8%AF%81)
   - [邀请成员加入工作区](组织与账单/邀请成员加入工作区.md) - [canonical](https://dokki.one/pub/docs/%E9%82%80%E8%AF%B7%E6%88%90%E5%91%98%E5%8A%A0%E5%85%A5%E5%B7%A5%E4%BD%9C%E5%8C%BA)
